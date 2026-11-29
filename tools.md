@@ -26,7 +26,7 @@
 | [dnsanity](https://github.com/nil0x42/dnsanity) | 大规模校验DNS解析器列表的工具 |
 | [DetectRaptor](https://github.com/mgreen27/DetectRaptor) | 可批量导入的Velociraptor检测规则集 |
 | [MogVMP](https://github.com/eversinc33/MogVMP) | 基于Remill的VMProtect去虚拟化工具 |
-| [apk-reverse](https://git.nite07.com/nite/apk-reverse) | 安卓APK逆向参考与工具验证知识库 |
+| [apk-reverse](https://codeberg.org/reverse-skill-lab/apk-reverse) | 安卓APK逆向参考与工具验证知识库 |
 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 一键单图实时换脸与视频深伪工具 |
 | [self-media-guide](https://github.com/lonely-dance-lab/self-media-guide) | 自媒体二创方法模板与Skill合集 |
 | [Threat-Broadcast-Plus](https://github.com/Aabyss-Team/Threat-Broadcast-Plus) | 渊龙Sec威胁情报聚合播报平台 |

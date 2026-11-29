@@ -2,6 +2,9 @@
 
 | 文章 | 简介 |
 |------|------|
+| [OpenSec NFS2ROOT](https://opensec.in/blog/nfs2root-cve-2026-99362) | Linux nfsd预认证堆溢出远程Root披露 |
+| [Previdian Cacti 0day](https://blog.previdian.com/cacti-zero-day-what-we-know-so-far/) | Cacti未认证SQL注入0day现状与探测 |
+| [Calif Tor Browser去匿名化](https://calif.io/blog/tor-browser-ip-leak) | Tor Browser一键泄漏真实IP的漏洞研究 |
 | [先知：Jpom RCE](https://xz.aliyun.com/news/93469) | Jpom认证绕过到命令执行全链路分析 |
 | [Bitdefender SYS010](https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts) | SYS010恶意广告窃取Meta商家账号 |
 | [Talos 智能体蜂群](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/) | 智能体蜂群攻击手法的公开记录分析 |

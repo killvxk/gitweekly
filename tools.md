@@ -2,6 +2,14 @@
 
 | 文章 | 简介 |
 |------|------|
+| [masstin](https://github.com/jupyterj0nes/masstin) | 跨平台日志与镜像取证的横向移动追踪 |
+| [zaun](https://github.com/maurizi0/zaun) | 管控AI代理网络访问的HTTP代理防火墙 |
+| [payload-development-lab](https://github.com/r1k0t3k1/payload-development-lab) | AWS上可抛弃的载荷开发测试环境搭建 |
+| [simple_dispatch](https://github.com/rasta-mouse/simple_dispatch) | 演示Crystal Palace分发表特性的项目 |
+| [flamingo](https://github.com/atredispartners/flamingo) | 捕获网络中各协议广播凭据的嗅探工具 |
+| [mirage](https://github.com/kagexai/mirage) | 对网页内AI应用做红队评测的浏览器扩展 |
+| [SlopSquatShield](https://github.com/agivanttechnologies/SlopSquatShield) | 拦截AI代理安装仿冒包名的防投毒工具 |
+| [xunfeng](https://github.com/ysrc/xunfeng) | 企业内网资产识别与巡航扫描系统 |
 | [ADCollector](https://github.com/dev-2null/ADCollector) | 轻量枚举AD环境找攻击面的工具 |
 | [ADCSPwn](https://github.com/bats3c/ADCSPwn) | 强制机器账户认证中继到证书服务提权 |
 | [ADSearch](https://github.com/tomcarver16/ADSearch) | 经LDAP高效查询活动目录的工具 |

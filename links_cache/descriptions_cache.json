@@ -5435,5 +5435,16 @@
   "https://github.com/tevora-threat/SharpView": "harmj0y PowerView的C#实现",
   "https://github.com/G0ldenGunSec/SharpSecDump": "secretsdump远程转储功能的.NET移植",
   "https://github.com/0xthirteen/SharpRDP": "经RDP认证执行命令的.NET控制台程序",
-  "https://github.com/swisskyrepo/SharpLAPS": "从LDAP取回LAPS口令的C#工具"
+  "https://github.com/swisskyrepo/SharpLAPS": "从LDAP取回LAPS口令的C#工具",
+  "https://opensec.in/blog/nfs2root-cve-2026-99362": "Linux nfsd预认证堆溢出远程Root披露",
+  "https://blog.previdian.com/cacti-zero-day-what-we-know-so-far/": "Cacti未认证SQL注入0day现状与探测",
+  "https://calif.io/blog/tor-browser-ip-leak": "Tor Browser一键泄漏真实IP的漏洞研究",
+  "https://github.com/jupyterj0nes/masstin": "跨平台日志与镜像取证的横向移动追踪",
+  "https://github.com/maurizi0/zaun": "管控AI代理网络访问的HTTP代理防火墙",
+  "https://github.com/r1k0t3k1/payload-development-lab": "AWS上可抛弃的载荷开发测试环境搭建",
+  "https://github.com/rasta-mouse/simple_dispatch": "演示Crystal Palace分发表特性的项目",
+  "https://github.com/atredispartners/flamingo": "捕获网络中各协议广播凭据的嗅探工具",
+  "https://github.com/kagexai/mirage": "对网页内AI应用做红队评测的浏览器扩展",
+  "https://github.com/agivanttechnologies/SlopSquatShield": "拦截AI代理安装仿冒包名的防投毒工具",
+  "https://github.com/ysrc/xunfeng": "企业内网资产识别与巡航扫描系统"
 }

@@ -2,6 +2,70 @@
 
 | 文章 | 简介 |
 |------|------|
+| [AddDefenderExclusions-BOF](https://github.com/Like0x/AddDefenderExclusions-BOF) | 给Defender添加排除项的BOF工具 |
+| [adduserbysamr-bof](https://github.com/AgeloVito/adduserbysamr-bof) | 经SAMR远程加用户入本地组的BOF |
+| [ASRenum-BOF](https://github.com/mlcsec/ASRenum-BOF) | 识别ASR规则动作与排除位置的BOF |
+| [BlueSAM](https://github.com/incursi0n/BlueSAM) | 利用BlueHammer导出SAM数据库的BOF |
+| [BOF_All_Things](https://github.com/Patrick0x41/BOF_All_Things) | 集成Cobalt Strike的BOF合集 |
+| [BOF_Collection](https://github.com/rvrsh3ll/BOF_Collection) | 多种Cobalt Strike BOF的合集仓库 |
+| [bof-collection](https://github.com/crypt0p3g/bof-collection) | 含ChromiumKeyDump等的BOF合集 |
+| [BOF-CredUI](https://github.com/Hagrid29/BOF-CredUI) | 调用CredUI弹出凭据提示并校验 |
+| [BOF-DCOMPotato-PrintNotify](https://github.com/Hagrid29/BOF-DCOMPotato-PrintNotify) | 借DCOM调用拿SYSTEM权限的BOF版 |
+| [BOF-patchit](https://github.com/ScriptIdiot/BOF-patchit) | 修补检查还原AMSI与ETW的BOF |
+| [BOF-DLL-Inject](https://github.com/tomcarver16/BOF-DLL-Inject) | 用手动映射向进程注入DLL的BOF |
+| [BOF-SprayAD](https://github.com/Hagrid29/BOF-SprayAD) | 基于LogonUserSSPI的口令喷洒BOF |
+| [BOF-RegSave](https://github.com/EncodeGroup/BOF-RegSave) | 导出SAM与SYSTEM注册表配置单元的BOF |
+| [bof-winrm-client](https://github.com/FalconForceTeam/bof-winrm-client) | 基于Windows API的WinRM客户端BOF |
+| [BofRoast](https://github.com/cube0x0/BofRoast) | 用于域内Kerberos roasting的BOF |
+| [RayRRT BOFs](https://github.com/RayRRT/BOFs) | 兼容CS与Havoc的AD攻击BOF实现 |
+| [ajpc500 BOFs](https://github.com/ajpc500/BOFs) | 含ETW修补与系统调用注入的BOF集 |
+| [JamesCooteUK BOFs](https://github.com/JamesCooteUK/BOFs) | 面向Cobalt Strike的BOF合集 |
+| [BRC4-BOF-Artillery](https://github.com/paranoidninja/BRC4-BOF-Artillery) | 移植到Brute Ratel C4的BOF合集 |
+| [BusyBOF](https://github.com/cmprmsd/BusyBOF) | 类busybox的类Unix后渗透BOF集 |
+| [C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | 经BOF与反射DLL加载的C2工具集 |
+| [ChromeKatz](https://github.com/Meckazin/ChromeKatz) | 从Chromium浏览器进程内存导出凭据 |
+| [ClipboardWindow-Inject](https://github.com/BronzeTicket/ClipboardWindow-Inject) | 借剪贴板窗口类技术注入的BOF |
+| [clipboard-monitor-bof](https://github.com/jakobfriedl/clipboard-monitor-bof) | 监听剪贴板变化并回传内容的BOF |
+| [CredManBOF](https://github.com/jsecu/CredManBOF) | 导出Windows凭据管理器的BOF |
+| [Cookie-and-Handle-Stealer](https://github.com/Mr-Un1k0d3r/Cookie-and-Handle-Stealer) | 提取WebKit主钥以解密用户Cookie |
+| [cobaltstrike_bofs](https://github.com/m57/cobaltstrike_bofs) | 经远程注册表转储SAM与SYSTEM的BOF |
+| [cThreadHijack](https://github.com/connormcgarr/cThreadHijack) | 经线程劫持实现远程进程注入的BOF |
+| [DataInject-BOF](https://github.com/iilegacyyii/DataInject-BOF) | 改写CFG函数指针劫持控制流的BOF |
+| [Defender_Exclusions-BOF](https://github.com/EspressoCake/Defender_Exclusions-BOF) | 枚举Windows Defender排除项的BOF |
+| [DLL-Hijack-Search-Order-BOF](https://github.com/EspressoCake/DLL-Hijack-Search-Order-BOF) | 遍历DLL搜索顺序找劫持机会的BOF |
+| [Draugr](https://github.com/NtDallas/Draugr) | 带合成栈帧规避EDR栈回溯的BOF |
+| [DropSpawn_BOF](https://github.com/Octoberfest7/DropSpawn_BOF) | 借DLL应用目录劫持派生Beacon的BOF |
+| [Edge-Dumper](https://github.com/AlexLinov/Edge-Dumper) | 从Edge主进程内存提取凭据的BOF |
+| [EDRenum-BOF](https://github.com/mlcsec/EDRenum-BOF) | 识别常见EDR进程目录与服务的BOF |
+| [Elevate-System-Trusted-BOF](https://github.com/Mr-Un1k0d3r/Elevate-System-Trusted-BOF) | 把当前Beacon提权到SYSTEM的BOF |
+| [enumhandles_BOF](https://github.com/Octoberfest7/enumhandles_BOF) | 找出持有指定文件句柄进程的BOF |
+| [Enumprotections_BOF](https://github.com/Octoberfest7/Enumprotections_BOF) | 枚举系统进程及其保护级别的BOF |
+| [HOLLOW](https://github.com/boku7/HOLLOW) | EarlyBird进程镂空注入的BOF实现 |
+| [HiddenDesktop](https://github.com/WKL-Sec/HiddenDesktop) | 给Cobalt Strike用的隐蔽桌面工具 |
+| [Inline-EA](https://github.com/EricEsquivel/Inline-EA) | 在Beacon进程内执行.NET装配的BOF |
+| [injectEtwBypass](https://github.com/boku7/injectEtwBypass) | 经系统调用向远程进程注入ETW绕过 |
+| [Kerbeus-BOF](https://github.com/RalfHacker/Kerbeus-BOF) | Rubeus核心功能的C语言BOF实现 |
+| [kslkatz_bof](https://github.com/Muz1K1zuM/kslkatz_bof) | Havoc下借BYOVD读物理内存导凭据 |
+| [logon-monitor-bof](https://github.com/jakobfriedl/logon-monitor-bof) | 用户登录时提醒操作员的异步BOF |
+| [MemReader_BoF](https://github.com/trainr3kt/MemReader_BoF) | 从目标进程内存检索指定字符串的BOF |
+| [Mockingjay_BOF](https://github.com/ewby/Mockingjay_BOF) | Mockingjay进程注入技术的BOF版 |
+| [No-Consolation](https://github.com/fortra/No-Consolation) | 在Beacon内联执行非托管PE的BOF |
+| [NoteThief](https://github.com/trainr3kt/NoteThief) | 抓取未保存记事本内容的BOF工具 |
+| [msi-search](https://github.com/mandiant/msi-search) | 识别Windows缓存MSI文件对应的软件 |
+| [nanodump](https://github.com/fortra/nanodump) | 多技巧转储LSASS的瑞士军刀工具 |
+| [patchwerk](https://github.com/boku7/patchwerk) | 还原NTDLL系统调用桩去用户层钩子 |
+| [PersistBOF](https://github.com/N4kedTurtle/PersistBOF) | 自动化常见持久化手法的红队BOF |
+| [PoolPartyBof](https://github.com/0xEr3bus/PoolPartyBof) | PoolParty线程池进程注入的BOF版 |
+| [proctools](https://github.com/mlcsec/proctools) | 转储进程内存并提取敏感字符串的工具 |
+| [RedTeamHelp](https://github.com/kyle41111/RedTeamHelp) | 红队常用工具与经混淆的二进制合集 |
+| [SafeHarbor-BOF](https://github.com/ibaiC/SafeHarbor-BOF) | 为进程侦察筛选可信低噪目标的BOF |
+| [ScreenshotBOF](https://github.com/CodeXTF2/ScreenshotBOF) | 以WinAPI截图且不落盘的BOF |
+| [self_delete_bof](https://github.com/AgeloVito/self_delete_bof) | 按PID或路径删除运行中文件的BOF |
+| [SilentChrome-BOF](https://github.com/ChoiSG/SilentChrome-BOF) | 静默向Chrome与Edge装扩展的BOF |
+| [spawn](https://github.com/boku7/spawn) | 生成牺牲进程并注入执行的BOF |
+| [UAC-BOF-Bonanza](https://github.com/icyguider/UAC-BOF-Bonanza) | 多种UAC绕过技术的BOF武器化合集 |
+| [WerDump](https://github.com/M1ndo/WerDump) | 绕过PPL转储LSASS的Havoc与CS BOF |
+| [xPipe](https://github.com/boku7/xPipe) | 列出命名管道及其属主与DACL的BOF |
 | [BOFbird](https://github.com/Whispergate/BOFbird) | 把NetBird客户端打包成C2内BOF-PE模块 |
 | [awesome-bof](https://github.com/chryzsh/awesome-bof) | Beacon Object File 工具精选清单 |
 | [CopyUnlocker-BOF](https://github.com/strozfriedberg/CopyUnlocker-BOF) | Lockless锁定文件复制工具BOF版 |

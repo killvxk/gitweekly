@@ -2,6 +2,78 @@
 
 | 文章 | 简介 |
 |------|------|
+| [ADCollector](https://github.com/dev-2null/ADCollector) | 轻量枚举AD环境找攻击面的工具 |
+| [ADCSPwn](https://github.com/bats3c/ADCSPwn) | 强制机器账户认证中继到证书服务提权 |
+| [ADSearch](https://github.com/tomcarver16/ADSearch) | 经LDAP高效查询活动目录的工具 |
+| [CheeseTools](https://github.com/klezVirus/CheeseTools) | 横向移动与命令执行的自研小工具集 |
+| [CIMplant](https://github.com/RedSiege/CIMplant) | 借CIM或WMI操作远程主机的C#工具 |
+| [EDD](https://github.com/RedSiege/EDD) | 类PowerView的.NET域枚举工具 |
+| [ForgeCert](https://github.com/GhostPack/ForgeCert) | 用窃取的CA证书为任意用户伪造证书 |
+| [GetWebDAVStatus](https://github.com/G0ldenGunSec/GetWebDAVStatus) | 探测远程主机WebClient服务是否运行 |
+| [GMSAPasswordReader](https://github.com/rvazarkar/GMSAPasswordReader) | 经LDAP读取GMSA账号口令并解析哈希 |
+| [GodPotato](https://github.com/BeichenDream/GodPotato) | 借DCOM研究实现的Windows提权工具 |
+| [Gopher](https://github.com/EncodeGroup/Gopher) | 在被攻陷主机上找提权线索的C#工具 |
+| [Group3r](https://github.com/Group3r/Group3r) | 找AD组策略漏洞的Grouper2继任者 |
+| [Internal-Monologue](https://github.com/eladshamir/Internal-Monologue) | 不碰LSASS直接取NTLM哈希的方法 |
+| [KeeThief](https://github.com/GhostPack/KeeThief) | 攻击KeePass 2.X数据库的工具集 |
+| [Koh](https://github.com/GhostPack/Koh) | 经令牌与会话泄漏捕获凭据的工具集 |
+| [KrbRelay](https://github.com/cube0x0/KrbRelay) | 面向Kerberos中继的攻击框架 |
+| [LdapSignCheck](https://github.com/cube0x0/LdapSignCheck) | 检查域控LDAP签名与通道绑定的BOF |
+| [LockLess](https://github.com/GhostPack/LockLess) | 枚举句柄并复制被锁定文件的C#工具 |
+| [Moriarty](https://github.com/BC-SECURITY/Moriarty) | 枚举缺失补丁并给出提权建议的工具 |
+| [OffensiveCSharp](https://github.com/matterpreter/OffensiveCSharp) | 无外部依赖的进攻性C#工具合集 |
+| [PassTheCert](https://github.com/AlmondOffSec/PassTheCert) | 经Schannel用证书向LDAP/S认证的PoC |
+| [RestrictedAdmin](https://github.com/GhostPack/RestrictedAdmin) | 远程启用受限管理员模式的C#工具 |
+| [RunasCs](https://github.com/antonioCoco/RunasCs) | 用显式凭据以其他权限运行进程的工具 |
+| [SafetyKatz](https://github.com/GhostPack/SafetyKatz) | 改版Mimikatz配.NET加载器的组合 |
+| [SauronEye](https://github.com/vivami/SauronEye) | 按关键词搜索含口令等文件的工具 |
+| [SearchOutlook](https://github.com/RedLectroid/SearchOutlook) | 在运行中的Outlook里按关键词搜索 |
+| [ShadowSpray](https://github.com/Dec0ne/ShadowSpray) | 全域名喷洒影子凭据滥用写权限的工具 |
+| [SharpBypassUAC](https://github.com/FatRodzianko/SharpBypassUAC) | 集成多种手法的C# UAC绕过工具 |
+| [SharpCloud](https://github.com/chrismaddalena/SharpCloud) | 检查云凭据文件是否存在的C#工具 |
+| [SharpCookieMonster](https://github.com/riskydissonance/SharpCookieMonster) | 从Chrome中提取Cookie的C#工具 |
+| [SharpDump](https://github.com/GhostPack/SharpDump) | PowerSploit转储功能的C#移植版 |
+| [SharpEDRChecker](https://github.com/PwnDexter/SharpEDRChecker) | 检查进程与DLL元数据识别EDR的工具 |
+| [SharpEventPersist](https://github.com/improsec/SharpEventPersist) | 把shellcode藏进事件日志做持久化 |
+| [SharpExec](https://github.com/anthemtotheego/SharpExec) | 辅助横向移动的进攻性C#工具集 |
+| [SharpExfiltrate](https://github.com/Flangvik/SharpExfiltrate) | 经可信通道模块化外传数据的C#框架 |
+| [SharpGPOAbuse](https://github.com/ReversecLabs/SharpGPOAbuse) | 利用GPO编辑权限攻击其管控对象 |
+| [SharpHide](https://github.com/outflanknl/SharpHide) | 创建隐藏注册表键以迷惑取证的工具 |
+| [SharpKatz](https://github.com/b4rtik/SharpKatz) | 移植Mimikatz多条命令的C#工具 |
+| [SharpMove](https://github.com/0xthirteen/SharpMove) | 经WMI与DCOM等做远程执行的.NET工具 |
+| [SharpNoPSExec](https://github.com/juliourena/SharpNoPSExec) | 复用已停服务实现无文件横向移动 |
+| [SharpPrinter](https://github.com/rvrsh3ll/SharpPrinter) | 枚举域内网络打印机的控制台工具 |
+| [SharpRDPHijack](https://github.com/bohops/SharpRDPHijack) | 劫持他人RDP会话的概念验证工具 |
+| [SharpRoast](https://github.com/GhostPack/SharpRoast) | 已弃用的Kerberoasting C#移植版 |
+| [SharpShares](https://github.com/mitchmoser/SharpShares) | 多线程枚举域内可访问共享的工具 |
+| [SharpSphere](https://github.com/JamesCooteUK/SharpSphere) | 用于攻击vCenter的.NET工具 |
+| [SharpStay](https://github.com/0xthirteen/SharpStay) | 安装多种持久化方式的.NET工具 |
+| [PEASS-ng](https://github.com/peass-ng/PEASS-ng) | Win与Linux及macOS提权检查脚本套件 |
+| [SharpTokenFinder](https://github.com/HuskyHacks/SharpTokenFinder) | 从Office桌面应用窃取M365访问令牌 |
+| [SharpWebServer](https://github.com/mgeeky/SharpWebServer) | 捕获Net-NTLM哈希的红队WebDAV服务 |
+| [SharpWifiGrabber](https://github.com/r3nhat/SharpWifiGrabber) | 明文导出主机已存Wi-Fi口令的工具 |
+| [SharpWSUS](https://github.com/nettitude/SharpWSUS) | 经WSUS实现横向移动的C#工具 |
+| [SigmaPotato](https://github.com/tylerdotrar/SigmaPotato) | 支持PowerShell与.NET反射的土豆提权 |
+| [Snaffler](https://github.com/SnaffCon/Snaffler) | 在共享中搜找凭据等战利品的红队工具 |
+| [StandIn](https://github.com/FuzzySecurity/StandIn) | .NET 3.5/4.5的AD后渗透小工具集 |
+| [SweetPotato](https://github.com/CCob/SweetPotato) | 从本地服务提权到SYSTEM的土豆工具 |
+| [Rubeus](https://github.com/GhostPack/Rubeus) | Kerberos交互与滥用的C#工具集 |
+| [Seatbelt](https://github.com/GhostPack/Seatbelt) | 执行主机安全检查项目的C#工具 |
+| [SharpDPAPI](https://github.com/GhostPack/SharpDPAPI) | Mimikatz部分DPAPI功能的C#移植 |
+| [SharpUp](https://github.com/GhostPack/SharpUp) | PowerUp多项功能的C#移植版 |
+| [SharpWMI](https://github.com/GhostPack/SharpWMI) | 实现多种WMI操作的C#工具集 |
+| [SharpHound](https://github.com/SpecterOps/SharpHound) | BloodHound的C#数据收集器 |
+| [SharpHound3](https://github.com/BloodHoundAD/SharpHound3) | BloodHound第三版的C#数据收集器 |
+| [SharPersist](https://github.com/mandiant/SharPersist) | C#编写的Windows持久化工具包 |
+| [nopowershell](https://github.com/bitsadmin/nopowershell) | 用C#重写PowerShell的红队工具 |
+| [KrbRelayUp](https://github.com/Dec0ne/KrbRelayUp) | LDAP未签名环境下的通杀本地提权 |
+| [SharpMapExec](https://github.com/cube0x0/SharpMapExec) | C#编写的CrackMapExec改进版工具 |
+| [SharpSCCM](https://github.com/Mayyhem/SharpSCCM) | 用于与SCCM交互的C#实用工具 |
+| [SQLRecon](https://github.com/skahwah/SQLRecon) | 面向侦察与后渗透的MSSQL工具包 |
+| [SharpView](https://github.com/tevora-threat/SharpView) | harmj0y PowerView的C#实现 |
+| [SharpSecDump](https://github.com/G0ldenGunSec/SharpSecDump) | secretsdump远程转储功能的.NET移植 |
+| [SharpRDP](https://github.com/0xthirteen/SharpRDP) | 经RDP认证执行命令的.NET控制台程序 |
+| [SharpLAPS](https://github.com/swisskyrepo/SharpLAPS) | 从LDAP取回LAPS口令的C#工具 |
 | [kneejerk](https://github.com/mattmillerai/kneejerk) | 扫描JS包提取密钥端点与主机名 |
 | [awtest](https://github.com/mattmillerai/awtest) | 枚举AWS凭据权限的渗透测试工具 |
 | [ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | LLM与RAG及智能体安全实战实验室 |

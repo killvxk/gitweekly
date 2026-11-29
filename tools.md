@@ -85,6 +85,7 @@
 | [SharpSecDump](https://github.com/G0ldenGunSec/SharpSecDump) | secretsdump远程转储功能的.NET移植 |
 | [SharpRDP](https://github.com/0xthirteen/SharpRDP) | 经RDP认证执行命令的.NET控制台程序 |
 | [SharpLAPS](https://github.com/swisskyrepo/SharpLAPS) | 从LDAP取回LAPS口令的C#工具 |
+| [Sharp-SMBExec](https://github.com/checkymander/Sharp-SMBExec) | 实现SMBExec的C#横向移动模块 |
 | [kneejerk](https://github.com/mattmillerai/kneejerk) | 扫描JS包提取密钥端点与主机名 |
 | [awtest](https://github.com/mattmillerai/awtest) | 枚举AWS凭据权限的渗透测试工具 |
 | [ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | LLM与RAG及智能体安全实战实验室 |

@@ -5446,5 +5446,11 @@
   "https://github.com/atredispartners/flamingo": "捕获网络中各协议广播凭据的嗅探工具",
   "https://github.com/kagexai/mirage": "对网页内AI应用做红队评测的浏览器扩展",
   "https://github.com/agivanttechnologies/SlopSquatShield": "拦截AI代理安装仿冒包名的防投毒工具",
-  "https://github.com/ysrc/xunfeng": "企业内网资产识别与巡航扫描系统"
+  "https://github.com/ysrc/xunfeng": "企业内网资产识别与巡航扫描系统",
+  "https://github.com/ekomsSavior/Sad-Girls-0day-Club": "Cacti未修补SQL注入0day的PoC仓库",
+  "https://positive.security/blog/banking-ai-xss": "银行AI聊天机器人经交易备注触发XSS",
+  "https://positive.security/blog/svdb": "用LLM结构化补全CVE与GHSA漏洞数据",
+  "https://github.com/Re13orn/IPA-Decrypt": "下载并解密App Store应用安装包",
+  "https://github.com/yt1988/who-are-you": "检测网站对你做指纹画像的隐私自检工具",
+  "https://github.com/melvinsh/worse_finder": "经worse_query沙箱逃逸浏览应用容器"
 }

@@ -2,6 +2,7 @@
 
 | 链接 | 描述 |
 |------|------|
+| [Sad-Girls-0day-Club](https://github.com/ekomsSavior/Sad-Girls-0day-Club) | Cacti未修补SQL注入0day的PoC仓库 |
 | [fastx32shell](https://github.com/bandrel/fastx32shell) | FastX文件读取与命令执行复现工具 |
 | [netgear-r8500-preauth-rce](https://github.com/ejfkdev/netgear-r8500-preauth-rce) | Netgear R8500未认证到root的利用链 |
 | [redmi_wifi_ssh](https://github.com/ejfkdev/redmi_wifi_ssh) | 红米AX6000路由一键开启root SSH |

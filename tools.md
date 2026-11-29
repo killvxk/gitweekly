@@ -2,6 +2,9 @@
 
 | 文章 | 简介 |
 |------|------|
+| [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) | 下载并解密App Store应用安装包 |
+| [who-are-you](https://github.com/yt1988/who-are-you) | 检测网站对你做指纹画像的隐私自检工具 |
+| [worse_finder](https://github.com/melvinsh/worse_finder) | 经worse_query沙箱逃逸浏览应用容器 |
 | [masstin](https://github.com/jupyterj0nes/masstin) | 跨平台日志与镜像取证的横向移动追踪 |
 | [zaun](https://github.com/maurizi0/zaun) | 管控AI代理网络访问的HTTP代理防火墙 |
 | [payload-development-lab](https://github.com/r1k0t3k1/payload-development-lab) | AWS上可抛弃的载荷开发测试环境搭建 |

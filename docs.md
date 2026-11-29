@@ -2,6 +2,8 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Positive Security 银行AI XSS](https://positive.security/blog/banking-ai-xss) | 银行AI聊天机器人经交易备注触发XSS |
+| [Positive Security SVDB](https://positive.security/blog/svdb) | 用LLM结构化补全CVE与GHSA漏洞数据 |
 | [OpenSec NFS2ROOT](https://opensec.in/blog/nfs2root-cve-2026-99362) | Linux nfsd预认证堆溢出远程Root披露 |
 | [Previdian Cacti 0day](https://blog.previdian.com/cacti-zero-day-what-we-know-so-far/) | Cacti未认证SQL注入0day现状与探测 |
 | [Calif Tor Browser去匿名化](https://calif.io/blog/tor-browser-ip-leak) | Tor Browser一键泄漏真实IP的漏洞研究 |

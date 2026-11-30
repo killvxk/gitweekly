@@ -5453,5 +5453,8 @@
   "https://github.com/Re13orn/IPA-Decrypt": "下载并解密App Store应用安装包",
   "https://github.com/yt1988/who-are-you": "检测网站对你做指纹画像的隐私自检工具",
   "https://github.com/melvinsh/worse_finder": "经worse_query沙箱逃逸浏览应用容器",
-  "https://github.com/checkymander/Sharp-SMBExec": "实现SMBExec的C#横向移动模块"
+  "https://github.com/checkymander/Sharp-SMBExec": "实现SMBExec的C#横向移动模块",
+  "https://github.com/samugit83/redamon": "开源AI渗透测试框架自动利用攻击面",
+  "https://github.com/sepiol026-wq/Kestrel": "自主AI渗透与红队漏洞研究代理",
+  "https://securitylog.sva.de/2026/offsec/veeam-backup-for-m365-credential-dumping/": "Veeam备份服务器失陷后的凭证窃取"
 }

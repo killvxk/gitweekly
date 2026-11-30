@@ -2,6 +2,7 @@
 
 | 文章 | 简介 |
 |------|------|
+| [SVA Veeam M365凭证窃取](https://securitylog.sva.de/2026/offsec/veeam-backup-for-m365-credential-dumping/) | Veeam备份服务器失陷后的凭证窃取 |
 | [Positive Security 银行AI XSS](https://positive.security/blog/banking-ai-xss) | 银行AI聊天机器人经交易备注触发XSS |
 | [Positive Security SVDB](https://positive.security/blog/svdb) | 用LLM结构化补全CVE与GHSA漏洞数据 |
 | [OpenSec NFS2ROOT](https://opensec.in/blog/nfs2root-cve-2026-99362) | Linux nfsd预认证堆溢出远程Root披露 |

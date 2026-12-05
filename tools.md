@@ -7,7 +7,6 @@
 | [red-book](https://github.com/v4resk/red-book) | 红队攻防知识手册与实战技巧合集 |
 | [Abracadabra](https://github.com/sheepchef/abracadabra) | 把文本加密为古文风格的魔曰工具 |
 | [sfdc-autoprobe](https://github.com/adityatelange/sfdc-autoprobe) | Salesforce体验云站点攻击面探测 |
-| [Lab-RATS](https://github.com/k4n3co/lab-rats) | Android远程管理监控C2实验框架 |
 | [HIRIS](https://github.com/k3ystr0k3r/hiris) | Linux主机入侵响应与隔离系统 |
 | [quantum-scan-cli](https://github.com/hard-keel/quantum-scan-cli) | 扫描量子计算可破解的弱加密配置 |
 | [xpf](https://github.com/psaab/xpf) | Junos风格的有状态防火墙实现 |

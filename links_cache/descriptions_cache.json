@@ -5588,5 +5588,7 @@
   "https://gitlab.com/darkradarcom/third-party-risk": "监控第三方供应商风险的SaaS平台",
   "https://gitlab.com/darkradarcom/executive-protection": "保护高管数字暴露面的风险监控平台",
   "https://github.com/28zaaky/imsicatcher": "部署伪GSM基站拦截短信与设备",
-  "https://github.com/nvidia/product-security": "NVIDIA产品安全公告与CVE仓库"
+  "https://github.com/nvidia/product-security": "NVIDIA产品安全公告与CVE仓库",
+  "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47": "GeoServer漏洞PoC阶段分析",
+  "https://github.com/cubecart/v6/security/advisories/GHSA-86w8-pwv3-4vph": "CubeCart预认证RCE在野利用"
 }

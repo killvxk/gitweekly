@@ -2,6 +2,8 @@
 
 | 文章 | 简介 |
 |------|------|
+| [GeoServer GHSA-39mw-5chv-jh47](https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47) | GeoServer漏洞PoC阶段分析 |
+| [CubeCart GHSA-86w8-pwv3-4vph](https://github.com/cubecart/v6/security/advisories/GHSA-86w8-pwv3-4vph) | CubeCart预认证RCE在野利用 |
 | [Microsoft ARTEX防御](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) | 微软ARTEX防御框架的检测与响应 |
 | [SANS PHP混淆器后门](https://isc.sans.edu/diary/rss/33556) | PHP混淆器后门机制与检测分析 |
 | [x64dbg调试器](https://www.darknet.org.uk/2026/11/x64dbg-open-source-windows-debugger/) | x64dbg开源调试器的下载与脚本调试 |

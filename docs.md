@@ -2,6 +2,46 @@
 
 | 文章 | 简介 |
 |------|------|
+| [musl vs glibc 动态链接器](https://forum.butian.net/share/5142) | musl与glibc动态链接器差异及审计 |
+| [ThreatPodium 12-04日报](https://threatpodium.com/threat-intelligence-report-2026-12-04/) | ThreatPodium日报三KEV与361受害者 |
+| [SOCRadar KMEX行动](https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/) | KMEX行动泄露墨西哥IMSS 2.8亿记录 |
+| [Seebug 3542 MCP工具分析](https://paper.seebug.org/3542) | 面向互联网规模的MCP工具自动化安全分析 |
+| [FineReport插件RCE](https://xz.aliyun.com/news/93537) | FineReport报表插件RCE复现分析 |
+| [FrontMCP沙箱逃逸](https://xz.aliyun.com/news/93564) | FrontMCP沙箱逃逸到宿主命令执行 |
+| [Tomcat历史漏洞审计](https://xz.aliyun.com/news/93567) | Apache Tomcat历史漏洞根因与审计清单 |
+| [Claude Code Auto模式RCE](https://xz.aliyun.com/news/93568) | Claude Code Auto模式RCE链复现 |
+| [HFS会话伪造](https://xz.aliyun.com/news/93569) | HFS CVE-2026-61500会话伪造分析 |
+| [AgentDock未授权RCE](https://xz.aliyun.com/news/93578) | AgentDock未授权RCE漏洞分析 |
+| [Anthropic honeytokens](https://www.anthropic.com/research/honeytokens) | 用蜜标与推理钩子约束AI智能体 |
+| [Talos UAT-10147 攻击链复盘](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/) | 用AI反制AI复盘UAT-10147攻击链 |
+| [Talos UAT-10147 智能体AI](https://blog.talosintelligence.com/uat-10147-chinese-speaking-adversary-integrates-agentic-ai-into-post-compromise-operations/) | 讲中文攻击者将智能体AI融入后渗透 |
+| [Seebug 3541 激活值监控](https://paper.seebug.org/3541) | 通过监控激活值实时检测网络滥用 |
+| [WireGuard v2 后量子计划](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) | WireGuard后量子迁移计划讨论 |
+| [Minifilter Rootkits](https://sakouk.me/blog/2026/rootkit.html) | Win11微过滤器Rootkit与测试模式绕过 |
+| [ESET TZRat](https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/) | TZRat安卓远控无提示直播屏幕 |
+| [Huntress 设备代码钓鱼](https://www.huntress.com/blog/device-code-phishing-m365-registrations) | 设备代码钓鱼在Entra注册恶意设备 |
+| [Anthropic 逻辑漏洞发现](https://www.anthropic.com/research/finding-logic-bugs) | 用LLM发现逻辑漏洞的四种方法评测 |
+| [Ping Me to Take You Over](https://blog.voorivex.team/ping-me-to-take-you-over) | 用HTML ping属性实现一键跳转与泄露 |
+| [Kudelski WP Rocket RCE](https://kudelskisecurity.com/research/critical-wp-rocket-plugin-flaw-allows-unauthenticated-remote-code-execution-under-active-attack) | WP Rocket未认证RCE在野利用分析 |
+| [Seebug 3540 LLM提示注入防御](https://paper.seebug.org/3540) | 面向LLM智能体抵御间接提示注入的内核层运行时防御 |
+| [PortSwigger HyperText Mischief](https://portswigger.net/research/hypertext-mischief-language) | 攻击十五款HTML净化器的绕过研究 |
+| [漏洞FUD批评](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/) | 对漏洞恐惧炒作现象的批评与反思 |
+| [OffSec Node2Shell](https://www.offsec.com/blog/node2shell-the-brotli-decoder-flaw-cve2026111497/) | Node2Shell Brotli解码缺陷复盘 |
+| [iCloud家庭共享逻辑漏洞](https://infosecwriteups.com/apple-hof-july-2026-a-logic-flaw-in-icloud-family-sharing-b2400549fe2c) | iCloud家庭共享逻辑漏洞的HOF分析 |
+| [Tally IRAS硬编码密钥](https://infosecwriteups.com/tally-iras-hardcoded-production-secrets-a64721f81c81) | Tally IRAS硬编码生产密钥的审计 |
+| [PCTF2026密码题解](https://xz.aliyun.com/news/93550) | PCTF2026密码题解与攻击思路 |
+| [PCTF2026密码题解二](https://xz.aliyun.com/news/93551) | PCTF2026密码题解与推导过程 |
+| [Seebug 3539 组织韧性](https://paper.seebug.org/3539) | 通过沉浸式训练构建组织网络韧性 |
+| [Anthropic 服务器固件漏洞](https://www.anthropic.com/research/server-firmware-vulnerability) | AI发现并修复服务器固件18年漏洞 |
+| [OutsideIn](https://vespalec.com/blog/outside-in/) | Win11无驱动进程防篡改机制与绕过 |
+| [契约锁电子签章](https://xz.aliyun.com/news/93401) | 契约锁电子签章补丁逆向与残留风险 |
+| [xedr轻量EDR](https://xz.aliyun.com/news/93454) | 基于ETW与行为序列的轻量EDR设计 |
+| [Qwen3思维链伪造](https://xz.aliyun.com/news/93535) | Qwen3思维链伪造注入越权实测 |
+| [Packet Pilot WP Rocket RCE](https://packet-pilot.net/column/wp-rocket-rce/) | 从补丁对比拆解WP Rocket RCE |
+| [WP Rocket 残留暴露检查](https://techhelp.ca/wp-rocket-vulnerability-active-exploitation/) | WP Rocket漏洞修补后的残留暴露检查 |
+| [CertiK Weight2Shell](https://www.certik.com/blog/weight2shell-how-floating-point-differences-can-trigger-llm-backdoors) | 相同权重不同硬件触发LLM后门行为 |
+| [Schneier AI与密码学](https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html) | Schneier评AI破解密码学传闻 |
+| [单参数绕过访问控制](https://infosecwriteups.com/one-parameter-one-request-how-i-bypassed-access-controls-and-unlocked-a-restricted-ai-feature-67bee6ef87d3) | 单参数请求绕过访问控制解锁AI功能 |
 | [SVA Veeam M365凭证窃取](https://securitylog.sva.de/2026/offsec/veeam-backup-for-m365-credential-dumping/) | Veeam备份服务器失陷后的凭证窃取 |
 | [Positive Security 银行AI XSS](https://positive.security/blog/banking-ai-xss) | 银行AI聊天机器人经交易备注触发XSS |
 | [Positive Security SVDB](https://positive.security/blog/svdb) | 用LLM结构化补全CVE与GHSA漏洞数据 |

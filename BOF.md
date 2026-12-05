@@ -2,6 +2,7 @@
 
 | 文章 | 简介 |
 |------|------|
+| [SilentChrome-BOF](https://github.com/kingofthenops/silentchrome-bof) | 不驱动Chrome UI写入扩展与配置的BOF |
 | [AddDefenderExclusions-BOF](https://github.com/Like0x/AddDefenderExclusions-BOF) | 给Defender添加排除项的BOF工具 |
 | [adduserbysamr-bof](https://github.com/AgeloVito/adduserbysamr-bof) | 经SAMR远程加用户入本地组的BOF |
 | [ASRenum-BOF](https://github.com/mlcsec/ASRenum-BOF) | 识别ASR规则动作与排除位置的BOF |

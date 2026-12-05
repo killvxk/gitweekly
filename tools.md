@@ -2,6 +2,9 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Anthropic honeytokens](https://github.com/anthropics/honeytokens) | 用推理钩子实现蜜标检测AI越权 |
+| [OutsideIn](https://github.com/svespalec/OutsideIn) | Win11无驱动进程防篡改机制PoC |
+| [VoidBox](https://github.com/ParityLock/VoidBox) | 本地Windows Sandbox恶意软件分析工具 |
 | [IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) | 下载并解密App Store应用安装包 |
 | [who-are-you](https://github.com/yt1988/who-are-you) | 检测网站对你做指纹画像的隐私自检工具 |
 | [worse_finder](https://github.com/melvinsh/worse_finder) | 经worse_query沙箱逃逸浏览应用容器 |

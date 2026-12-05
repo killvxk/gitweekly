@@ -2,6 +2,54 @@
 
 | 文章 | 简介 |
 |------|------|
+| [copy-as-python-requests-ng](https://github.com/lukasz-rybak/copy-as-python-requests-ng) | Burp插件把请求转为Python脚本 |
+| [RedWitness](https://github.com/capture0x/redwitness) | AI渗透测试平台检测提示注入与数据泄露 |
+| [red-book](https://github.com/v4resk/red-book) | 红队攻防知识手册与实战技巧合集 |
+| [Abracadabra](https://github.com/sheepchef/abracadabra) | 把文本加密为古文风格的魔曰工具 |
+| [sfdc-autoprobe](https://github.com/adityatelange/sfdc-autoprobe) | Salesforce体验云站点攻击面探测 |
+| [Lab-RATS](https://github.com/k4n3co/lab-rats) | Android远程管理监控C2实验框架 |
+| [HIRIS](https://github.com/k3ystr0k3r/hiris) | Linux主机入侵响应与隔离系统 |
+| [quantum-scan-cli](https://github.com/hard-keel/quantum-scan-cli) | 扫描量子计算可破解的弱加密配置 |
+| [xpf](https://github.com/psaab/xpf) | Junos风格的有状态防火墙实现 |
+| [Vulnerability-Exposure-MCP](https://github.com/mrfrazer25/vulnerability-exposure-mcp) | MCP服务器检查IP与CVE暴露 |
+| [Vulnerability-Exposure-Analyzer](https://github.com/mrfrazer25/vulnerability-exposure-analyzer) | AI智能体分析IP与CVE暴露 |
+| [Enhanced-HIBP-Checker](https://github.com/mrfrazer25/enhanced-hibp-checker) | PyQt桌面端HIBP账号泄露检查 |
+| [Auto-Defender](https://github.com/mrfrazer25/auto-defender) | Suricata威胁检测与响应控制台 |
+| [AD-Genesis](https://github.com/adityabhatt3010/ad-genesis) | PowerShell自动化AD用户与组管理 |
+| [CyberStrikeAI](https://github.com/sycun/cyberstrikeai) | 个人维护的AI红队与安全测试主线 |
+| [Kerberos](https://github.com/strongwind1/kerberos) | AD Kerberos协议内部与攻击参考 |
+| [gguf-radar](https://github.com/root0ne/gguf-radar) | 检查GGUF模型文件中的隐藏恶意 |
+| [advent-of-cve](https://github.com/e-minguez/advent-of-cve) | openSUSE每日CVE安全谜题日历 |
+| [wapscan](https://gitlab.com/zentrocdot/wapscan) | 无线接入点扫描与信道安全分析工具 |
+| [KittyV8Debugger](https://github.com/sia-iotechnology/kittyv8debugger) | V8与浏览器漏洞利用研究调试扩展 |
+| [SadServers](https://github.com/sadservers/sadservers) | Linux与DevOps故障排查场景平台 |
+| [android-preprovision-escape](https://github.com/majorjayyy1/android-preprovision-escape) | Android预配置向导的跨OEM逃逸 |
+| [semantic-firewall-mcp](https://github.com/instabaines/semantic-firewall-mcp) | MCP工具调用的意图级授权防火墙 |
+| [J-Anchor](https://github.com/ubc-tea/j-anchor) | 用J空间选择性拒答防御预填充攻击 |
+| [LotAGuard](https://github.com/jeremy1392/lotaguard) | 桥接MCP与内核遥测的运行时监控 |
+| [leaktap](https://github.com/vssinghh/leaktap) | 防止AI编码代理泄露密钥的CLI |
+| [miou-detection](https://github.com/apiiro/miou-detection) | MIOU MCP恶意操作检测规则集 |
+| [security_content](https://github.com/splunk/security_content) | Splunk安全检测内容与用例库 |
+| [IPGlobe](https://github.com/blackploit/ipglobe) | 按地理位置浏览与探索IP地址段 |
+| [js-xss](https://github.com/leizongmin/js-xss) | 白名单配置净化不可信HTML防XSS |
+| [HimitsuObfuscator](https://github.com/himitsushell/himitsuobfuscator) | 基于LLVM17的白名单C/C++混淆器 |
+| [antisamy](https://github.com/nahsra/antisamy) | 可配置的不可信HTML快速清洗库 |
+| [ammonia](https://github.com/rust-ammonia/ammonia) | 修复并加固不可信HTML的Rust库 |
+| [html-sanitizer](https://github.com/symfony/html-sanitizer) | Symfony的面向对象HTML净化API |
+| [Axiom Ultra](https://gitlab.com/whereisxuezugi/axiom) | 基于证据与智能体的安全研究流水线 |
+| [HtmlSanitizer](https://github.com/mganss/htmlsanitizer) | .NET的HTML清洗与XSS防护库 |
+| [Sentinel Pi](https://gitlab.com/dobybaxter127/sentinelpi) | 个人CLI网络实验与安全学习平台 |
+| [zimbra-vulnerability-tracker](https://github.com/jburgess-r7/zimbra-vulnerability-tracker) | Zimbra漏洞跟踪与PoC分析仓库 |
+| [open-suite](https://github.com/scottsturrock/open-suite) | 开源Burp Suite替代的Web安全套件 |
+| [ArtexPot](https://github.com/nebusec/artexpot) | 能反向欺骗攻击智能体的蜜罐工具 |
+| [openness-collector](https://github.com/s4e-io/openness-collector) | 收集Linux与Windows主机证据的工具 |
+| [Phishing and Brand Protection](https://gitlab.com/darkradarcom/phishing-brand-protection) | 监控仿冒品牌域名与钓鱼页面的平台 |
+| [Threat Intelligence](https://gitlab.com/darkradarcom/threat-intelligence) | 跟踪勒索组织与威胁指标的情报平台 |
+| [Attack Surface Management](https://gitlab.com/darkradarcom/attack-surface-management) | 发现与管理组织外部攻击面的平台 |
+| [Third-Party Risk](https://gitlab.com/darkradarcom/third-party-risk) | 监控第三方供应商风险的SaaS平台 |
+| [Executive Protection](https://gitlab.com/darkradarcom/executive-protection) | 保护高管数字暴露面的风险监控平台 |
+| [IMSIcatcher](https://github.com/28zaaky/imsicatcher) | 部署伪GSM基站拦截短信与设备 |
+| [product-security](https://github.com/nvidia/product-security) | NVIDIA产品安全公告与CVE仓库 |
 | [Anthropic honeytokens](https://github.com/anthropics/honeytokens) | 用推理钩子实现蜜标检测AI越权 |
 | [OutsideIn](https://github.com/svespalec/OutsideIn) | Win11无驱动进程防篡改机制PoC |
 | [VoidBox](https://github.com/ParityLock/VoidBox) | 本地Windows Sandbox恶意软件分析工具 |

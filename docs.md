@@ -2,6 +2,46 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Microsoft ARTEX防御](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) | 微软ARTEX防御框架的检测与响应 |
+| [SANS PHP混淆器后门](https://isc.sans.edu/diary/rss/33556) | PHP混淆器后门机制与检测分析 |
+| [x64dbg调试器](https://www.darknet.org.uk/2026/11/x64dbg-open-source-windows-debugger/) | x64dbg开源调试器的下载与脚本调试 |
+| [xben LFI到RCE](https://xz.aliyun.com/news/93538) | xben靶场LFI到RCE的文件投毒链 |
+| [栈迁移与ret2csu](https://xz.aliyun.com/news/93533) | 栈迁移与ret2csu控制执行流分析 |
+| [高校热身赛Crypto](https://xz.aliyun.com/news/93531) | 高校热身赛Crypto方向WriteUp |
+| [Nature RSA争议](https://www.anquanke.com/post/id/316589) | Nature报道RSA被攻破的密码学争议 |
+| [ARTEX后十个项目](https://horizon3.ai/intelligence/blogs/what-comes-after-artex/) | ARTEX之后的十个安全项目复盘 |
+| [Quarkslab卡车盒子](http://blog.quarkslab.com/how-to-fit-a-truck-in-a-box.html) | Quarkslab把卡车装进盒子的研究 |
+| [SentinelOne LLM逆向](https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/) | 开源工具对抗AI辅助逆向工程的分析 |
+| [PortSwigger赏金网站](https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me) | 漏洞赏金网站试图攻击研究者的经历 |
+| [Burp测试MCP服务器](https://blog.includesecurity.com/2026/11/testing-mcp-servers-with-burp-suite/) | 用Burp Suite测试MCP服务器的实践 |
+| [Anthropic格密码FAQ](https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security) | Anthropic格密码论文的FAQ解读 |
+| [遗留修复转AI智能体](https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange) | 把遗留修复手册转成可共享AI智能体 |
+| [Agent安全三要素](https://www.anquanke.com/post/id/316601) | Agent安全致命三要素的防御实践 |
+| [SoftwareOK攻击链](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/) | SoftwareOK攻击链与Python RAT |
+| [AI框架攻击Linux](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) | AI辅助框架针对Linux系统的攻击 |
+| [Horizon3 CVE-2026-21606](https://horizon3.ai/attack-research/vulnerabilities/cve-2026-21606/) | CVE-2026-21606漏洞攻击面分析 |
+| [SaaS安全与AI智能体](https://www.guidepointsecurity.com/blog/ai-agent-security-saas/) | 把SaaS安全扩展到AI智能体 |
+| [非人类身份安全](https://www.guidepointsecurity.com/blog/non-human-identities-agentic-ai-idc-research/) | 智能体时代非人类身份的安全准备 |
+| [Q3漏洞与利用态势](https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/) | 2026年第三季度漏洞与利用态势回顾 |
+| [ToB谈Anthropic格密码](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/) | ToB谈Anthropic格密码结果 |
+| [Binary Ninja DSP分析](https://binary.ninja/2026/12/01/context-aware-dsp-analysis.html) | Binary Ninja的TMS320 C6x分析 |
+| [企业级CVE验证](https://www.netspi.com/blog/executive-blog/secure-code-review/validating-cve-findings-at-enterprise-scale-blind-spots-reachability-and-false-negatives/) | 企业级CVE验证的盲区与假阴性 |
+| [SSH猜测AI账户](https://isc.sans.edu/diary/rss/33570) | SSH僵尸网络猜测AI智能体账户 |
+| [密码学弱点非关键](https://isc.sans.edu/diary/rss/33562) | 重大密码学弱点的非关键安全评估 |
+| [漏洞披露与利用脱节](https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality) | 漏洞披露营销与实际利用之间的脱节 |
+| [EAGERBEE与PhantomNet](https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/) | EAGERBEE与PhantomNet后门关联 |
+| [SentinelOne后量子](https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/) | SentinelOne响应NSA后量子号召 |
+| [eMudhra私钥发现](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) | eMudhra d=4私钥的发现过程 |
+| [关键漏洞长期未修复](https://checkmarx.com/blog/why-critical-vulnerabilities-stay-open-after-everyone-agrees-they-matter/) | 关键漏洞达成共识后仍长期未修复 |
+| [Yes回应深入挖掘](https://isc.sans.edu/diary/rss/33568) | 从Yes回应到深入挖掘的追踪线索 |
+| [Shell探测蜜罐指纹](https://isc.sans.edu/diary/rss/33546) | Shell探测暴露蜜罐指纹的观察 |
+| [AI与后量子密码敏捷性](https://www.guidepointsecurity.com/blog/ai-post-quantum-cryptography-and-crypto-agility/) | AI与后量子密码敏捷性的组织准备 |
+| [密码学分析资料指针](https://shostack.org/blog/pointers-to-cryptographic-analysis/) | 密码学分析方向的入门资料与指针 |
+| [WiFi蓝牙探测警车](https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html) | 用WiFi与蓝牙探测警车的研究 |
+| [Keycloak暴露风险](https://isc.sans.edu/diary/rss/33576) | 把Keycloak暴露到互联网的风险 |
+| [金融行业安全月报](https://blog.netlab.360.com/jin-rong-xing-ye-wang-luo-an-quan-jian-ce-yue-bao-202611/) | 金融行业网络安全监测十一月月报 |
+| [扩展AppSec工具链](https://checkmarx.com/blog/read-before-you-expand-your-appsec-harness/) | 扩展AppSec工具链前的必读建议 |
+| [SSL证书类型解析](https://blog.sucuri.net/2026/12/types-of-ssl-certificates-explained-dv-ov-ev-wildcard-and-san.html) | DV/OV/EV与通配符SSL证书解析 |
 | [musl vs glibc 动态链接器](https://forum.butian.net/share/5142) | musl与glibc动态链接器差异及审计 |
 | [ThreatPodium 12-04日报](https://threatpodium.com/threat-intelligence-report-2026-12-04/) | ThreatPodium日报三KEV与361受害者 |
 | [SOCRadar KMEX行动](https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/) | KMEX行动泄露墨西哥IMSS 2.8亿记录 |

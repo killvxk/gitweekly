@@ -2,6 +2,7 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Ptswarm CVE-2026-113915](https://ptswarm.com/blog/cve-2026-113915-racing-mediaanalysisd-to-exfiltrate-the-ios-photo-library/) | mediaanalysisd竞态泄露iOS相册 |
 | [GeoServer GHSA-39mw-5chv-jh47](https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47) | GeoServer漏洞PoC阶段分析 |
 | [CubeCart GHSA-86w8-pwv3-4vph](https://github.com/cubecart/v6/security/advisories/GHSA-86w8-pwv3-4vph) | CubeCart预认证RCE在野利用 |
 | [Microsoft ARTEX防御](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) | 微软ARTEX防御框架的检测与响应 |

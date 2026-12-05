@@ -2,6 +2,40 @@
 
 | 文章 | 简介 |
 |------|------|
+| [LSPrivilege](https://github.com/LSPosed/LSPrivilege) | 模块化安卓内核提权与root管理 |
+| [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | 可绕过机器人检测的隐身Chromium |
+| [ihealth-scale-bench](https://github.com/nmatt0/ihealth-scale-bench) | IHealth体脂秤加密缺陷LLM基准 |
+| [openset-llm](https://github.com/opensetlabs/openset-llm) | 纯CPU上运行的本地LLM推理服务 |
+| [xnulinux](https://github.com/AFK-surf/xnulinux) | 在Linux内核中运行XNU模块 |
+| [shard](https://github.com/maddiedreese/shard) | 跨Mac与Windows聚合算力跑GGUF |
+| [magnitude](https://github.com/magnitudedev/magnitude) | 跨GPU内存与SSD的LLM推理引擎 |
+| [skitter-creek-bath-salts](https://github.com/xoreaxeaxeax/skitter-creek-bath-salts) | 用DRAM扰动解锁CPU全部能力 |
+| [ErraticGopher](https://github.com/Gh0xE9/ErraticGopher) | 企业外部风险筛查与红队演练工具 |
+| [EagleSword](https://github.com/Gh0xE9/EagleSword) | 批量站点API与敏感信息识别工具 |
+| [NextAssets](https://github.com/Gh0xE9/NextAssets) | AI驱动的分布式资产扫描与攻击平台 |
+| [unspoken-heart](https://github.com/suki052/unspoken-heart) | 对话AI智能体的情感与欲望状态引擎 |
+| [AgentMirror](https://github.com/RuoJi6/AgentMirror) | 用AI反制红队渗透智能体的蜜罐 |
+| [SwiftWin-Studio](https://github.com/Dadon-11/SwiftWin-Studio) | 在Windows上构建与测试SwiftUI |
+| [xedr](https://github.com/k872351/xedr) | 基于ETW与行为序列的轻量EDR |
+| [PentestAI-Cage](https://github.com/LuemmelSec/PentestAI-Cage) | 用Docker与nftables隔离AI渗透代理 |
+| [llm.asm](https://github.com/alesha-pro/llm.asm) | 裸机UEFI上运行Qwen的AI操作系统 |
+| [Sophon](https://github.com/i11us0ry/Sophon) | 多Agent协作的安全测试工作台 |
+| [USBSnifferPIO_RP2040](https://github.com/angeloINTJ/USBSnifferPIO_RP2040) | RP2040 PIO被动USB 1.1抓包器 |
+| [gpt-instruct](https://github.com/MDX-Tom/gpt-instruct) | GPT系列Codex破甲提示词测试包 |
+| [Edge0](https://github.com/Edge0-AI/Edge0) | 设备端145B参数基础模型运行时 |
+| [nvdriver](https://github.com/QuixiAI/nvdriver) | Rust编写的开源NVIDIA Linux驱动 |
+| [android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 国产安卓广告与营销推送清理工具 |
+| [PhantomCtx](https://github.com/r3xmax/PhantomCtx) | Activation Context劫持规避工具 |
+| [faraday](https://github.com/infobyte/faraday) | 开源AI驱动漏洞管理与渗透平台 |
+| [code-driven-mv-skill](https://github.com/x-half/code-driven-mv-skill) | 用代码逐帧绘制音乐MV的AI技能 |
+| [PerPay](https://github.com/Mashiro0619/PerPay) | 面向个人开发者的支付宝支付系统 |
+| [ferrule-os](https://github.com/edwardwc/ferrule-os) | 面向能力的x86-64 Rust微内核 |
+| [Evihcra](https://github.com/Henglie/Evihcra) | 生成更大标准压缩包的C++工具 |
+| [assemblyline](https://github.com/CybercentreCanada/assemblyline) | 文件分类与恶意软件分析平台Assemblyline |
+| [opengame](https://github.com/nexu-io/opengame) | 面向AI编码代理的超级游戏智能体 |
+| [guoapp](https://github.com/Xanerix/guoapp) | Flutter多端独立影视应用 |
+| [iOSForensics](https://github.com/DouglasFreshHabian/iOSForensics) | Linux下的iOS设备取证与备份分析 |
+| [bpftime](https://github.com/eunomia-bpf/bpftime) | 用户态eBPF运行时与扩展框架 |
 | [copy-as-python-requests-ng](https://github.com/lukasz-rybak/copy-as-python-requests-ng) | Burp插件把请求转为Python脚本 |
 | [RedWitness](https://github.com/capture0x/redwitness) | AI渗透测试平台检测提示注入与数据泄露 |
 | [red-book](https://github.com/v4resk/red-book) | 红队攻防知识手册与实战技巧合集 |

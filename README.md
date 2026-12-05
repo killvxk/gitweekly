@@ -2,6 +2,10 @@
 
 | 链接 | 描述 |
 |------|------|
+| [CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915) | iOS相册TOCTOU泄露PoC |
+| [CVE-2026-123007](https://github.com/sfewer-r7/CVE-2026-123007) | NGINX HTTP/2整数下溢PoC |
+| [CVE-2026-126187-poc](https://github.com/briskets/CVE-2026-126187-poc) | RSC未认证RCE的PoC与实验环境 |
+| [authd_nday](https://github.com/hrtowii/authd_nday) | authd确定性LPE的0day分析 |
 | [Sad-Girls-0day-Club](https://github.com/ekomsSavior/Sad-Girls-0day-Club) | Cacti未修补SQL注入0day的PoC仓库 |
 | [fastx32shell](https://github.com/bandrel/fastx32shell) | FastX文件读取与命令执行复现工具 |
 | [netgear-r8500-preauth-rce](https://github.com/ejfkdev/netgear-r8500-preauth-rce) | Netgear R8500未认证到root的利用链 |

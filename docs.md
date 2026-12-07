@@ -2,6 +2,24 @@
 
 | 文章 | 简介 |
 |------|------|
+| [The US lock of the Web](https://ache.one/notes/the-us-lock-of-the-web) | 论美国法律对Let's Encrypt的锁定 |
+| [A Safer Setup for Vibe Coding](https://blog.baldassari.me/a-safer-setup-for-vibe-coding/) | 为氛围编程搭建更安全本地隔离环境的实践 |
+| [Have You Tried Using Your Agent?](https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/) | 从AX视角反思代理使用体验的设计 |
+| [Tao Lin 永久失业论](https://cellcog.ai/blog/anthropic-tao-lin-permanently-unemployable/) | Anthropic研究员陶林谈人类永久失业论 |
+| [Cognitive Mercantilism](https://contraptions.venkateshrao.com/p/cognitive-mercantilism) | 以重商主义类比当下AI恐慌的随笔 |
+| [What Is Qwen](https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family) | 解读阿里Qwen模型家族的科普指南 |
+| [Coding is solved](https://simonwillison.net/2026/Nov/29/lennys-podcast/) | Simon谈编码已被解决后的走向 |
+| [Passkey blues](https://ssg.dev/passkey-blues/) | passkey登录方案现存问题与吐槽 |
+| [City building games](https://www.radical-elements.com/minor-epiphanies/city-building-games-have-a-soul-problem-pt2) | 论城市建造游戏缺失灵魂问题的续篇 |
+| [EWD831](https://www.cs.utexas.edu/~EWD/transcriptions/EWD08xx/EWD831.html) | Dijkstra论为何编号应从零开始 |
+| [Zimbra 日历伪造](https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/) | Zimbra日历伪造与存储型XSS研究下篇 |
+| [OpenAI/Anthropic 密码学声明](https://openai.com/index/joint-statement-recent-advances-cryptography/) | OpenAI与Anthropic联合声明密码学进展 |
+| [GL.iNet EMQX](https://breachidents.com/incidents/glinet-nov-2026-goodcloud-rce-vendor-reverse-shells) | GL.iNet EMQX授权绕过与厂商root后门 |
+| [WP Rocket 利用拆解](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812) | 实抓WP Rocket漏洞利用链拆解 |
+| [WP Rocket RCE](https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/) | WP Rocket未认证RCE在野攻击分析 |
+| [LiteLLM GHSA-w4c7](https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8) | LiteLLM企业版未认证读文件漏洞公告 |
+| [pnpm GHSA-jg5c](https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph) | pnpm全局虚拟存储路径遍历漏洞公告 |
+| [可信根计划要求](https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md) | 可信根计划项目要求与公告变更说明 |
 | [Ptswarm CVE-2026-113915](https://ptswarm.com/blog/cve-2026-113915-racing-mediaanalysisd-to-exfiltrate-the-ios-photo-library/) | mediaanalysisd竞态泄露iOS相册 |
 | [GeoServer GHSA-39mw-5chv-jh47](https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47) | GeoServer漏洞PoC阶段分析 |
 | [CubeCart GHSA-86w8-pwv3-4vph](https://github.com/cubecart/v6/security/advisories/GHSA-86w8-pwv3-4vph) | CubeCart预认证RCE在野利用 |

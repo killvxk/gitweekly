@@ -2,6 +2,7 @@
 
 | 链接 | 描述 |
 |------|------|
+| [cve-record](https://github.com/exploitlabHQ/cve-record/tree/main) | 红队披露漏洞的公开CVE记录与公告 |
 | [CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915) | iOS相册TOCTOU泄露PoC |
 | [CVE-2026-123007](https://github.com/sfewer-r7/CVE-2026-123007) | NGINX HTTP/2整数下溢PoC |
 | [CVE-2026-126187-poc](https://github.com/briskets/CVE-2026-126187-poc) | RSC未认证RCE的PoC与实验环境 |

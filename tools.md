@@ -2,6 +2,9 @@
 
 | 文章 | 简介 |
 |------|------|
+| [grapefruit](https://github.com/ChiChou/grapefruit) | iOS与Android移动安全测试套件 |
+| [entropy](https://github.com/EwenQuim/entropy) | 扫描代码库高熵行以发现密钥的CLI |
+| [FreeHand](https://github.com/microsoft/FreeHand) | 把决策交给模型的最小化agent harness |
 | [LSPrivilege](https://github.com/LSPosed/LSPrivilege) | 模块化安卓内核提权与root管理 |
 | [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | 可绕过机器人检测的隐身Chromium |
 | [ihealth-scale-bench](https://github.com/nmatt0/ihealth-scale-bench) | IHealth体脂秤加密缺陷LLM基准 |

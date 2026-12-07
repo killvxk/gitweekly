@@ -2,6 +2,9 @@
 
 | 文章 | 简介 |
 |------|------|
+| [ForumPentest](https://github.com/lukasz-rybak/forumpentest) | 面向Web应用的仿真渗透测试靶场 |
+| [playwright-blocker](https://github.com/d4vinci/playwright-blocker) | Playwright插件库拦截广告域名与资源类型 |
+| [win32k-hook](https://github.com/gmh5225/win32k-hook) | 在进入win32k驱动前挂钩系统调用 |
 | [grapefruit](https://github.com/ChiChou/grapefruit) | iOS与Android移动安全测试套件 |
 | [entropy](https://github.com/EwenQuim/entropy) | 扫描代码库高熵行以发现密钥的CLI |
 | [FreeHand](https://github.com/microsoft/FreeHand) | 把决策交给模型的最小化agent harness |

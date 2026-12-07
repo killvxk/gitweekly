@@ -2,6 +2,13 @@
 
 | 文章 | 简介 |
 |------|------|
+| [0day Machine](https://blog.zsec.uk/hunting-cves-with-llms/) | 用LLM狩猎CVE的0day机器流水线 |
+| [nginx2root](https://qideng.substack.com/p/nginx2root-from-nginx-http2-rce-to) | 从nginx HTTP/2 RCE到宿主机root |
+| [Anti-AI tricks Part 4](https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/) | 对抗AI分析的四类隐藏技巧续篇 |
+| [伪造JWT到SQL控制台](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115) | 伪造JWT将管理API变为SQL控制台 |
+| [文件上传竞态写WebShell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d) | 利用文件上传竞态条件写入WebShell |
+| [OTP绕过指南](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9) | 漏洞猎手应知的OTP绕过测试方法 |
+| [加密通信风险](https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote) | 国会下周国防授权投票或危及加密通信 |
 | [The US lock of the Web](https://ache.one/notes/the-us-lock-of-the-web) | 论美国法律对Let's Encrypt的锁定 |
 | [A Safer Setup for Vibe Coding](https://blog.baldassari.me/a-safer-setup-for-vibe-coding/) | 为氛围编程搭建更安全本地隔离环境的实践 |
 | [Have You Tried Using Your Agent?](https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/) | 从AX视角反思代理使用体验的设计 |

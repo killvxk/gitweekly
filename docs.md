@@ -2,6 +2,26 @@
 
 | 文章 | 简介 |
 |------|------|
+| [LiteLLM企业版未认证读文件](https://pwn.watch/i/litellm-enterprise-unauth-file-read-master-key-cve-2026-145672) | LiteLLM企业版未认证读文件漏洞分析 |
+| [NebulaGraph元数据未授权](https://pwn.watch/i/nebulagraph-metad-missing-auth-cve-2026-145810) | NebulaGraph元数据服务未授权漏洞 |
+| [pnpm路径遍历分析](https://pwn.watch/i/pnpm-12-global-virtual-store-path-traversal-cve-2026-145650) | pnpm全局虚拟存储路径遍历分析 |
+| [GL.iNet KVM恶意软件](https://pwn.watch/i/glinet-goodcloud-routers-kvm-malware-nov-2026) | GL.iNet路由器KVM恶意软件事件追踪 |
+| [Alpine OpenSSH绕过](https://pwn.watch/i/alpine-openssh-musl-crypt-password-auth-bypass-nov-2026) | Alpine OpenSSH密码认证绕过分析 |
+| [Cisco邮件网关漏洞](https://pwn.watch/i/cisco-secure-email-gateway-cve-2026-76461) | Cisco邮件网关漏洞在野利用分析 |
+| [SAP NetWeaver JNDI](https://pwn.watch/i/sap-netweaver-enterprise-portal-jndi-injection-cve-2025-42884) | SAP NetWeaver JNDI注入漏洞分析 |
+| [UnrealIRCd标签响应](https://pwn.watch/i/unrealircd-6-2-7-1-labeled-response-ircop-command-cve-2026-114713) | UnrealIRCd标签化响应命令漏洞 |
+| [Acronis备份插件](https://pwn.watch/i/acronis-backup-cpanel-plesk-authz-cve-2026-87887) | Acronis备份插件授权绕过在野利用 |
+| [TeamCity代理注册](https://pwn.watch/i/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) | TeamCity代理注册认证绕过一日内利用 |
+| [OpenEMR漏洞利用](https://pwn.watch/i/openemr-exploited-cves-nov-2026) | OpenEMR漏洞被用于投递WebShell |
+| [Veeam控制台漏洞](https://pwn.watch/i/veeam-service-provider-console-cve-2026-58072-58073) | Veeam服务商控制台漏洞在野利用 |
+| [Nextcloud头像枚举](https://hackerone.com/reports/4045198) | Nextcloud头像接口用户枚举不完整修复 |
+| [Nextcloud日历接管](https://hackerone.com/reports/4047639) | Nextcloud日历接管修复不完整仍可达 |
+| [端到端加密v1元数据](https://hackerone.com/reports/4084889) | 端到端加密v1元数据分享令牌绕过 |
+| [v0.dev钩子SSRF](https://hackerone.com/reports/3757841) | v0.dev钩子SSRF经DNS重绑定绕过 |
+| [GatherPress会议链接](https://hackerone.com/reports/4032763) | GatherPress在线会议链接未授权暴露 |
+| [user_saml WebDAV](https://hackerone.com/reports/4084896) | user_saml WebDAV会话未过滤组用户 |
+| [HSTS缓存UAF](https://hackerone.com/reports/4265852) | HSTS缓存路径写回调堆UAF漏洞 |
+| [NebulaGraph VulnCheck](https://www.vulncheck.com/advisories/nebulagraph-through-3.8.0-missing-authentication-in-metad-user-management-rpcs) | NebulaGraph元数据RPC未授权通告 |
 | [0day Machine](https://blog.zsec.uk/hunting-cves-with-llms/) | 用LLM狩猎CVE的0day机器流水线 |
 | [nginx2root](https://qideng.substack.com/p/nginx2root-from-nginx-http2-rce-to) | 从nginx HTTP/2 RCE到宿主机root |
 | [Anti-AI tricks Part 4](https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/) | 对抗AI分析的四类隐藏技巧续篇 |

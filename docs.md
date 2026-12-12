@@ -2,6 +2,46 @@
 
 | 文章 | 简介 |
 |------|------|
+| [tenable patch tuesday](https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693) | 微软12月补丁日修复1323个漏洞 |
+| [tenable dont wait](https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk) | 在补丁发布前主动发现与处置风险 |
+| [tenable log4shell](https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong) | Log4Shell五年后的经验与教训 |
+| [sucuri social engineering](https://blog.sucuri.net/2026/12/what-is-social-engineering-tactics-examples-how-to-defend-your-website.html) | 社会工程攻击的典型手法与防御策略 |
+| [zeltser SSH bots AI](https://zeltser.com/ssh-bots-ai-agent-accounts) | SSH僵尸网络猜测AI智能体账户 |
+| [shostack what could go wrong AI](https://shostack.org/blog/what-could-go-wrong-ai-edition/) | 对AI系统做威胁建模与失败预判 |
+| [bfore roblox adult](https://bfore.ai/report/from-roblox-to-adult-content-in-three-seconds/) | 从Roblox到成人内容的三秒跳转 |
+| [d3lab ValleyRAT](https://www.d3lab.net/falso-avviso-dellagenzia-delle-entrate-un-allegato-zip-distribuisce-valleyrat/) | 税务通知ZIP附件投递ValleyRAT |
+| [flashpoint AI landscape](https://flashpoint.io/blog/the-2026-ai-threat-landscape-from-ai-assisted-cybercrime-to-autonomous-attacks/) | 2026年AI威胁态势与自主攻击 |
+| [flashpoint insider threats](https://flashpoint.io/blog/insider-threats-in-2026-recruitment-trends-targeted-industries-and-2027-outlook/) | 2026年内部威胁招募趋势与展望 |
+| [netspi NSA PQC](https://www.netspi.com/blog/executive-blog/ciso-perspectives/nsa-post-quantum-cryptography-advisory-what-cisos-should-do-next/) | NSA后量子密码建议的CISO行动 |
+| [netspi NemesIIS](https://www.netspi.com/blog/executive-blog/critical-vulnerability/microsoft-net-framework-asp-net-critical-rce-vulnerability-nemesiis-cve-2026-142748/) | NemesIIS未认证RCE漏洞分析 |
+| [schneier LLM privacy](https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html) | 大语言模型隐私泄露的争议与风险 |
+| [schneier AI cryptography](https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html) | AI密码学突破带来的机遇与风险 |
+| [xz Obot MCP](https://xz.aliyun.com/news/93626) | Obot把别人的MCP工具交了出去 |
+| [xz AI theft](https://xz.aliyun.com/news/93625) | 企业被AI盗走数百万元的应急复盘 |
+| [securelist Kaspersky stats](https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/) | 卡巴斯基2026年度安全统计与趋势 |
+| [trailofbits patching playbook](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/) | 从500多次修复总结的补丁手册 |
+| [trailofbits orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) | orjson中未修复的高危漏洞 |
+| [portswigger HTTPS-First](https://portswigger.net/research/racing-past-https-first) | HTTPS-First策略的绕过研究 |
+| [telekom XWiki HQL](https://github.security.telekom.com/2026/12/hql-injection-in-xwiki-instances.html) | XWiki HQL注入的未授权数据提取 |
+| [sei verifiability](https://www.sei.cmu.edu/blog/the-verifiability-crisis-how-quantum-errors-lead-to-flawed-decision-making/) | 量子误差导致决策缺陷的验证危机 |
+| [talos patch tuesday](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/) | 微软12月补丁日Snort规则与重点漏洞 |
+| [flare telemetry](https://flare.io/learn/resources/blog/telemetry-devices-exposed-internet-census) | 五千余台互联网遥测设备的暴露面 |
+| [sekoia ARTEX](https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do) | ARTEX与自主攻击时代的防御变革 |
+| [compass Pwn2Own](https://blog.compass-security.com/2026/12/pwn2own-tokyo-2026-grizzl-e-smart-40a/) | Pwn2Own东京Grizzl-E充电桩漏洞 |
+| [nviso NSA PQC](https://blog.nviso.eu/2026/12/09/the-nsas-advisory-and-what-it-means-for-pqc-migration-and-european-digital-sovereignty/) | NSA建议与欧洲后量子迁移的博弈 |
+| [devco WebKit Codex](https://devco.re/blog/2026/12/09/pwn2own-berlin-2026-how-did-we-hack-webkit-with-and-without-codex-en/) | 借助Codex攻破WebKit的复盘 |
+| [binarydefense NemesIIS](https://binarydefense.com/resources/blog/nemesiis-cve-2026-142748-remote-code-execution-in-classic-asp-net-on-iis) | 经典ASP.NET未认证RCE漏洞解析 |
+| [projectzero zlib](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html) | 以zlib为例的二进制格式测试实践 |
+| [binary.ninja HDCP](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) | 从固件提取HDCP 2.x密钥上篇 |
+| [leavesongs NemesIIS](https://www.leavesongs.com/PENETRATION/nemes-iis-analysis.html) | NemesIIS漏洞成因、利用链与影响 |
+| [blackhills AI bug hunting](https://www.blackhillsinfosec.com/ai-assisted-bug-hunting/) | 用LLM辅助挖掘0day的方法与实践 |
+| [doyensec CGM](https://blog.doyensec.com/2026/12/10/glucose_intro.html) | CGM连续血糖监测设备安全入门 |
+| [trustedsec NemesIIS](https://trustedsec.com/blog/nemesiis-detection-and-response) | NemesIIS漏洞检测与响应处置建议 |
+| [krebs 1300 flaws](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/) | 微软修复1300余漏洞并警告Exchange |
+| [malwarebytes lattice](https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs) | Lattice加载器借Deno投递RAT |
+| [malwarebytes mac malware](https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it) | Mac恶意软件隐藏浏览器行为分析 |
+| [malwarebytes chrome ext](https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers) | 恶意Chrome扩展篡改转账收款人 |
+| [eff hidden cameras](https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable) | 隐藏摄像头检测App的实测与局限 |
 | [LiteLLM企业版未认证读文件](https://pwn.watch/i/litellm-enterprise-unauth-file-read-master-key-cve-2026-145672) | LiteLLM企业版未认证读文件漏洞分析 |
 | [NebulaGraph元数据未授权](https://pwn.watch/i/nebulagraph-metad-missing-auth-cve-2026-145810) | NebulaGraph元数据服务未授权漏洞 |
 | [pnpm路径遍历分析](https://pwn.watch/i/pnpm-12-global-virtual-store-path-traversal-cve-2026-145650) | pnpm全局虚拟存储路径遍历分析 |

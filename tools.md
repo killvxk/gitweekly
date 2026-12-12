@@ -2,6 +2,36 @@
 
 | 文章 | 简介 |
 |------|------|
+| [KittyLoader](https://github.com/plumotter/kittyloader) | 用C与汇编实现的高隐蔽性加载器 |
+| [open-suite](https://github.com/open-web-security/open-suite) | 开源Web安全测试套件与扫描器 |
+| [RedTeamTools](https://github.com/lengjibo/redteamtools) | 个人红队自研与二次改造的工具集 |
+| [smbc-source-oct-2026](https://github.com/pavja2/smbc-source-oct-2026) | stealmybitcoin挑战的源码与解法 |
+| [ai-security-audit-skills](https://github.com/wangssc/ai-security-audit-skills) | 审计LLM提示注入与Electron暴露面的技能 |
+| [pocget](https://github.com/0xtrx/pocget) | 交互式PoC与漏洞利用下载终端 |
+| [PocOrExp_in_Github](https://github.com/ycdxsb/pocorexp_in_github) | 按CVE编号自动收集PoC与利用代码 |
+| [claude-react-security](https://github.com/parmarg/claude-react-security) | Claude代码审查React前端安全插件 |
+| [libreOSINT](https://github.com/nullkristaps/libreosint) | 本地优先的开源情报关联分析工作台 |
+| [safeclone](https://github.com/hamarshehmhmd/safeclone) | 隔离执行陌生仓库的自动执行陷阱 |
+| [SkillCamo](https://github.com/jiaxiaojunqaq/skillcamo) | 智能体技能扫描器的多模态隐藏指令攻击 |
+| [oqs-provider](https://github.com/open-quantum-safe/oqs-provider) | 为OpenSSL 3提供后量子算法 |
+| [QuantumVault](https://github.com/grisuno/quantumvault) | 混合后量子端到端加密通信的方案 |
+| [phantom](https://github.com/kurbanintelligencelab/phantom) | AI生成视频检测器的梯度评估缺陷 |
+| [flowsint](https://github.com/flowsint/flowsint) | 可扩展图谱化调查与情报分析平台 |
+| [anneal](https://github.com/google/anneal) | 用Lean 4形式化验证Rust程序 |
+| [MAFL-Bench](https://github.com/kalis757/mafl-bench) | LLM多智能体攻击归因定位基准 |
+| [PrivacyCliff](https://github.com/sprintml/privacycliff) | 面向机器学习的隐私泄露评估工具 |
+| [gh-secure](https://github.com/githubsecuritylab/gh-secure) | GitHub仓库安全配置与加固检查 |
+| [gvx](https://github.com/gfire-sigs/gvx) | 把gVisor沙箱带到各类运行环境 |
+| [cloak](https://github.com/snooow1029/cloak) | 音频语言模型声学越狱攻击与防御 |
+| [DayAfter](https://github.com/deepkernel-ai/dayafter) | 面向前沿LLM的长期网络红队评测 |
+| [WordpressLabInfra](https://github.com/d0n601/wordpresslabinfra) | 用Terraform快速搭建WordPress靶场 |
+| [pnls-data-collector](https://github.com/aleksamcode/pnls-data-collector) | 分布式事件驱动的探针请求采集分析 |
+| [KeyScope](https://github.com/insider77circle/keyscope) | AI密码攻击的自适应检测规则集 |
+| [linux-cve](https://github.com/aronwang001/linux-cve) | 按发行版公告判定Linux包漏洞 |
+| [iDroid](https://github.com/tiann/idroid) | 在Android设备上直接运行iOS应用 |
+| [h26forge](https://github.com/h26forge/h26forge) | 生成与分析不合规视频文件的框架 |
+| [MopMonk-DS-1.0-Preview](https://github.com/mopmonkai/mopmonk-ds-1.0-preview) | 基于DeepSeek的安全专用大模型 |
+| [timeorch](https://github.com/efchatz/timeorch) | 利用HTTP/3优先级的竞态攻击框架 |
 | [ewokos](https://github.com/MisaZhu/ewokos) | 面向边缘计算与AI的微内核操作系统 |
 | [jianfang](https://github.com/tuyetloanpham08-png/jianfang) | 本地离线可用的macOS视频剪辑软件 |
 | [semgrep](https://github.com/semgrep/semgrep) | 多语言轻量级静态代码分析与规则匹配 |

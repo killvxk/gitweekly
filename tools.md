@@ -2,25 +2,33 @@
 
 | 文章 | 简介 |
 |------|------|
-| [KittyLoader](https://github.com/plumotter/kittyloader) | 用C与汇编实现的高隐蔽性加载器 |
-| [open-suite](https://github.com/open-web-security/open-suite) | 开源Web安全测试套件与扫描器 |
-| [RedTeamTools](https://github.com/lengjibo/redteamtools) | 个人红队自研与二次改造的工具集 |
+| [Shwmae](https://github.com/CCob/Shwmae) | Windows Hello容器与密钥研究工具 |
+| [ScyllaKilla](https://github.com/ntdlll/ScyllaKilla) | 对抗ScyllaHide的x64用户态库 |
+| [RawTrail](https://github.com/RawTrail/RawTrail) | 记录AI编码agent行为的macOS EDR |
+| [Watcher](https://github.com/thalesgroup-cert/Watcher) | 开源的AI威胁情报与入侵狩猎平台 |
+| [EyeHound](https://github.com/MrSacre/EyeHound) | 把BloodHound CE接入SOC的桥接 |
+| [shadowsync-cli](https://github.com/MateoV101/shadowsync-cli) | 红队攻防协作上下文的命令行工具 |
+| [smoky](https://github.com/digital-bombyx/smoky) | Windows开源按需杀软与入侵狩猎 |
+| [ScubaGear](https://github.com/cisagov/ScubaGear) | 微软M365安全配置基线评估工具 |
+| [DVWA](https://github.com/digininja/DVWA) | 经典Web漏洞演练靶场DVWA |
+| [nemesiis-vendor-watchlist](https://github.com/malwarejake/nemesiis-vendor-watchlist) | NemesIIS漏洞厂商响应观察清单 |
+| [local-mcp](https://github.com/ssesweb/local-mcp) | 可在本地运行的MCP工具服务端 |
+| [Sigma NemesIIS规则](https://github.com/SigmaHQ/sigma/pull/6750) | Sigma规则库新增NemesIIS检测规则 |
+| [RedTeamTools](https://github.com/lengjibo/RedTeamTools) | 个人红队自研与二次改造的工具集 |
 | [smbc-source-oct-2026](https://github.com/pavja2/smbc-source-oct-2026) | stealmybitcoin挑战的源码与解法 |
 | [ai-security-audit-skills](https://github.com/wangssc/ai-security-audit-skills) | 审计LLM提示注入与Electron暴露面的技能 |
-| [pocget](https://github.com/0xtrx/pocget) | 交互式PoC与漏洞利用下载终端 |
-| [PocOrExp_in_Github](https://github.com/ycdxsb/pocorexp_in_github) | 按CVE编号自动收集PoC与利用代码 |
+| [pocget](https://github.com/0xtRx/pocget) | 交互式PoC与漏洞利用下载终端 |
+| [PocOrExp_in_Github](https://github.com/ycdxsb/PocOrExp_in_Github) | 按CVE编号自动收集PoC与利用代码 |
 | [claude-react-security](https://github.com/parmarg/claude-react-security) | Claude代码审查React前端安全插件 |
-| [libreOSINT](https://github.com/nullkristaps/libreosint) | 本地优先的开源情报关联分析工作台 |
 | [safeclone](https://github.com/hamarshehmhmd/safeclone) | 隔离执行陌生仓库的自动执行陷阱 |
-| [SkillCamo](https://github.com/jiaxiaojunqaq/skillcamo) | 智能体技能扫描器的多模态隐藏指令攻击 |
+| [SkillCamo](https://github.com/jiaxiaojunQAQ/SkillCamo) | 智能体技能扫描器的多模态隐藏指令攻击 |
 | [oqs-provider](https://github.com/open-quantum-safe/oqs-provider) | 为OpenSSL 3提供后量子算法 |
-| [QuantumVault](https://github.com/grisuno/quantumvault) | 混合后量子端到端加密通信的方案 |
-| [phantom](https://github.com/kurbanintelligencelab/phantom) | AI生成视频检测器的梯度评估缺陷 |
-| [flowsint](https://github.com/flowsint/flowsint) | 可扩展图谱化调查与情报分析平台 |
+| [QuantumVault](https://github.com/grisuno/QuantumVault) | 混合后量子端到端加密通信的方案 |
+| [phantom](https://github.com/KurbanIntelligenceLab/phantom) | AI生成视频检测器的梯度评估缺陷 |
 | [anneal](https://github.com/google/anneal) | 用Lean 4形式化验证Rust程序 |
-| [MAFL-Bench](https://github.com/kalis757/mafl-bench) | LLM多智能体攻击归因定位基准 |
-| [PrivacyCliff](https://github.com/sprintml/privacycliff) | 面向机器学习的隐私泄露评估工具 |
-| [gh-secure](https://github.com/githubsecuritylab/gh-secure) | GitHub仓库安全配置与加固检查 |
+| [MAFL-Bench](https://github.com/kalis757/MAFL-Bench) | LLM多智能体攻击归因定位基准 |
+| [PrivacyCliff](https://github.com/sprintml/PrivacyCliff) | 面向机器学习的隐私泄露评估工具 |
+| [gh-secure](https://github.com/GitHubSecurityLab/gh-secure) | GitHub仓库安全配置与加固检查 |
 | [gvx](https://github.com/gfire-sigs/gvx) | 把gVisor沙箱带到各类运行环境 |
 | [cloak](https://github.com/snooow1029/cloak) | 音频语言模型声学越狱攻击与防御 |
 | [DayAfter](https://github.com/deepkernel-ai/dayafter) | 面向前沿LLM的长期网络红队评测 |
@@ -163,7 +171,7 @@
 | [HtmlSanitizer](https://github.com/mganss/htmlsanitizer) | .NET的HTML清洗与XSS防护库 |
 | [Sentinel Pi](https://gitlab.com/dobybaxter127/sentinelpi) | 个人CLI网络实验与安全学习平台 |
 | [zimbra-vulnerability-tracker](https://github.com/jburgess-r7/zimbra-vulnerability-tracker) | Zimbra漏洞跟踪与PoC分析仓库 |
-| [open-suite](https://github.com/scottsturrock/open-suite) | 开源Burp Suite替代的Web安全套件 |
+| [open-suite](https://github.com/open-web-security/open-suite) | 开源Burp Suite替代的Web安全套件 |
 | [ArtexPot](https://github.com/nebusec/artexpot) | 能反向欺骗攻击智能体的蜜罐工具 |
 | [openness-collector](https://github.com/s4e-io/openness-collector) | 收集Linux与Windows主机证据的工具 |
 | [Phishing and Brand Protection](https://gitlab.com/darkradarcom/phishing-brand-protection) | 监控仿冒品牌域名与钓鱼页面的平台 |
@@ -271,7 +279,7 @@
 | [VulnDog](https://github.com/Keutonim/VulnDog) | 本地代理给挖洞请求匹配漏洞特征 |
 | [shirudo](https://github.com/shirudo-dev/shirudo) | 基于eBPF的Linux安全微补丁平台 |
 | [epistemic-guard](https://github.com/AlienatedAliens/epistemic-guard) | 用签名回执核验AI代理工具调用 |
-| [libreOSINT](https://github.com/cyberkristaps/libreOSINT) | 本地优先的OSINT关联图谱工作台 |
+| [libreOSINT](https://github.com/nullkristaps/libreOSINT) | 本地优先的OSINT关联图谱工作台 |
 | [zapret](https://github.com/bol-van/zapret) | 跨平台对抗DPI审查的多功能绕过工具 |
 | [cybedefend](https://github.com/CybeDefend/cybedefend) | 代理式应用安全审计的开源Snyk替代 |
 | [vouch-proxy](https://github.com/vouch/vouch-proxy) | 基于Nginx的SSO与OAuth登录代理 |
@@ -352,7 +360,7 @@
 | [pass-the-device](https://github.com/crypt0p3g/pass-the-device) | SASE与VPN信任移植攻击的测试与检测工具集 |
 | [starshield-forensics](https://github.com/Ziqi/starshield-forensics) | Chromium LevelDB日志离线取证工具 |
 | [virustotal-mcp](https://github.com/VirusTotal/virustotal-mcp) | VirusTotal官方MCP服务器 |
-| [KittyLoader](https://github.com/tlsbollei/KittyLoader) | C++编写的shellcode加载器工具 |
+| [KittyLoader](https://github.com/plumotter/KittyLoader) | C++编写的shellcode加载器工具 |
 | [BloodTrail](https://github.com/MihhailSokolov/BloodTrail) | BloodHound内存图引擎加速AD攻击路径分析 |
 | [email-security-header-analyzer](https://github.com/0xAnalyst/email-security-header-analyzer) | Python邮件安全头分析工具 |
 | [agent-redteam](https://github.com/edbrdi/agent-redteam) | 对自己AI agent做注入滥用测试的skill |
@@ -814,7 +822,7 @@
 | [hyperframes](https://github.com/heygen-com/hyperframes) | HTML 渲染成视频的代理框架 |
 | [agentic-inbox](https://github.com/cloudflare/agentic-inbox) | Cloudflare 自托管代理邮箱 |
 | [VoxCPM](https://github.com/OpenBMB/VoxCPM) | 免分词器的多语言 TTS 语音模型 |
-| [flowsint](https://github.com/reconurge/flowsint) | 图式 OSINT 调查可视化平台 |
+| [flowsint](https://github.com/flowsint/flowsint) | 图式 OSINT 调查可视化平台 |
 | [nango](https://github.com/NangoHQ/nango) | 对接千余 API 的开源集成平台 |
 | [spring2025-lectures](https://github.com/stanford-cs336/spring2025-lectures) | 斯坦福 CS336 语言建模课讲义 |
 | [reauthx](https://github.com/aas-n/reauthx) | 击败强制 SMB 签名的 krbrelayx 分支 |

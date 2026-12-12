@@ -2,6 +2,7 @@
 
 | 链接 | 描述 |
 |------|------|
+| [UAR](https://github.com/V4bel/UAR) | Use-After-Rebirth提权漏洞分析 |
 | [CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) | NemesIIS未认证RCE的PoC |
 | [sound-of-system](https://github.com/heluhule/sound-of-system) | Win11标准用户提权到SYSTEM的链分析 |
 | [CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC) | AD主机服务账户链接劫持的PoC |

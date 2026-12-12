@@ -2,6 +2,12 @@
 
 | 文章 | 简介 |
 |------|------|
+| [OpenBao GHSA-rh46](https://github.com/openbao/openbao/security/advisories/GHSA-rh46-vc3j-w2w3) | OpenBao内部操作令牌签发漏洞公告 |
+| [Vite GHSA-p4f5](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7) | Vite开发服务器虚拟模块注入RCE |
+| [ZITADEL GHSA-45f2](https://github.com/advisories/GHSA-45f2-5q3r-xgg6) | ZITADEL通行密钥注册账号接管 |
+| [Ash GHSA-m5v6](https://github.com/ash-project/ash/security/advisories/GHSA-m5v6-3qwf-6w9r) | Ash分页游标反序列化RCE公告 |
+| [GeoServer GHSA-hw87](https://github.com/geoserver/geoserver/security/advisories/GHSA-hw87-7mx2-47cw) | GeoServer上传RCE漏洞公告 |
+| [Plausible GHSA-g297](https://github.com/plausible/analytics/security/advisories/GHSA-g297-gc38-5wjr) | Plausible分析平台游标反序列化 |
 | [Adobe 12月更新](https://pwn.watch/i/adobe-coldfusion-aem-december-2026-cve-2026-130526) | Adobe ColdFusion与AEM更新 |
 | [Apache 2.4.72 HTTP/2 RCE](https://pwn.watch/i/apache-http-server-2-4-72-mod-http2-rce-cve-2026-137827) | Apache 2.4.72的HTTP/2 RCE |
 | [Apereo CAS SpEL RCE](https://pwn.watch/i/apereo-cas-theme-header-spel-rce-exploited-dec-2026) | Apereo CAS预认证SpEL注入RCE |
@@ -70,7 +76,7 @@
 | [ExploitBench+](https://research.generalanalysis.com/exploitbench-plus/) | ExploitBench+漏洞利用基准评测 |
 | [朝鲜IT基础设施](https://research.veryserious.systems/dprk-infrastructure-mapped/) | 朝鲜IT工作者基础设施测绘复盘 |
 | [F5 BIG-IP APM分析](https://security.entamec.com/article/f5-big-ip-apm-vdi-rce-cve-2026-145717/) | F5 BIG-IP APM未认证RCE分析 |
-| [主机暴露面检索](https://securitycontext.com/exposure) | 按CVE检索6.28亿主机暴露面 |
+| [主机暴露面检索](https://securitycontext.com/exposure) | 按CVE检索6280万主机暴露面 |
 | [machineKey窃取风险](https://soroush.me/blog/danger-of-stealing-auto-generated-net-machine-keys) | 自动生成machineKey的窃取风险 |
 | [OpenGraph PingOne](https://specterops.io/blog/2026/12/08/introducing-the-opengraph-pingone-extension/) | OpenGraph扩展到PingOne身份平台 |
 | [Falco伪造系统调用](https://threat.exposed/forging-syscalls-and-process-state-in-falco) | Falco中伪造系统调用与进程状态 |
@@ -86,7 +92,7 @@
 | [NemesIIS完整分析](https://www.slcyber.io/research/nemesiis-writeup) | NemesIIS预认证RCE的完整分析 |
 | [NemesIIS狩猎线索](https://www.threathuntinglabs.com/leads/hunting-nemesiis-on-iis) | NemesIIS狩猎线索与检测思路 |
 | [StormBamboo钓鱼](https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/) | StormBamboo借尼泊尔洪灾钓鱼 |
-| [Java4Shell与ES](https://www.xintra.org/research/java4shell-elasticsearch-rce-cve-2026-114938) | Elasticsearch反序列化漏洞利用分析 |
+| [Java4Shell与ES](https://www.xintra.org/research/java4shell-elasticsearch-rce-cve-2026-114938) | Elasticsearch RCE漏洞分析与缓解 |
 | [gVisor沙箱逃逸](https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape) | gVisor沙箱逃逸到宿主机root |
 | [STITCH重托管](https://www.djini.ai/posts/stitch-rehost-samsung-zero-days/) | 重建三星闭源编解码器挖出4个0day |
 | [OpenAI漏洞响应](https://openai.com/index/vulnerability-response-with-ai/) | 用AI辅助漏洞响应的实践与思考 |
@@ -94,7 +100,6 @@
 | [tenable dont wait](https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk) | 在补丁发布前主动发现与处置风险 |
 | [tenable log4shell](https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong) | Log4Shell五年后的经验与教训 |
 | [sucuri social engineering](https://blog.sucuri.net/2026/12/what-is-social-engineering-tactics-examples-how-to-defend-your-website.html) | 社会工程攻击的典型手法与防御策略 |
-| [zeltser SSH bots AI](https://zeltser.com/ssh-bots-ai-agent-accounts) | SSH僵尸网络猜测AI智能体账户 |
 | [shostack what could go wrong AI](https://shostack.org/blog/what-could-go-wrong-ai-edition/) | 对AI系统做威胁建模与失败预判 |
 | [bfore roblox adult](https://bfore.ai/report/from-roblox-to-adult-content-in-three-seconds/) | 从Roblox到成人内容的三秒跳转 |
 | [d3lab ValleyRAT](https://www.d3lab.net/falso-avviso-dellagenzia-delle-entrate-un-allegato-zip-distribuisce-valleyrat/) | 税务通知ZIP附件投递ValleyRAT |

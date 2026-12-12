@@ -2,6 +2,94 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Adobe 12月更新](https://pwn.watch/i/adobe-coldfusion-aem-december-2026-cve-2026-130526) | Adobe ColdFusion与AEM更新 |
+| [Apache 2.4.72 HTTP/2 RCE](https://pwn.watch/i/apache-http-server-2-4-72-mod-http2-rce-cve-2026-137827) | Apache 2.4.72的HTTP/2 RCE |
+| [Apereo CAS SpEL RCE](https://pwn.watch/i/apereo-cas-theme-header-spel-rce-exploited-dec-2026) | Apereo CAS预认证SpEL注入RCE |
+| [CircleCI MCP DNS重绑定](https://pwn.watch/i/circleci-mcp-server-rce-dns-rebinding-cve-2026-95856) | CircleCI MCP服务器DNS重绑定RCE |
+| [Cisco SEG代码注入](https://pwn.watch/i/cisco-secure-email-gateway-antispam-code-injection-cve-2026-131530) | Cisco邮件网关反垃圾引擎代码注入 |
+| [Citrix NetScaler 12月公告](https://pwn.watch/i/citrix-netscaler-cve-2026-141110-141123) | Citrix NetScaler 12月六个漏洞 |
+| [Elixir游标RCE](https://pwn.watch/i/elixir-binary-to-term-cursor-rce-ash-flop-plausible-nov-2026) | Elixir分页游标反序列化RCE |
+| [F5 AI护栏SSRF](https://pwn.watch/i/f5-ai-guardrails-red-team-ssrf-cve-2026-144435) | F5 AI护栏红队测试中的SSRF |
+| [F5 BIG-IP APM RCE](https://pwn.watch/i/f5-big-ip-apm-vdi-rce-cve-2026-145717) | F5 BIG-IP APM未认证RCE分析 |
+| [FortiManager认证绕过](https://pwn.watch/i/fortinet-fortimanager-fortianalyzer-auth-bypass-cve-2026-147577) | FortiManager认证绕过的在野利用 |
+| [GeoServer ImageMosaic RCE](https://pwn.watch/i/geoserver-imagemosaic-rest-upload-rce-cve-2024-35233) | GeoServer ImageMosaic RCE |
+| [HEOS固件更新RCE](https://pwn.watch/i/heos-aios-6-unauthenticated-firmware-update-rce-cve-2026-143944) | HEOS 6固件更新未认证RCE |
+| [IBM Aspera授权绕过](https://pwn.watch/i/ibm-aspera-faspex-authorization-bypass-cve-2026-123218) | IBM Aspera Faspex授权绕过 |
+| [Incus主机逃逸](https://pwn.watch/i/incus-7-7-critical-host-escape-advisories-nov-2026) | Incus 7.7高危主机逃逸漏洞 |
+| [Ivanti ITSM反序列化](https://pwn.watch/i/ivanti-itsm-deserialization-rce-cve-2026-126124) | Ivanti ITSM反序列化RCE |
+| [Ivanti VTM认证绕过](https://pwn.watch/i/ivanti-virtual-traffic-manager-auth-bypass-cve-2026-141275) | Ivanti VTM认证绕过漏洞 |
+| [BPF reuseport UAF入KEV](https://pwn.watch/i/linux-kernel-bpf-reuseport-uaf-cve-2026-52910-cisa-kev) | BPF reuseport UAF漏洞入KEV |
+| [微软12月补丁日](https://pwn.watch/i/microsoft-december-2026-patch-tuesday-nemesiis-net-framework-cve-2026-142748) | 微软12月补丁日与NemesIIS爆发 |
+| [Exchange OWA零日](https://pwn.watch/i/microsoft-exchange-server-owa-xss-zero-day-cve-2026-145693) | Exchange OWA XSS零日在野利用 |
+| [IIS带外零日](https://pwn.watch/i/microsoft-iis-oob-zero-day-cve-2026-105519) | IIS带外零日CVE-2026-105519 |
+| [SharePoint与bootkit](https://pwn.watch/i/microsoft-sharepoint-server-cve-2026-56164) | SharePoint零日与固件级bootkit |
+| [Teams SDK签名欺骗](https://pwn.watch/i/microsoft-teams-sdk-signature-spoofing-cve-2026-139933) | Teams SDK签名欺骗漏洞 |
+| [MongoDB复制UAF](https://pwn.watch/i/mongodb-server-replication-catchup-use-after-free-cve-2026-118383) | MongoDB复制追赶UAF漏洞 |
+| [OmniRoute版本探测RCE](https://pwn.watch/i/omniroute-acp-version-probe-rce-cve-2026-149132) | OmniRoute ACP版本探测RCE |
+| [OpenBao策略令牌](https://pwn.watch/i/openbao-internal-operation-token-creation-cve-2026-104088) | OpenBao内部操作签发策略令牌 |
+| [OpenShift角色聚合提权](https://pwn.watch/i/openshift-olmv0-role-aggregation-privesc-cve-2026-133354) | OpenShift OLMv0角色聚合提权 |
+| [orjson未修复漏洞](https://pwn.watch/i/orjson-unpatched-critical-vulnerabilities-meteorjson-dec-2026) | orjson五个未修复的严重漏洞 |
+| [PAN-OS SAML签名](https://pwn.watch/i/palo-alto-networks-pan-os-saml-signature-cve-2026-0342) | PAN-OS SAML签名校验不当 |
+| [SAP 12月补丁日](https://pwn.watch/i/sap-security-patch-day-dec-2026-commerce-cloud-cvss-10) | SAP 12月补丁日Commerce满分 |
+| [Siemens SICAM路径遍历](https://pwn.watch/i/siemens-sicam-fcm-configurator-path-traversal-rce-cve-2026-121879) | Siemens SICAM FCM路径遍历RCE |
+| [TeamViewer RCE链](https://pwn.watch/i/teamviewer-rce-chain-cve-2026-125690) | TeamViewer客户端RCE利用链 |
+| [Tedious SQL注入](https://pwn.watch/i/tedious-bulkload-column-name-sql-injection-cve-2026-150443) | Tedious批量加载列名SQL注入 |
+| [vBulletin内容删除](https://pwn.watch/i/vbulletin-unauthenticated-content-deletion-cve-2026-137331) | vBulletin未认证内容删除漏洞 |
+| [Versity LDAP注入](https://pwn.watch/i/versity-gateway-ldap-filter-injection-cve-2026-64854) | Versity网关LDAP过滤器注入 |
+| [Vite虚拟模块RCE](https://pwn.watch/i/vite-dev-server-virtual-module-rce-cve-2026-140097) | Vite开发服务器虚拟模块RCE |
+| [WhatsApp广告回复泄露IP](https://pwn.watch/i/whatsapp-android-ad-reply-ip-leak-cve-2026-23871-cisa-kev) | WhatsApp安卓广告回复泄露IP |
+| [ZITADEL Passkey预劫持](https://pwn.watch/i/zitadel-login-passkey-enrollment-idp-prehijack-cve-2026-110796) | ZITADEL登录Passkey预劫持 |
+| [Node.js堆快照越权](https://hackerone.com/reports/3838598) | Node.js权限模型绕过写出堆快照 |
+| [Dependabot流水线投毒](https://hackerone.com/reports/3949474) | Dependabot流水线投毒权限过大 |
+| [Apollo上传服务DoS](https://hackerone.com/reports/3989292) | Apollo上传服务单请求稀疏数组DoS |
+| [CampTix登录绕过](https://hackerone.com/reports/4118800) | CampTix登录要求绕过可匿名购票 |
+| [CampTix退款竞态](https://hackerone.com/reports/4127368) | CampTix退款竞态导致整单被退还 |
+| [组件仓库配置泄露](https://hackerone.com/reports/4162522) | 组件仓库配置经Linked API泄露 |
+| [游戏邀请伪造名称](https://hackerone.com/reports/4172573) | 游戏内覆盖UI可显示伪造玩家名 |
+| [顺序IDOR泄露PII](https://hackerone.com/reports/4205414) | 顺序IDOR导致客户PII泄露 |
+| [离职成员旧JWT](https://hackerone.com/reports/4246282) | 离职成员旧JWT仍保留API权限 |
+| [MoldyRoost恶意广告](https://blog.confiant.com/p/moldyroost-a-malvertising-machine) | MoldyRoost恶意广告投放漏洞链 |
+| [Ivanti ITSM利用尝试](https://blog.previdian.com/ivanti-itsm-exploitation-attempts/) | Ivanti ITSM漏洞利用尝试分析 |
+| [Turntag扫描对比](https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs) | Turntag扫描数据与攻击者日志对比 |
+| [PLUME CASTLE间谍组织](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework) | PLUME CASTLE间谍组织与固件级后门 |
+| [伪装Chrome样本链](https://forum.butian.net/share/5360) | 从伪装Chrome到内核驱动的样本链 |
+| [广告拦截扩展后门](https://forum.butian.net/share/5398) | 广告拦截扩展被改造成浏览器后门 |
+| [Windows OpenSSH密钥](https://ipurple.team/2026/12/10/ssh-authorized-keys/) | Windows OpenSSH密钥的攻防实践 |
+| [SANS谈NemesIIS](https://isc.sans.edu/diary/NemesIIS%20-%20patch%20your%20Microsoft%20IIS%20servers%20immediately/33592) | SANS谈为何要立即修补IIS服务器 |
+| [DoorDash PII泄露](https://j4eva.io/blog/doordash-sendbird-pii) | DoorDash配送追踪PII泄露复盘 |
+| [Linux端口劫持](https://kernelpost.com/linux-tcp-port-hijack-cve-2026-143532/) | Linux内核SO_REUSEPORT端口劫持 |
+| [Lazarus Cryptocore](https://michalkoczwara.substack.com/p/tracking-lazarus-group-cryptocore) | 追踪Lazarus集团的Cryptocore活动 |
+| [ArtexPot蜜罐反制](https://nebusec.ai/research/artexpot/) | 针对ARTEX自主渗透代理的蜜罐反制 |
+| [全同态加密笔记](https://paper.seebug.org/3543) | 全同态加密方向论文的笔记与梳理 |
+| [工控后量子签名基准](https://paper.seebug.org/3545) | 工业控制器故障切换的后量子签名基准 |
+| [后量子远程证明](https://paper.seebug.org/3546) | 面向大规模PLC部署的后量子远程证明 |
+| [802.11稀疏专家检测](https://paper.seebug.org/3547) | IEEE 802.11入侵检测的稀疏专家 |
+| [IIS2Bleed补丁对比](https://pentestit.com/iis2bleed-cve-2026-145705-http-sys-patch-diff/) | IIS2Bleed补丁对比与利用分析 |
+| [NemesIIS检测狩猎](https://projectdiscovery.io/research/nemesiis) | NemesIIS利用后的检测与狩猎更新 |
+| [Caspian Raven](https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/) | Caspian Raven针对高加索能源防务 |
+| [ExploitBench+](https://research.generalanalysis.com/exploitbench-plus/) | ExploitBench+漏洞利用基准评测 |
+| [朝鲜IT基础设施](https://research.veryserious.systems/dprk-infrastructure-mapped/) | 朝鲜IT工作者基础设施测绘复盘 |
+| [F5 BIG-IP APM分析](https://security.entamec.com/article/f5-big-ip-apm-vdi-rce-cve-2026-145717/) | F5 BIG-IP APM未认证RCE分析 |
+| [主机暴露面检索](https://securitycontext.com/exposure) | 按CVE检索6.28亿主机暴露面 |
+| [machineKey窃取风险](https://soroush.me/blog/danger-of-stealing-auto-generated-net-machine-keys) | 自动生成machineKey的窃取风险 |
+| [OpenGraph PingOne](https://specterops.io/blog/2026/12/08/introducing-the-opengraph-pingone-extension/) | OpenGraph扩展到PingOne身份平台 |
+| [Falco伪造系统调用](https://threat.exposed/forging-syscalls-and-process-state-in-falco) | Falco中伪造系统调用与进程状态 |
+| [IIS2Bleed内存泄露](https://threatlandscape.io/blog/iis2bleed-cve-2026-145705-httpsys-memory-leak-rce) | IIS2Bleed内存泄露到RCE分析 |
+| [vBulletin RCE](https://vulncue.com/blog/vulnerabilidad-critica-vbulletin-ejecucion-codigo-sin-autenticacion) | vBulletin未认证RCE漏洞分析 |
+| [Windows音频解码](https://www.coresecurity.com/blog/cve-2026-97799-and-how-windows-audio-loads-unsigned-codecs) | Windows音频编解码器未签名加载漏洞 |
+| [Apereo CAS攻击活动](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/) | LLM辅助的Apereo CAS攻击活动 |
+| [CrowdStrike复盘NemesIIS](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/) | CrowdStrike复盘NemesIIS利用 |
+| [NemesIIS检测规则](https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection) | NemesIIS与IIS2Bleed检测规则 |
+| [ARTEX检测特征](https://www.huntress.com/blog/detecting-artex-intrusions) | ARTEX智能体攻击框架的检测特征 |
+| [Huntress的NemesIIS狩猎](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet) | Huntress的NemesIIS利用狩猎 |
+| [Zimbra文档服务](https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3) | Zimbra文档服务SSRF与RCE下篇 |
+| [NemesIIS完整分析](https://www.slcyber.io/research/nemesiis-writeup) | NemesIIS预认证RCE的完整分析 |
+| [NemesIIS狩猎线索](https://www.threathuntinglabs.com/leads/hunting-nemesiis-on-iis) | NemesIIS狩猎线索与检测思路 |
+| [StormBamboo钓鱼](https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/) | StormBamboo借尼泊尔洪灾钓鱼 |
+| [Java4Shell与ES](https://www.xintra.org/research/java4shell-elasticsearch-rce-cve-2026-114938) | Elasticsearch反序列化漏洞利用分析 |
+| [gVisor沙箱逃逸](https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape) | gVisor沙箱逃逸到宿主机root |
+| [STITCH重托管](https://www.djini.ai/posts/stitch-rehost-samsung-zero-days/) | 重建三星闭源编解码器挖出4个0day |
+| [OpenAI漏洞响应](https://openai.com/index/vulnerability-response-with-ai/) | 用AI辅助漏洞响应的实践与思考 |
 | [tenable patch tuesday](https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693) | 微软12月补丁日修复1323个漏洞 |
 | [tenable dont wait](https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk) | 在补丁发布前主动发现与处置风险 |
 | [tenable log4shell](https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong) | Log4Shell五年后的经验与教训 |

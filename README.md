@@ -2,6 +2,9 @@
 
 | 链接 | 描述 |
 |------|------|
+| [CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) | NemesIIS未认证RCE的PoC |
+| [sound-of-system](https://github.com/heluhule/sound-of-system) | Win11标准用户提权到SYSTEM的链分析 |
+| [CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC) | AD主机服务账户链接劫持的PoC |
 | [joomla-cve](https://github.com/lukasz-rybak/joomla-cve) | Joomla扩展安全研究与PoC笔记库 |
 | [cve-record](https://github.com/exploitlabHQ/cve-record/tree/main) | 红队披露漏洞的公开CVE记录与公告 |
 | [CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915) | iOS相册TOCTOU泄露PoC |

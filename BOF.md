@@ -2,6 +2,7 @@
 
 | 文章 | 简介 |
 |------|------|
+| [IISniperBOF](https://github.com/benpturner/IISniperBOF) | IISniper的Beacon对象文件实现 |
 | [SilentChrome-BOF](https://github.com/kingofthenops/silentchrome-bof) | 不驱动Chrome UI写入扩展与配置的BOF |
 | [AddDefenderExclusions-BOF](https://github.com/Like0x/AddDefenderExclusions-BOF) | 给Defender添加排除项的BOF工具 |
 | [adduserbysamr-bof](https://github.com/AgeloVito/adduserbysamr-bof) | 经SAMR远程加用户入本地组的BOF |

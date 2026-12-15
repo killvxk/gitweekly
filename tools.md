@@ -2,6 +2,12 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Plumb](https://github.com/Exploit-Garbage/Plumb) | 51个Agent的闭源软件漏洞研究系统 |
+| [GL.iNet事件取证](https://github.com/RemoteToHome-io/gl-security-incident-2026) | GL.iNet云事件固件逆向取证研究 |
+| [deadair](https://github.com/alephnull-sh/deadair) | 找出SIEM里从未触发的检测规则 |
+| [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 一键在本地安装并调优无审查AI |
+| [libtomcrypt](https://github.com/libtom/libtomcrypt) | 模块化可移植的密码学算法工具库 |
+| [WebScaudit](https://gitlab.com/thecyberseb/webscaudit) | 网站安全审计与跟踪的开源工具集 |
 | [ezNTFS](https://github.com/ixiehao/ezNTFS) | 让Mac读写NTFS设备的开源工具 |
 | [catpassword](https://www.catpassword.com/) | 用Web Crypto API生成随机密码的网站 |
 | [SQLiteAnything](https://github.com/topcss/SQLiteAnything) | 用SQLite提供12种数据库服务协议接口 |

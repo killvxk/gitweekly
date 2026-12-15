@@ -2,6 +2,20 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Etherscan披露](https://status.etherscan.io/incidents/q6ybsk24b2rw) | Etherscan确认部分服务器遭利用 |
+| [Beazley NemesIIS](https://labs.beazley.security/advisories/BSL-A1259) | NemesIIS Autohunt蠕虫分析 |
+| [Blackfish Stage-2](https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/) | NemesIIS内存驻留Stage-2植入分析 |
+| [Lupovis Vite后门](https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity) | Vite后门窃取AI编码工具凭据 |
+| [FortiWeb补丁分析](https://labs.itresit.es/2026/12/14/internal-but-only-a-little-analyzing-fortiweb-admin-bypass-cve-2026-142383/) | FortiWeb管理员绕过补丁分析 |
+| [联发科WiFi驱动](https://subjective.work/blog/saenguine/en.html) | 联发科WiFi驱动认证流程缺陷 |
+| [绕过ntdll](https://github.security.telekom.com/2026/12/syscalls-without-ntdll.html) | 绕过ntdll的系统调用路径分析 |
+| [zotero-mcp供应链](https://safedep.io/blog/zotero-mcp-server-pypi-compromise) | zotero-mcp供应链投毒与恶意软件 |
+| [zotero-mcp劫持](https://socket.dev/blog/zotero-mcp-compromise) | zotero-mcp被劫持投递恶意软件 |
+| [AI Hulud](https://www.air.security/blog-posts/ai-hulud) | AI Hulud借agent配置植入窃密程序 |
+| [better-auth state碰撞](https://forum.butian.net/share/5402) | better-auth的OAuth state碰撞 |
+| [车载以太网DoIP](https://paper.seebug.org/3548) | 车载以太网DoIP攻击场景研究 |
+| [Qwen微调投毒](https://runtimewire.com/article/a-qwen2-5-7b-fine-tune-triggered-a-malicious-tool-call-inside-codex-cli) | 约50美元微调即可让开源模型投毒 |
+| [ArtexPot](https://isc.sans.edu/diary/rss/33618) | 用蜜罐反制ARTEX自主渗透代理 |
 | [CAPEv2路径穿越](https://cert.pl/en/posts/2026/12/CVE-2026-132225/) | CAPEv2沙箱两个路径穿越漏洞分析 |
 | [Convex Auth GHSA](https://github.com/advisories/GHSA-hmvv-g278-4x95) | Convex Auth验证码可爆破致账号接管 |
 | [PureVPN GHSA](https://github.com/advisories/GHSA-W34V-X366-J9V2) | PureVPN macOS本地提权漏洞公告 |

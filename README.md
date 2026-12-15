@@ -2,6 +2,7 @@
 
 | 链接 | 描述 |
 |------|------|
+| [hotd0g](https://github.com/lostfnm/hotd0g) | iOS沙箱逃逸漏洞Hotd0g的PoC |
 | [wp-cobacoba](https://github.com/LuciaXCT/wp-cobacoba) | WordPress账号检查与CVE利用套件 |
 | [UAR](https://github.com/V4bel/UAR) | Use-After-Rebirth提权漏洞分析 |
 | [CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) | NemesIIS未认证RCE的PoC |

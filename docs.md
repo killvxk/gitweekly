@@ -2,6 +2,51 @@
 
 | 文章 | 简介 |
 |------|------|
+| [CAPEv2路径穿越](https://cert.pl/en/posts/2026/12/CVE-2026-132225/) | CAPEv2沙箱两个路径穿越漏洞分析 |
+| [Convex Auth GHSA](https://github.com/advisories/GHSA-hmvv-g278-4x95) | Convex Auth验证码可爆破致账号接管 |
+| [PureVPN GHSA](https://github.com/advisories/GHSA-W34V-X366-J9V2) | PureVPN macOS本地提权漏洞公告 |
+| [ESLint Rust讨论](https://github.com/eslint/eslint/discussions/21626) | 为何不用Rust重写ESLint的讨论 |
+| [FortiManager JSON API](https://pwn.watch/i/fortinet-fortimanager-fortianalyzer-json-api-rce-cve-2026-126170) | FortiManager JSON API的RCE |
+| [Letta未认证RCE](https://pwn.watch/i/letta-server-default-compose-unauthenticated-rce-cve-2026-150649) | Letta默认compose未认证可RCE |
+| [MongoDB SRV重定向](https://pwn.watch/i/mongodb-nodejs-driver-srv-redirect-cve-2026-126837) | MongoDB Node.js驱动SRV重定向 |
+| [Convex Auth验证码](https://pwn.watch/i/convex-auth-verification-code-account-takeover-ghsa-hmvv-g278-4x95) | Convex Auth验证码爆破账号接管 |
+| [Node.js HTTP/2堆溢出](https://hackerone.com/reports/4164362) | HTTP/2超长origin堆溢出 |
+| [Node.js零长度TLS](https://hackerone.com/reports/4150886) | Node.js零长度TLS写入泄露堆内容 |
+| [Node.js TLS重协商](https://hackerone.com/reports/3896425) | TLS 1.2重协商绕过客户端证书认证 |
+| [Node.js mTLS绕过](https://hackerone.com/reports/4103553) | 仅配置CA的SNI覆盖致mTLS授权绕过 |
+| [Node.js代理凭据](https://hackerone.com/reports/3966924) | Node.js代理凭据经错误信息泄露 |
+| [Node.js HTTP/2 UAF](https://hackerone.com/reports/4150891) | HTTP/2流处理的释放后使用缺陷 |
+| [Node.js HTTP/2取消流](https://hackerone.com/reports/4150894) | 取消一个流引发HTTP/2处理缺陷 |
+| [Node.js HTTP/2 DATA](https://hackerone.com/reports/4089663) | 入站DATA排队占用HTTP/2内存 |
+| [Node.js HTTP/2远程中止](https://hackerone.com/reports/4150893) | 远程中止导致HTTP/2流处理异常 |
+| [Node.js HTTP/2会话泄漏](https://hackerone.com/reports/4131267) | HTTP/2会话在特定条件下不清理 |
+| [Node.js权限模型绕过](https://hackerone.com/reports/4161226) | 递归fs.watch绕过权限模型 |
+| [Node.js zlib断言](https://hackerone.com/reports/4150898) | zlib待处理参数触发断言崩溃 |
+| [PostHog攻击复盘](https://posthog.com/blog/posthog-attack-dec-2026) | PostHog入侵与329个AI密钥被窃复盘 |
+| [Elastic NemesIIS狩猎](https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis) | Elastic狩猎NemesIIS利用后活动 |
+| [Elastic agentic检测](https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection) | 用终端遥测检测并隔离agentic攻击 |
+| [Sophos NemesIIS](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware) | Sophos披露NemesIIS被多种勒索利用 |
+| [Unit42 NemesIIS](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) | Unit42更新NemesIIS投放勒索软件 |
+| [0patch微补丁](https://0patch.com/blog/micropatches-released-for-microsoft-internet-information-services-rce-vulnerabili) | 0patch发布旧版IIS微补丁 |
+| [All-in-One WP迁移](https://patchstack.com/database/wordpress/plugin/all-in-one-wp-migration/vulnerability/wordpress-all-in-one-wp-migration-plugin-7-114-php-object-injection-vulnerability) | All-in-One WP迁移插件对象注入 |
+| [Server7th Simple_C2](https://malwr-analysis.com/2026/12/13/inside-server7th-simple_c2-uncovering-an-exposed-rat-infostealer-hvnc-and-cryptocurrency-drainer-framework/) | 暴露的Simple_C2面板与窃密框架分析 |
+| [37signals ID接管](https://hackerone.com/reports/4211547) | 37signals ID账号接管绕过2FA |
+| [ImpressCMS XSS](https://hackerone.com/reports/1051395) | ImpressCMS 1.4.1反射型XSS |
+| [FortiSandbox注入](https://pwn.watch/i/fortinet-fortisandbox-cve-2026-25089) | FortiSandbox两个未授权命令注入 |
+| [STOP CSAM](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) | 评STOP CSAM法案对加密的影响 |
+| [机器学习横向移动](https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/) | 用机器学习工具检测横向移动行为 |
+| [DOM Invader v3](https://portswigger.net/research/dom-invader-v3) | DOM Invader v3的漏洞挖掘能力 |
+| [IIS漏洞处置](https://blog.compass-security.com/2026/12/iis-schwachstellen-was-nun/) | IIS漏洞处置建议与补丁对比分析 |
+| [Cryptomus](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/) | 受制裁交易所Cryptomus转向僵尸网络 |
+| [信任访问](https://www.group-ib.com/blog/trusted-access-financial-theft/) | 攻击者如何把信任访问变成资金窃取 |
+| [Talos IIS](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/) | Talos分析IIS带外更新漏洞 |
+| [相似地址](https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html) | 用相似地址窃取加密货币的常见手法 |
+| [Emperador](https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know) | Emperador勒索软件分析与应对 |
+| [NemesIIS Cmd-X](https://isc.sans.edu/diary/rss/33616) | NemesIIS借Cmd-X头执行命令 |
+| [NemesIIS上传](https://isc.sans.edu/diary/rss/33602) | NemesIIS恶意软件上传分析 |
+| [Pwned as intended](https://portswigger.net/research/pwned-as-intended) | PortSwigger谈文档的大规模武器化 |
+| [Windows Recall取证](https://luca-mercatanti.com/windows-recall-informatica-forense/) | Windows Recall取证能重建什么 |
+| [CACD](https://blog.zsec.uk/cacd/) | CACD：每次被抓都能学到东西 |
 | [OpenBao GHSA-rh46](https://github.com/openbao/openbao/security/advisories/GHSA-rh46-vc3j-w2w3) | OpenBao内部操作令牌签发漏洞公告 |
 | [Vite GHSA-p4f5](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7) | Vite开发服务器虚拟模块注入RCE |
 | [ZITADEL GHSA-45f2](https://github.com/advisories/GHSA-45f2-5q3r-xgg6) | ZITADEL通行密钥注册账号接管 |

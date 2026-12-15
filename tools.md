@@ -2,6 +2,41 @@
 
 | 文章 | 简介 |
 |------|------|
+| [ezNTFS](https://github.com/ixiehao/ezNTFS) | 让Mac读写NTFS设备的开源工具 |
+| [catpassword](https://www.catpassword.com/) | 用Web Crypto API生成随机密码的网站 |
+| [SQLiteAnything](https://github.com/topcss/SQLiteAnything) | 用SQLite提供12种数据库服务协议接口 |
+| [weavon](https://github.com/weavon/weavon) | 命令行文档格式转换支持Markdown与PDF等 |
+| [meta](https://github.com/gitkb/meta) | 统一管理多个关联Git仓库的元仓库工具 |
+| [dfdu](https://github.com/jordond/dfdu) | 在终端浏览排序并清理磁盘占用空间 |
+| [swift-cross-ui](https://github.com/moreSwift/swift-cross-ui) | 用Swift构建跨平台声明式GUI框架 |
+| [mocast](https://github.com/ismoshushi/mocast) | 支持字幕与翻译的Android播客客户端 |
+| [noda](https://github.com/woodti/noda) | 纯Swift原生的macOS无限白板与画图工具 |
+| [gitstride](https://github.com/zwyyy456/gitstride) | 管理GitHub Projects的原生客户端 |
+| [tangshi-gpt](https://github.com/zhushen12580/tangshi-gpt) | 浏览器里从零训练字符级GPT的演示 |
+| [faramir](https://github.com/jupyterj0nes/faramir) | 面向DFIR的持久化时间线取证工具 |
+| [juntei](https://github.com/Yamato-Security/juntei/releases/tag/v1.3.0) | IIS日志解析与Sigma规则集工具 |
+| [keyhound](https://github.com/legitbizXYZ/keyhound) | 扫描密钥个人信息与支付卡的高速工具 |
+| [TTPnt](https://github.com/hyp3rlinx/ttpnt) | Windows对手行为模拟与检测规避框架 |
+| [InstrumentationCallbackToolKit](https://github.com/keowu/InstrumentationCallbackToolKit) | 拦截用户态进程系统调用并检测其使用 |
+| [optiSCAN](https://github.com/1donatien0/optiSCAN) | 基于ClamAV与YARA的Windows杀毒工具 |
+| [obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples) | 各类混淆器的样本集合供逆向研究 |
+| [hashglass](https://github.com/icedracon/hashglass) | 面向渗透测试的哈希识别与命令生成 |
+| [OWASP个人代理十风险](https://github.com/owasp/top-10-for-personal-agents) | 面向个人AI代理的OWASP十大风险 |
+| [devguard](https://github.com/l3montree-dev/devguard) | 开源软件供应链SBOM与CVE管理 |
+| [ai-pentester](https://github.com/gmh5225/ai-pentester) | AI驱动的自动化渗透测试工具集 |
+| [nyanBOX](https://github.com/jbohack/nyanbox) | ESP32无线安全扫描与欺骗工具 |
+| [sysdelta](https://github.com/bitranox/sysdelta) | 监控Windows注册表与文件变更 |
+| [sideslip](https://github.com/plumotter/sideslip) | x64代理DLL的shellcode加载器 |
+| [MakerChecker](https://github.com/smashini/makerchecker) | 面向AI代理的权限与审批安全网关 |
+| [staged-DLL-Injection](https://github.com/kdjebat/staged-dll-injection-smb-) | 用Win32 API分阶段DLL注入的PoC |
+| [nRFBox](https://github.com/cifertech/nrfbox) | ESP32无线网络扫描干扰与分析 |
+| [enclave](https://github.com/agentfront/enclave) | 安全执行AI生成代码的JS沙箱 |
+| [iEye](https://gitlab.com/ieye-oss/ieye) | 用AI代理持续审计代码与仓库安全 |
+| [egron](https://github.com/azzurriii/egron) | macOS开源应用防火墙与网络监控 |
+| [53R3N17Y](https://github.com/opiniondealer/53r3n17y) | 用Python做信息收集的脚本工具 |
+| [WitchcraftFEX](https://github.com/cosmic-zip/witchcraft_fex) | 面向渗透测试的赛博终端工具箱集 |
+| [stackurity](https://github.com/stackurity/stackurity) | 自托管的持续漏洞与生命周期管理 |
+| [sdns](https://github.com/semihalev/sdns) | 支持DNSSEC的高性能递归DNS服务器 |
 | [Shwmae](https://github.com/CCob/Shwmae) | Windows Hello容器与密钥研究工具 |
 | [ScyllaKilla](https://github.com/ntdlll/ScyllaKilla) | 对抗ScyllaHide的x64用户态库 |
 | [RawTrail](https://github.com/RawTrail/RawTrail) | 记录AI编码agent行为的macOS EDR |

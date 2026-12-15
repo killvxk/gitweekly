@@ -50,7 +50,7 @@
 | [STOP CSAM](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) | 评STOP CSAM法案对加密的影响 |
 | [机器学习横向移动](https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/) | 用机器学习工具检测横向移动行为 |
 | [DOM Invader v3](https://portswigger.net/research/dom-invader-v3) | DOM Invader v3的漏洞挖掘能力 |
-| [IIS漏洞处置](https://blog.compass-security.com/2026/12/iis-schwachstellen-was-nun/) | IIS漏洞处置建议与补丁对比分析 |
+| [IIS漏洞处置](https://blog.compass-security.com/2026/12/iis-schwachstellen-was-nun/) | Compass谈IIS漏洞的处置建议 |
 | [Cryptomus](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/) | 受制裁交易所Cryptomus转向僵尸网络 |
 | [信任访问](https://www.group-ib.com/blog/trusted-access-financial-theft/) | 攻击者如何把信任访问变成资金窃取 |
 | [Talos IIS](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/) | Talos分析IIS带外更新漏洞 |

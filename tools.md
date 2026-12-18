@@ -2,6 +2,74 @@
 
 | 文章 | 简介 |
 |------|------|
+| [KeysKit](https://github.com/MrMax4o4/KeysKit) | 快速查找API密钥验证命令的工具 |
+| [loop](https://github.com/R3DRUN3/loop) | Kubernetes原生Agentic攻击框架 |
+| [jailbreak-ai](https://github.com/51bodila/jailbreak-ai) | 一键去除Claude与GPT等模型拒答 |
+| [seppia](https://github.com/sfumato-ai/seppia) | 用24GB显卡跑1M上下文的LLM引擎 |
+| [yichen-research-skill](https://github.com/mcncarl/yichen-research-skill) | 调研16个社交平台内容的AI技能 |
+| [physicsnemo](https://github.com/NVIDIA/physicsnemo) | NVIDIA的Physics-AI开源框架 |
+| [tailremote](https://github.com/LewisOrton/tailremote) | 基于Tailscale的超低延迟远程桌面 |
+| [bigfatfish-test](https://github.com/Eas00000n/bigfatfish-test) | 让大模型写Blender代码建3D模型的测试 |
+| [jeepay](https://github.com/jeequan/jeepay) | 面向互联网企业的开源多渠道支付系统 |
+| [text-to-cad](https://github.com/earthtojake/text-to-cad) | 用AI设计实体产品的开源辅助工具 |
+| [instantnoodle-woa](https://github.com/Evsio0n/instantnoodle-woa) | 一加8的Windows 11 ARM64移植 |
+| [refract](https://github.com/CelestialSayuki/refract) | 让旧款Apple设备运行新版iOS与macOS |
+| [pathfinder](https://github.com/liliMozi/pathfinder) | 把日常问题路由到领域实践者的思考方式 |
+| [OneSU](https://github.com/jonrazta89/OneSU) | Android内核级Root解决方案 |
+| [Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator) | 免改ROM运行三星原厂固件的模拟器 |
+| [kin-mind](https://github.com/mycyg/kin-mind) | 具备持久记忆与情感的AI伴侣插件 |
+| [AXIS](https://github.com/Zichao-xu/AXIS) | 后量子公钥加密的IP隧道与Mesh工具 |
+| [ds41-fast](https://github.com/knapcio/ds41-fast) | 面向DGX Spark的DeepSeek推理引擎 |
+| [pushan](https://github.com/sefcom/pushan) | 从虚拟化混淆二进制恢复CFG与伪代码 |
+| [ferrite](https://github.com/bg7nzl/ferrite) | Radtel RT-950 Pro对讲机开源固件 |
+| [Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 国行iOS设备的Apple智能与eSIM工具箱 |
+| [YujuToolBox](https://github.com/yuju520/YujuToolBox) | 美观安全的Linux服务器终端工具箱 |
+| [zte-f50pro-macos-toolkit](https://github.com/Tai1win10c/zte-f50pro-macos-toolkit) | 中兴F50 Pro的macOS刷机工具箱 |
+| [f50pro-dualboot-kit](https://github.com/tanjiu90/f50pro-dualboot-kit) | 中兴F50 Pro纯Python刷机部署套件 |
+| [AiToEarn](https://github.com/yikart/AiToEarn) | 面向内容营销的开源AI智能体平台 |
+| [triage-skill](https://github.com/harpelabs/triage-skill) | 以证据为先的红队与漏洞赏金分诊技能 |
+| [llm-jailbreak-hub](https://github.com/Sasha-xdd/llm-jailbreak-hub) | 探测提示注入与社工并对比模型响应 |
+| [f50pro-suite](https://github.com/yushu-ing/f50pro-suite) | 中兴F50 Pro的5G软路由开源套件 |
+| [mu300-linux](https://github.com/dikeckaan/mu300-linux) | 在ZTE F50与MU300上运行Linux |
+| [dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak) | 面向Claude与GPT等模型的破甲提示集 |
+| [lightweightvk_ai](https://github.com/corporateshark/lightweightvk_ai) | LightweightVK图形库的AI生成示例集 |
+| [x360-research](https://github.com/InvoxiPlayGames/x360-research) | Xbox 360研究与逆向工程笔记工具集 |
+| [onepluspad-2pro-macos](https://github.com/yzddmr6/onepluspad-2pro-macos) | 在一加平板2 Pro上原生运行macOS |
+| [natsuk1](https://github.com/Asuka4scape-team/natsuk1) | iOS 27.2的AGX内核研究资料归档 |
+| [devox](https://github.com/fatkz/devox) | 以证据为先的AI安全研究工作台 |
+| [kanvis-studio-3.0](https://github.com/Kanvis-chen/kanvis-studio-3.0) | 本地优先的浏览器AI视频剪辑工作台 |
+| [Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) | Antigravity的七层反重力破甲系统 |
+| [GemBridge](https://github.com/mingzi206-gh/GemBridge) | 把Gemini与Claude网页端接入本地仓库 |
+| [tarkh](https://github.com/RubenTorney/tarkh) | 设备端私有AI工作区与ARM64推理引擎 |
+| [HackerOne-AI-Automated-Bug-Bounty-Hunter](https://github.com/emadshanab/HackerOne-AI-Automated-Bug-Bounty-Hunter) | HackerOne全自动AI漏洞赏金猎手 |
+| [INTIGRITI-AI-Automated-Bug-Bounty-Hunter](https://github.com/emadshanab/INTIGRITI-AI-Automated-Bug-Bounty-Hunter) | Intigriti全自动AI漏洞赏金猎手 |
+| [FTQ](https://github.com/lifeiteng/FTQ) | 细粒度混合精度的Trellis量化工具 |
+| [LynxVOIP](https://github.com/IIIIOvOIIII/LynxVOIP) | 用iPhone接打Android双卡电话的规范 |
+| [cc-remote](https://github.com/AkaraChen/cc-remote) | 把Claude Code模型放远端工具留本地 |
+| [RSI-Intelligent-Security-Research-Agent](https://github.com/momika233/RSI-Intelligent-Security-Research-Agent) | 本地优先的递归自改进安全研究智能体 |
+| [Kit-Activation-PS5](https://github.com/jordyidk/Kit-Activation-PS5) | 将PS5开发机永久激活的脚本工具 |
+| [souffleur--sp-replace](https://github.com/VII-Cae/souffleur--sp-replace) | 替换Claude Code系统提示词的工具 |
+| [lumos-ar](https://github.com/ardov/lumos-ar) | 用Quest 3手势控制智能灯光的AR应用 |
+| [open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) | JEPA论文的非官方复现与实证审计 |
+| [magpie-armor](https://github.com/hg552/magpie-armor) | magpie提示词加固与拒绝重试插件 |
+| [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | AI生成界面设计的审查与评审技能 |
+| [wesp-research](https://github.com/marcosd4h/wesp-research) | Windows端点安全平台逆向研究与工具 |
+| [Tianshu-harness](https://github.com/Primordial-Order/Tianshu-harness) | 面向模型稳定交付的终端编程智能体 |
+| [ewokos.hardwares](https://github.com/MisaZhu/ewokos.hardwares) | EwokOS的板级支持与硬件移植仓库 |
+| [JuicyPotatoNG](https://github.com/antonioCoco/JuicyPotatoNG) | 从服务账户提权到SYSTEM的土豆工具 |
+| [tsnc](https://github.com/intel/tsnc) | Intel纹理集神经压缩SDK |
+| [aosp-zynqmp-devices](https://github.com/d953i/aosp-zynqmp-devices) | 面向KV260与ZCU104的AOSP设备树 |
+| [redcat](https://github.com/aels/redcat) | 面向AI智能体的假设驱动红队插件 |
+| [Roll-JEPA](https://github.com/teee000/Roll-JEPA) | 20M参数的机械臂策略模型与训练代码 |
+| [nsh](https://github.com/longbridge/nsh) | 用Rust构建的跨平台原生UI框架 |
+| [cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) | 集中运行Claude Code的桌面隧道工具 |
+| [siri-llm-streaming-gateway](https://github.com/hueynak-png/siri-llm-streaming-gateway) | 零依赖的Siri LLM实时SSE流式网关 |
+| [Hearth](https://github.com/StjepanPoljak/Hearth/tree/virtio-bpf-v1) | Rust从零编写的KVM虚拟机监视器 |
+| [kuku-remote](https://github.com/kukuvm/kuku-remote) | 端到端加密的跨平台开源远程桌面 |
+| [agent-manager](https://github.com/huggingface/agent-manager) | 私有云管理AI编码CLI会话的工作台 |
+| [vm2api](https://github.com/dofastted/vm2api) | 用虚拟机完全拟真方案转换订阅为API |
+| [opentv](https://github.com/nexu-io/opentv) | 开源短视频与动态漫画模板创作平台 |
+| [HyperG](https://github.com/ahm3dgg/HyperG) | 用于逆向调试的Intel VT-x轻量虚拟机 |
 | [Plumb](https://github.com/Exploit-Garbage/Plumb) | 51个Agent的闭源软件漏洞研究系统 |
 | [GL.iNet事件取证](https://github.com/RemoteToHome-io/gl-security-incident-2026) | GL.iNet云事件固件逆向取证研究 |
 | [deadair](https://github.com/alephnull-sh/deadair) | 找出SIEM里从未触发的检测规则 |

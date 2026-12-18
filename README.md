@@ -2,6 +2,12 @@
 
 | 链接 | 描述 |
 |------|------|
+| [evenworse_query](https://github.com/reyyanbereka2010-dotcom/evenworse_query) | iOS应用组符号链接沙箱逃逸PoC |
+| [CVE-2026-113929](https://github.com/leos733/CVE-2026-113929) | macOS syslogd UID欺骗提权PoC |
+| [LSPromise](https://github.com/LSPosed/LSPromise) | Android双CVE本地提权漏洞利用链 |
+| [DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) | 基于DirtyWrap的Android提权链 |
+| [IISniper](https://github.com/alicangnll/IISniper) | NemesIIS预认证RCE漏洞利用工具 |
+| [CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507) | Oracle XML DB预认证RCE的PoC |
 | [hotd0g](https://github.com/lostfnm/hotd0g) | iOS沙箱逃逸漏洞Hotd0g的PoC |
 | [wp-cobacoba](https://github.com/LuciaXCT/wp-cobacoba) | WordPress账号检查与CVE利用套件 |
 | [UAR](https://github.com/V4bel/UAR) | Use-After-Rebirth提权漏洞分析 |

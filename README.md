@@ -2,6 +2,8 @@
 
 | 链接 | 描述 |
 |------|------|
+| [uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN) | macOS 27.3本地提权PoC |
+| [1Root-S26](https://github.com/jonrazta89/1Root-S26) | 三星Galaxy S26系列通用Root工具 |
 | [evenworse_query](https://github.com/reyyanbereka2010-dotcom/evenworse_query) | iOS应用组符号链接沙箱逃逸PoC |
 | [CVE-2026-113929](https://github.com/leos733/CVE-2026-113929) | macOS syslogd UID欺骗提权PoC |
 | [LSPromise](https://github.com/LSPosed/LSPromise) | Android双CVE本地提权漏洞利用链 |

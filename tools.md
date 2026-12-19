@@ -2,6 +2,24 @@
 
 | 文章 | 简介 |
 |------|------|
+| [LASR](https://github.com/Nextron-Labs/LASR) | 按九层六策略组织的攻击面削减地图 |
+| [fourfold](https://github.com/defuse/fourfold) | Claude Code驱动的属性安全审计框架 |
+| [keytremor](https://github.com/ds-kimi/keytremor) | MacBook运动传感器可泄露键入内容 |
+| [CyberCensus](https://github.com/Zerdon-me/CyberCensus) | 带证据链分级的暴露面资产测绘工具 |
+| [CAPHound](https://github.com/chryzsh/CAPHound) | 用CAPHound展示Entra条件访问策略 |
+| [DeepHunter](https://github.com/sebastiendamaye/deephunter) | 带仪表盘与自动狩猎的威胁狩猎平台 |
+| [rehunt](https://github.com/maldevo/rehunt) | 支持增量侦察的漏洞狩猎框架工具 |
+| [Kumade](https://github.com/Yamato-Security/kumade) | Windows取证采集与现场响应工具 |
+| [VulnerableMCP](https://github.com/ThreatIntelligenceLab/VulnerableMCP) | 研究自动化agent行为的MCP蜜罐 |
+| [ETWSyscallConsumer](https://github.com/winterknife/EVENSTAR/tree/master/ETWSyscallConsumer) | 读取ETW的Windows系统调用跟踪器 |
+| [vmlab](https://github.com/nmetulev/vmlab) | 数秒创建并销毁一次性虚拟机工具 |
+| [artex-killa](https://github.com/thinkst/artex-killa/tree/main) | 让Artex agent自行停止攻击的脚本 |
+| [NemesIIS验证](https://github.com/NCBrady/NemesIIS) | 面向SCCM服务器的NemesIIS取证采集工具 |
+| [AdoHound](https://github.com/8erg/adohound) | Azure DevOps的OpenGraph采集器 |
+| [incognito2timeline](https://github.com/inversecos/incognito2timeline) | 从浏览器与Discord痕迹重建无痕时间线 |
+| [aitopsy](https://github.com/jfmaes/aitopsy) | 记录AI会话工具调用与操作轨迹 |
+| [DriverHotSwap](https://github.com/connormcgarr/DriverHotSwap_Example) | Windows驱动在线热替换示例代码 |
+| [agensh](https://github.com/microsoft/agensh) | 去中心化可扩展的多智能体harness |
 | [KeysKit](https://github.com/MrMax4o4/KeysKit) | 快速查找API密钥验证命令的工具 |
 | [loop](https://github.com/R3DRUN3/loop) | Kubernetes原生Agentic攻击框架 |
 | [jailbreak-ai](https://github.com/51bodila/jailbreak-ai) | 一键去除Claude与GPT等模型拒答 |

@@ -2,6 +2,73 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Wiz NemesIIS后续](https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation) | Wiz扫描发现数千台IIS遭NemesIIS利用 |
+| [Etugen NemesIIS](https://etugen.io/blog/nemesiis-iis-to-domain-admin/) | Etugen复盘NemesIIS攻击与提权链路 |
+| [Trend Micro公告](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html) | Trend Micro确认遭NemesIIS攻击 |
+| [Unit 42 Open VSX](https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/) | 16个恶意Open VSX扩展借以太坊合约充当C2 |
+| [Armadin Cisco VPN](https://www.armadin.com/blog-posts/authentication-bypass-in-cisco-asa-and-firepower-remote-access-vpn) | Cisco ASA与FTD VPN认证绕过分析 |
+| [macOS securityd](https://seriot.ch/security/macos_securityd_system.html) | macOS securityd交出系统钥匙串主密钥 |
+| [Adobe PDF零日](https://justhaifei1.blogspot.com/2026/12/previous-now-patched-pdf-zero-day.html) | 已修复的Adobe Reader PDF零日 |
+| [macOS本地提权](https://therealcoiffeur.com/a2.html) | macOS 27.3本地提权漏洞分析 |
+| [swift-crypto公告](https://github.com/apple/swift-crypto/security/advisories/GHSA-8q93-f6xh-4f6f) | swift-crypto堆释放后使用致任意读取 |
+| [ARTEX提示注入](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58) | ARTEX提示注入CVE-2026-151911 |
+| [RasMan本地提权](https://tij.me/blog/escalating-to-system-via-a-rasman-vpn-hang-up/) | RasMan电话簿DLL劫持提权分析 |
+| [Moonlock报告](https://moonlock.com/2026-threat-report) | Moonlock 2026年macOS威胁报告要点 |
+| [DragonForce后门](https://lab52.es/blog/backdoors-in-the-dungeon-turn-mqtt-abused-by-dragonforce/) | DragonForce滥用TURN与MQTT后门 |
+| [HashWhisker木马](https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis) | 新发现的Windows远控木马分析 |
+| [Securelist pickle](https://securelist.com/python-pickle-exploitation/122317/) | PyInstaller与pickle投毒攻击分析 |
+| [对抗agent攻击](https://www.thinkredactblue.com/blog/defending-against-agentic-offensive-frameworks) | 防御agent化攻击框架的实践指南 |
+| [TongWeb反序列化](https://xz.aliyun.com/news/93674) | TongWeb EJB反序列化RCE分析 |
+| [Go应急响应平台](https://xz.aliyun.com/news/93640) | 基于Go的终端应急响应分析平台设计实现 |
+| [CyberCensus](https://xz.aliyun.com/news/93468) | 基于多级证据链的暴露面资产测绘工具设计 |
+| [PIZ勒索分析](https://forum.butian.net/share/5425) | 奇安信攻防社区PIZ勒索病毒应急响应分析 |
+| [Candiru BADFRIEND](https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/) | Candiru针对安卓版微信的零点击利用链 |
+| [1Password复盘](https://1password.com/blog/security-incident-root-cause-remediation-nov-2026) | 1Password公布11月安全事件根因与修复 |
+| [RandApp间谍活动](https://www.iru.com/blog/randapp-iranian-espionage-campaign) | 疑似伊朗背景的RandApp跨平台间谍活动 |
+| [Gemini CLI RCE](https://shinigami.so/research/gemini-cli-rce/) | Gemini CLI处理不可信仓库导致宿主机RCE |
+| [CMCapture绕过](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | Apple CMCapture摄像头权限绕过 |
+| [Workers隔离突破](https://www.hacktron.ai/blog/breaking-cloudflare-workers) | 突破Cloudflare Workers租户隔离 |
+| [Node JSON.parse](https://www.hacktron.ai/blog/node-json-parse-to-rce) | Node.js JSON.parse内存破坏分析 |
+| [WESP构建EDR](https://k4r4nx.github.io/blog/bring-your-own-brain/) | 逆向WESP在Windows内核实现小型EDR |
+| [Wallix Bastion RCE](https://www.synacktiv.com/en/advisories/wallix-bastion-remote-code-execution) | Wallix Bastion未授权远程代码执行公告 |
+| [Vite后门](https://www.lupovis.io/blog/vite-cve-2026-140097-backdoor-two-weeks-before-cve) | Vite CVE-2026-140097利用分析 |
+| [OMP解析器缺陷](https://threat.exposed/quoted-text-as-tool-calls-in-oh-my-pi) | oh-my-pi把引用文本当作工具调用执行 |
+| [Linux IP并发](https://projectzero.google/2026/12/linux-ip-concurrency.html) | Linux IP栈RSS并发竞态分析 |
+| [SUOMIRAT后门](https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke) | ClickFix投放Rust后门SUOMIRAT |
+| [EtherSnake后门](https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor/) | EtherSnake在NemesIIS修补后存活 |
+| [Docusign钓鱼](https://www.mimecast.com/resources/threat-intelligence/docusign-slider-phishing/) | Docusign钓鱼诱导安装RMM工具 |
+| [aitopsy记录](https://jfmaes.me/blog/aitopsy-your-ai-chat-history-is-a-crime-scene/) | aitopsy记录AI会话中的实际工具操作 |
+| [Driver Hot-Swap](https://connormcgarr.github.io/driver-hot-swap/) | Windows安全内核在线热替换驱动机制分析 |
+| [SpecterOps Manticore](https://specterops.io/blog/2026/12/17/introducing-manticore-a-go-library-for-building-security-tools/) | SpecterOps开源Go安全工具库 |
+| [狩猎AI攻击框架](https://hunt.io/blog/hunting-ai-offensive-frameworks) | 狩猎已知与未知AI进攻框架的实战指南 |
+| [Git LFS绕过](https://xz.aliyun.com/news/93710) | Git LFS伪装键一次clone执行 |
+| [Windows PPL缺陷](https://xz.aliyun.com/news/93711) | Windows PPL缺陷让普通用户挂起EDR进程 |
+| [MiniMax Code](https://paper.seebug.org/3549) | MiniMax Code的Harness工程 |
+| [SPOT梯度反演](https://paper.seebug.org/3550) | SPOT特征存在性引导的医疗数据梯度反演 |
+| [Unit 42 ClickFix](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt) | ClickFix滥用Unicode参数投毒 |
+| [PHP安全公告](https://github.com/php/php-src/security/advisories) | PHP 12月修复15个漏洞含5个Critical |
+| [Pruva Keycloak](https://www.pruva.dev/reproductions/REPRO-2026-00445) | Keycloak身份代理可重复登录状态致接管 |
+| [osatool](https://melomac.com/osatool/) | 不运行即可反编译AppleScript的工具 |
+| [CAPHound博客](https://www.mnemonic.io/resources/blog/caphound-entra-id-conditional-access-policies-in-bloodhound/) | 用CAPHound在BloodHound展示策略 |
+| [Mermaid存储XSS](https://hackerone.com/reports/4266784) | Mermaid与Marketo的存储XSS |
+| [OpenEXR堆溢出](https://hackerone.com/reports/3935469) | OpenEXR视频海报worker堆溢出 |
+| [MagicYUV堆溢出](https://hackerone.com/reports/3934748) | MagicYUV视频分析器堆溢出或可RCE |
+| [Roundcube CSRF](https://hackerone.com/reports/4166876) | Roundcube无令牌GET批量清空邮箱 |
+| [零点击删除项目](https://hackerone.com/reports/4215040) | 普通成员零点击删除整个项目漏洞 |
+| [Revive跨机构接管](https://hackerone.com/reports/4247648) | Revive的tracker-edit.php越权 |
+| [Revive自动切换](https://hackerone.com/reports/4275437) | Revive跨机构实体经自动账户切换越权 |
+| [Revive反射XSS](https://hackerone.com/reports/4249532) | Revive广告层配色设置反射XSS |
+| [Revive XML注入](https://hackerone.com/reports/4246200) | Revive VAST投放XML注入 |
+| [Revive权限绕过](https://hackerone.com/reports/4264891) | Revive API未强制区域删除与横幅激活权限 |
+| [Revive跨机构渠道](https://hackerone.com/reports/4250617) | Revive横幅投放规则可跨机构渠道 |
+| [Revive范围泄露](https://hackerone.com/reports/4260588) | Revive报告范围字段向广告主泄露所有机构网站 |
+| [Openverse XSS](https://hackerone.com/reports/4203838) | Openverse的未认证存储XSS |
+| [FileZilla明文复用](https://hackerone.com/reports/4188849) | libfilezilla明文复用泄露认证 |
+| [Tracker越权删除](https://hackerone.com/reports/4322580) | 无删除权限的管理者可删除tracker |
+| [HEY PDF堆溢出](https://hackerone.com/reports/3939400) | HEY PDF预览Type3字形堆溢出 |
+| [点击伪造](https://hackerone.com/reports/4324512) | 未签名点击日志导致投放点击伪造 |
+| [IP伪造](https://hackerone.com/reports/4248968) | X-Forwarded-For导致客户端IP伪造 |
+| [Transifex CPU](https://hackerone.com/reports/4213266) | Transifex引用解析单请求耗CPU约49秒 |
 | [Etherscan披露](https://status.etherscan.io/incidents/q6ybsk24b2rw) | Etherscan确认部分服务器遭利用 |
 | [Beazley NemesIIS](https://labs.beazley.security/advisories/BSL-A1259) | NemesIIS Autohunt蠕虫分析 |
 | [Blackfish Stage-2](https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/) | NemesIIS内存驻留Stage-2植入分析 |

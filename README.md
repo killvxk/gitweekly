@@ -2,6 +2,7 @@
 
 | 链接 | 描述 |
 |------|------|
+| [Wallix libsashimi](https://github.com/synacktiv/wallix-bastion-libsashimi-rce) | Wallix Bastion RCE复现代码 |
 | [uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN) | macOS 27.3本地提权PoC |
 | [1Root-S26](https://github.com/jonrazta89/1Root-S26) | 三星Galaxy S26系列通用Root工具 |
 | [evenworse_query](https://github.com/reyyanbereka2010-dotcom/evenworse_query) | iOS应用组符号链接沙箱逃逸PoC |

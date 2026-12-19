@@ -2,6 +2,56 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Tenable NSPM-19](https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management) | Tenable解读白宫NSPM-19资产管理要求 |
+| [Oracle 12月补丁](https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves) | Oracle 12月CSPU修复281个CVE |
+| [Oracle24Shell FAQ](https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution) | Oracle24Shell漏洞常见问题解答 |
+| [Cisco VPN FAQ](https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web) | Cisco VPN RCE常见问题解答 |
+| [naabu扫描器](https://www.darknet.org.uk/2026/12/naabu-port-scanner-projectdiscovery/) | 快速端口扫描器naabu的介绍 |
+| [恶意广告解析](https://blog.sucuri.net/2026/12/what-is-malvertising-how-malicious-ads-work-and-how-to-protect-your-site-and-visitors.html) | 恶意广告运作机制与站点防护建议 |
+| [Microsoft供应链](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | agent化攻击框架袭击供应链影响数百机构 |
+| [云信任边界](https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/) | 渗透测试者如何跨越第一道信任边界 |
+| [Iron Man钓鱼](https://www.d3lab.net/iron-man-dentro-la-filiera-del-phishing-as-a-service/) | Iron Man钓鱼即服务平台攻击链分析 |
+| [ISC多阶段钓鱼](https://isc.sans.edu/diary/rss/33622) | HTML附件藏多阶段钓鱼诱饵分析 |
+| [Apple 12月补丁](https://isc.sans.edu/diary/rss/33626) | ISC梳理Apple 12月安全更新要点 |
+| [停电应急建议](https://isc.sans.edu/diary/rss/33628) | 平安夜停电时的设备应急准备建议 |
+| [AI工具探测](https://isc.sans.edu/diary/rss/33596) | 针对MCP与AI命名SSH服务的扫描探测 |
+| [AI破译密码](https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html) | AI求解Mauborgne 1915年密码 |
+| [音频还原输入](https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html) | AI从音频中还原键盘输入的研究 |
+| [Hacking the Law](https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html) | Schneier评法律与黑客文化的关系 |
+| [ECC密码分析](https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html) | 椭圆曲线密码分析的新进展与争议 |
+| [还原碎纸文件](https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html) | 用AI技术还原被粉碎的文档研究 |
+| [Ledger漏洞](https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely) | Ledger缺陷可让攻击者远程花费比特币 |
+| [Hotd0g漏洞](https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps) | 未修补iOS漏洞Hotd0g允许应用窥探 |
+| [Chrome 159](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical) | Chrome更新修复236个漏洞含22个严重 |
+| [Govee密钥泄露](https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet) | 一个不隐秘的密钥暴露所有Govee设备 |
+| [严重性刻度](https://shostack.org/blog/the-criticality-dial-is-stuck-at-11/) | 安全严重性评级刻度的失灵与反思 |
+| [WHfB密钥提取](https://trustedsec.com/blog/hello-and-goodbye-extracting-whfb-keys-and-pins) | 提取Windows Hello密钥与PIN |
+| [微软云服务入门](https://trustedsec.com/blog/getting-started-microsoft-cloud-services) | 微软云服务安全配置入门指南详解 |
+| [WSB检测工程](https://rastamouse.me/detection-engineering-wsb/) | 用Windows沙箱开展检测工程实践 |
+| [WordPress漏洞](https://blog.sucuri.net/2026/12/common-wordpress-vulnerabilities-and-how-to-avoid-them.html) | WordPress常见漏洞成因与规避方法 |
+| [WordPress恶意管理员](https://blog.sucuri.net/2026/12/rogue-admin-users-in-wordpress-how-to-find-remove-prevent-malicious-accounts.html) | WordPress恶意管理员账号发现与清除 |
+| [Bolt.new密钥](https://appsec-labs.com/bolt-app-browser-bundle-keys/) | Bolt.new浏览器打包中暴露的密钥分析 |
+| [租户隔离测试](https://appsec-labs.com/tenant-isolation-testing/) | 多租户SaaS应用隔离测试方法 |
+| [竞态条件测试](https://appsec-labs.com/race-condition-vulnerability/) | 竞态条件漏洞的测试与修复方法详解 |
+| [Supabase RLS](https://appsec-labs.com/supabase-rls-testing/) | Supabase行级安全策略测试方法 |
+| [IDOR测试](https://appsec-labs.com/how-to-test-for-idor/) | 双账号法测试IDOR与BOLA漏洞 |
+| [NemesIIS密钥窃取](https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/) | 从一个HTTP请求到窃取machine key |
+| [ARTEX企业内](https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/) | ARTEX进入企业的威胁态势预览 |
+| [AI威胁狩猎](https://www.blackhillsinfosec.com/ai-in-threat-hunting/) | 在AI取代之前先用AI做威胁狩猎 |
+| [NetSPI Cisco](https://www.netspi.com/blog/executive-blog/critical-vulnerability/cisco-secure-firewall-asa-ftd-vpn-web-server-critical-rce-vulnerability-cve-2026-131524/) | Cisco ASA与FTD VPN严重RCE分析 |
+| [NetSPI Oracle](https://www.netspi.com/blog/executive-blog/critical-vulnerability/oracle24shell-critical-rce-vulnerability-in-oracle-database-cve-2026-127507/) | Oracle24Shell严重RCE漏洞分析 |
+| [SAST选型](https://blog.includesecurity.com/2026/12/cutting-through-the-noise-choosing-the-right-sast-scanner-for-your-team/) | 如何为团队挑选合适的SAST扫描器 |
+| [Krebs评AI攻击](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | AI攻击工具正在放大技术债代价 |
+| [ARTEX分析](https://www.bordergate.co.uk/artex/) | BorderGate对ARTEX攻击框架的解析 |
+| [Magnolia PQ CA](https://blog.magnolia-ca.eu/hello/) | 欧洲后量子证书颁发机构Magnolia介绍 |
+| [ksmbd引用计数](https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/) | Project Hyenas发现ksmbd计数缺陷 |
+| [迁移强密码学](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) | 加速向更强密码学迁移的实践指南 |
+| [dormakaba漏洞](https://github.security.telekom.com/2026/12/dormakaba-matrix-vulns.html) | dormakaba MATRIX多个漏洞分析 |
+| [响应头注入](https://portswigger.net/research/response-header-injection) | 响应头注入漏洞能造成多大危害解析 |
+| [GitHub企业检测](https://blog.nviso.eu/2026/12/17/detection-use-cases-for-github-enterprise/) | GitHub Enterprise检测用例 |
+| [工控威胁报告](https://securelist.com/industrial-threat-report-q3-2026/122383/) | 工业自动化系统第三季度威胁态势 |
+| [Rekoobe变种](https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/) | 野外发现新的Rekoobe Linux后门变种 |
+| [Hide and Sid](https://starlabs.sg/blog/2026/12-hide-and-sid-the-packer-that-hides-everything-except-its-own-name/) | 隐藏一切却暴露名称的加壳器分析 |
 | [Wiz NemesIIS后续](https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation) | Wiz扫描发现数千台IIS遭NemesIIS利用 |
 | [Etugen NemesIIS](https://etugen.io/blog/nemesiis-iis-to-domain-admin/) | Etugen复盘NemesIIS攻击与提权链路 |
 | [Trend Micro公告](https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html) | Trend Micro确认遭NemesIIS攻击 |

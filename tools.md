@@ -2,6 +2,31 @@
 
 | 文章 | 简介 |
 |------|------|
+| [T4xSuite](https://github.com/tausifzaman/t4xsuite) | 非Root安卓HTTP拦截代理与渗透工具集 |
+| [cyberark-vault-dissector](https://github.com/synacktiv/cyberark-vault-dissector) | 离线解密CyberArk Vault数据的工具集 |
+| [FDIA_Hybrid_stimulink](https://gitlab.com/mohan-builds/fdia_hybrid_stimulink) | 智能电网虚假数据注入攻击检测仿真 |
+| [qertain](https://github.com/kbpranay/qertain) | 检查公网TLS端点后量子就绪度的工具 |
+| [aastf](https://github.com/anonymousaak/aastf) | 面向AI智能体系统的安全测试框架 |
+| [rust-suite](https://github.com/bobongku/rust-suite) | Rust编写的HTTP与WebSocket拦截代理 |
+| [otserver-otter](https://github.com/otserverotter/otserver-otter) | OT与ICS资产只读发现命令行与界面 |
+| [OTserver](https://github.com/otserverotter/otserver) | 开源自托管OT/ICS资产管理工具 |
+| [pqsniff](https://github.com/xydac/pqsniff) | 被动记录TLS与QUIC后量子握手 |
+| [vigil](https://gitlab.com/tariqjenkins/vigil) | Linux只读应急响应与加固工具 |
+| [wiresnare-app](https://github.com/wiresnare/wiresnare-app) | Windows桌面网络流量抓包分析应用 |
+| [netwarden](https://github.com/duggytuxy/netwarden) | 面向浏览器的小型开源防火墙工具 |
+| [osinttoys](https://github.com/osintcommunity/osinttoys) | 并行运行多款侦察工具的开源OSINT工具 |
+| [Warden](https://github.com/sitorch/warden) | 基于Rust与eBPF的Linux运行时EDR |
+| [openapi-backend-codeql](https://github.com/openapistack/openapi-backend-codeql) | 检测openapi-backend不安全用法查询 |
+| [ExpertXSS](https://github.com/masriyan/expertxss) | 自动检测Web应用XSS漏洞的Python工具 |
+| [claude-code-expert-bounty](https://github.com/masriyan/claude-code-expert-bounty) | 把漏洞赏金结论绑定证据的Claude技能 |
+| [CodeQL-Community-Packs](https://github.com/githubsecuritylab/codeql-community-packs) | GitHub安全实验室社区CodeQL包 |
+| [codeql-queries](https://github.com/trailofbits/codeql-queries) | Trail of Bits维护的CodeQL查询集 |
+| [Pretexta](https://github.com/dalpan/pretexta) | 开源社工话术演练与评估框架工具 |
+| [Kernel-syscall-Fuzzer](https://github.com/masriyan/kernel-syscall-fuzzer) | 受syzkaller启发的系统调用模糊测试器 |
+| [0prompt](https://github.com/12123124/0prompt) | 对LLM端点做红队基准测试的终端工具 |
+| [r2sleigh](https://github.com/radareorg/r2sleigh) | 基于Ghidra Sleigh规范的反编译引擎 |
+| [shared-zeek-intel](https://github.com/corelight/shared-zeek-intel) | 实现共享内存威胁情报的Zeek包 |
+| [POWProtect](https://github.com/marsh-github/powprotect) | 用Argon2d工作量证明缓解L7 DDoS的代理 |
 | [LASR](https://github.com/Nextron-Labs/LASR) | 按九层六策略组织的攻击面削减地图 |
 | [fourfold](https://github.com/defuse/fourfold) | Claude Code驱动的属性安全审计框架 |
 | [keytremor](https://github.com/ds-kimi/keytremor) | MacBook运动传感器可泄露键入内容 |

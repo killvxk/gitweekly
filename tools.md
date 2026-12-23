@@ -2,6 +2,16 @@
 
 | 文章 | 简介 |
 |------|------|
+| [dns](https://github.com/ejfkdev/dns) | 并发查询多DNS服务器并汇总的扫描器 |
+| [patchbench](https://github.com/teapotliid/patchbench) | 评估编码智能体数据与权限最小化基准 |
+| [Coupled-or-Independent](https://github.com/nishi-kanta-paul/coupled-or-independent) | 医疗视觉智能体故障耦合研究代码 |
+| [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 收集Astra模型侧信道推断案例的清单 |
+| [gingersnap](https://github.com/frankheat/gingersnap) | 带内置浏览器的Android HTTP调试代理 |
+| [NcStatusCheck](https://gitlab.com/ezeo/ncstatuscheck) | 集中监控多个Nextcloud实例状态 |
+| [CyberArmor](https://github.com/vexorawebservices/cyberarmor) | Android APK加固与反加固工具包 |
+| [GNM](https://github.com/google/GNM) | Google开源3D头部网格感知组件 |
+| [ios-threats-in-the-wild](https://github.com/0x6rss/ios-threats-in-the-wild) | 跟踪iOS在野威胁样本与报告的资料库 |
+| [php-vuln-check](https://github.com/aymenkmar/php-vuln-check) | 只读检查PHP三波CVE的扫描工具 |
 | [ExpertRecon](https://github.com/masriyan/expertrecon) | 收集服务DNS与OSINT记录的资源侦察工具 |
 | [MuseAi-Guard](https://gitlab.com/git-fed/museai-guard) | 限制AI agent行为的Muse护栏 |
 | [UMBERA](https://github.com/umberaapp/umbera) | 基于后量子密码学的Umbera加密核心 |

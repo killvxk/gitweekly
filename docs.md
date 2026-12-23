@@ -2,6 +2,13 @@
 
 | 文章 | 简介 |
 |------|------|
+| [假Claude更新](https://www.derp.ca/research/amthorpic-claude-cobalt-strike/) | 假Claude更新投递Cobalt Strike |
+| [TerminalFix诱饵](https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion) | 假Cloudflare验证诱饵到SYSTEM入侵链 |
+| [Xen Orchestra漏洞](https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-071/) | Xen Orchestra更新器未认证装包提权 |
+| [AI攻击者玩小游戏](https://www.qbitai.com/2026/12/518072.html) | 用复古小游戏诱饵拖延AI攻击智能体 |
+| [Redis开发系统事件](https://redis.io/blog/security-incident-redis-development-systems-122026/) | Redis开发系统被入侵后的核查与处置 |
+| [InstallFix活动](https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning) | Bing投毒的假安装页冒充开发者工具 |
+| [Discourse MCP DNS](https://hackerone.com/reports/3803830) | Discourse MCP的DNS重绑定漏洞 |
 | [Tenable NSPM-19](https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management) | Tenable解读白宫NSPM-19资产管理要求 |
 | [Oracle 12月补丁](https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves) | Oracle 12月CSPU修复281个CVE |
 | [Oracle24Shell FAQ](https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution) | Oracle24Shell漏洞常见问题解答 |

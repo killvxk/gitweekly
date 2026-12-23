@@ -2,6 +2,11 @@
 
 | 文章 | 简介 |
 |------|------|
+| [ExpertRecon](https://github.com/masriyan/expertrecon) | 收集服务DNS与OSINT记录的资源侦察工具 |
+| [MuseAi-Guard](https://gitlab.com/git-fed/museai-guard) | 限制AI agent行为的Muse护栏 |
+| [UMBERA](https://github.com/umberaapp/umbera) | 基于后量子密码学的Umbera加密核心 |
+| [OhMyHack](https://github.com/security-life-org/ohmyhack) | 在终端中审查源码的AI辅助工具 |
+| [leaklens](https://github.com/dinosn/leaklens) | 集成betterleaks的Web敏感信息扫描器 |
 | [T4xSuite](https://github.com/tausifzaman/t4xsuite) | 非Root安卓HTTP拦截代理与渗透工具集 |
 | [cyberark-vault-dissector](https://github.com/synacktiv/cyberark-vault-dissector) | 离线解密CyberArk Vault数据的工具集 |
 | [FDIA_Hybrid_stimulink](https://gitlab.com/mohan-builds/fdia_hybrid_stimulink) | 智能电网虚假数据注入攻击检测仿真 |

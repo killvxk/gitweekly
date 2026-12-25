@@ -6474,5 +6474,21 @@
   "https://flashpoint.io/blog/2026-in-review-the-global-threat-landscape-and-what-to-expect-in-2027/": "2026全球威胁态势回顾与2027展望",
   "https://any.run/cybersecurity-blog/anyrun-2026-year-in-review/": "ANY.RUN 2026年度SOC工作流回顾",
   "https://markitzeroday.com/2026/12/23/leveraging-shodan-for-pentesting-and-monitoring.html": "用Shodan开展渗透测试与持续监控",
-  "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU": "CVE-2026-43499内核提权适配"
+  "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU": "CVE-2026-43499内核提权适配",
+  "https://github.com/anthod0/fast-prompt-guard": "亚毫秒级纯TypeScript提示注入检测器",
+  "https://github.com/xshuden/libsentra-cli": "LibSentra包威胁分析与风险评分命令行",
+  "https://github.com/owasp/weightprobe": "OWASP的AI模型权重与MCP供应链检测工具",
+  "https://github.com/spiralbl0ck/botnet": "BOTNET恶意软件源码公开仓库",
+  "https://github.com/spiralbl0ck/safari-uaf-old-idk-if-still-works": "旧版Safari UAF漏洞利用代码",
+  "https://blog.einverne.info/post/2026/12/magpie-third-party-llm-api.html": "magpie让Claude Code接入第三方模型",
+  "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/": "一篇关于密码学研究现状的挽歌式反思",
+  "https://www.anquanke.com/post/id/316704": "AI两小时迭代七版把供应链攻击流水线化",
+  "https://www.anquanke.com/post/id/316698": "财富500强员工让AI下载攻击者技能包",
+  "https://www.anquanke.com/post/id/316692": "安装AI技能导致浏览器密码与钱包被盗",
+  "https://securelist.com/operation-system-vulnerability-management/122477/": "卡巴斯基VM中操作系统漏洞检测的实践",
+  "https://binary.ninja/2026/12/24/headless-for-non-commercial.html": "Binary Ninja面向非商业用户开放无头模式",
+  "https://www.cnblogs.com/backlion/p/24070490": "MSSQL利用CLR实现不落地免杀执行",
+  "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html": "Anthropic的222项密码学研究成果",
+  "https://thecyberexpress.com/corpmdm-android-spyware-pavinloader/": "欧洲物流企业遭多阶段间谍软件与钓鱼攻击",
+  "https://github.com/taisuii/cve-2026-114015-capture": "CVE-2026-114015抓包复现工具"
 }

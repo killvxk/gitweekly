@@ -2,6 +2,7 @@
 
 | 链接 | 描述 |
 |------|------|
+| [CVE-2026-114015抓包](https://github.com/taisuii/cve-2026-114015-capture) | CVE-2026-114015抓包复现工具 |
 | [CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) | CVE-2026-43499内核提权适配 |
 | [V14.00-14.23研究](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | PS5 14.00至14.23内核读写越狱研究 |
 | [research-CVE](https://github.com/jaf51744/research-CVE) | iPadOS 27.0.1内核漏洞验证研究记录 |

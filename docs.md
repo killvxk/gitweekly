@@ -2,6 +2,16 @@
 
 | 文章 | 简介 |
 |------|------|
+| [magpie接入第三方模型](https://blog.einverne.info/post/2026/12/magpie-third-party-llm-api.html) | magpie让Claude Code接入第三方模型 |
+| [密码学研究挽歌](https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/) | 一篇关于密码学研究现状的挽歌式反思 |
+| [AI供应链流水线](https://www.anquanke.com/post/id/316704) | AI两小时迭代七版把供应链攻击流水线化 |
+| [AI技能投毒](https://www.anquanke.com/post/id/316698) | 财富500强员工让AI下载攻击者技能包 |
+| [AI技能窃密](https://www.anquanke.com/post/id/316692) | 安装AI技能导致浏览器密码与钱包被盗 |
+| [OS漏洞检测实践](https://securelist.com/operation-system-vulnerability-management/122477/) | 卡巴斯基VM中操作系统漏洞检测的实践 |
+| [Binary Ninja无头](https://binary.ninja/2026/12/24/headless-for-non-commercial.html) | Binary Ninja面向非商业用户开放无头模式 |
+| [MSSQL CLR免杀](https://www.cnblogs.com/backlion/p/24070490) | MSSQL利用CLR实现不落地免杀执行 |
+| [Anthropic密码学成果](https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html) | Anthropic的222项密码学研究成果 |
+| [欧洲物流间谍软件](https://thecyberexpress.com/corpmdm-android-spyware-pavinloader/) | 欧洲物流企业遭多阶段间谍软件与钓鱼攻击 |
 | [Proxmox控制台漏洞](https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/) | Proxmox控制台漏洞可逃逸至宿主机root |
 | [Node.js JSON.parse](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/) | 微软的Node.js JSON.parse防护建议 |
 | [Storm-3429](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) | Storm-3429滥用Ivanti凭据访问邮箱 |

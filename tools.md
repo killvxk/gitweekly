@@ -2,6 +2,11 @@
 
 | 文章 | 简介 |
 |------|------|
+| [fast-prompt-guard](https://github.com/anthod0/fast-prompt-guard) | 亚毫秒级纯TypeScript提示注入检测器 |
+| [libsentra-cli](https://github.com/xshuden/libsentra-cli) | LibSentra包威胁分析与风险评分命令行 |
+| [weightprobe](https://github.com/owasp/weightprobe) | OWASP的AI模型权重与MCP供应链检测工具 |
+| [BOTNET](https://github.com/spiralbl0ck/botnet) | BOTNET恶意软件源码公开仓库 |
+| [SAFARI-UAF](https://github.com/spiralbl0ck/safari-uaf-old-idk-if-still-works) | 旧版Safari UAF漏洞利用代码 |
 | [caarea](https://github.com/jupyterj0nes/caarea) | 把磁盘镜像与日志整理成UTC时间线的狩猎工具 |
 | [PANIX](https://github.com/Aegrah/PANIX) | 可定制的Linux持久化与检测框架 |
 | [awesome-blood](https://github.com/hashgraph-online/awesome-blood) | Blood编程语言资源与工具清单 |

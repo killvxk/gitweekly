@@ -2,6 +2,8 @@
 
 | 链接 | 描述 |
 |------|------|
+| [V14.00-14.23研究](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | PS5 14.00至14.23内核读写越狱研究 |
+| [research-CVE](https://github.com/jaf51744/research-CVE) | iPadOS 27.0.1内核漏洞验证研究记录 |
 | [Wallix libsashimi](https://github.com/synacktiv/wallix-bastion-libsashimi-rce) | Wallix Bastion RCE复现代码 |
 | [uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN) | macOS 27.3本地提权PoC |
 | [1Root-S26](https://github.com/jonrazta89/1Root-S26) | 三星Galaxy S26系列通用Root工具 |

@@ -2,6 +2,37 @@
 
 | 文章 | 简介 |
 |------|------|
+| [liteca-comfyui](https://github.com/WASasquatch/liteca-comfyui) | 为ComfyUI提供LiteCa特征缓存加速采样 |
+| [skyphone](https://github.com/qybaihe/skyphone) | Skydive语音控制Android手机CLI |
+| [AgentPhone skills](https://github.com/AgentPhone-AI/skills) | 给Claude Code代理加电话短信语音能力 |
+| [iron5g](https://github.com/miolini/iron5g) | Rust实现的5G NR终端与基站仿真器 |
+| [phonelink](https://github.com/shellus/phonelink) | 把备用安卓机变成主力机第二部手机 |
+| [motty](https://github.com/t8y2/motty) | 集SSH与远程桌面和AI助手的桌面客户端 |
+| [Subflame](https://github.com/CyberAnka-Projects/Subflame) | 基于Subfinder的土耳其语子域名发现平台 |
+| [proxy-mini-fast](https://github.com/PROXIMUS-RESEARCH-LABS-FOUNDATION/proxy-mini-fast) | DeepSeek V4.1 Flash本地研究套件 |
+| [OpenHack](https://github.com/openhackai/OpenHack) | 本地AI安全扫描与Web应用渗透测试工具 |
+| [NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA开源桌面浏览器与终端操作代理 |
+| [Tonnet-Browser](https://github.com/TONresistor/Tonnet-Browser) | TON网络隐私浏览器与内置钱包 |
+| [Charakuru](https://github.com/nanocle/Charakuru) | 从单张全身图制作VRM虚拟形象的AI套件 |
+| [trails](https://github.com/stamparm/trails) | Maltrail的静态检测指标内容仓库 |
+| [openhaystack](https://github.com/seemoo-lab/openhaystack) | 借Apple查找网络追踪蓝牙设备的框架 |
+| [genieacs](https://github.com/genieacs/genieacs) | TR-069设备远程自动配置服务器 |
+| [H2HCMagazine](https://github.com/h2hconference/H2HCMagazine) | H2HC安全会议的杂志文章合集 |
+| [Learn-android-bug-bounty](https://github.com/Raunaksplanet/Learn-android-bug-bounty) | Android与iOS漏洞赏金学习资源合集 |
+| [artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) | ARTEX进攻框架的技能与MCP增强套件 |
+| [tachyon](https://github.com/0xfe-project/tachyon) | Rust编写的轻量JavaScript引擎 |
+| [WCC](https://github.com/0xfe-project/WCC) | 面向NJVM的自举C11编译器与工具链 |
+| [NJVM](https://github.com/0xfe-project/NJVM) | 轻量SSA编译器后端与JIT虚拟机 |
+| [bob](https://github.com/Bndrwe/bob) | 面向AI代理的单文件3D建模渲染引擎 |
+| [antty](https://github.com/Uncookedboots456/antty) | 带审批机制的Android Debian终端 |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 把网站逆向成类型化API客户端 |
+| [dxkjailbreak](https://github.com/pugyy/dxkjailbreak) | DeepSeek Harness破甲插件套件 |
+| [PersonaLive](https://github.com/GVCLab/PersonaLive) | CVPR 2026直播肖像动画生成框架 |
+| [cyber-xiaoya-live](https://github.com/cyber-xiaoya/cyber-xiaoya-live) | Vidu驱动的赛博小雅直播版数字人 |
+| [hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | 恒定内存KV缓存与快速权重预填充 |
+| [Engramer](https://github.com/Summer110622/Engramer) | 语义路由与续写支持的研究与实现 |
+| [rattle-arm](https://github.com/jiayaoqijia/rattle-arm) | 在Apple芯片上原生运行Rattle程序 |
+| [kernel-msm](https://github.com/MotorolaMobilityLLC/kernel-msm) | 摩托罗拉MSM平台设备Linux内核源码 |
 | [dns](https://github.com/ejfkdev/dns) | 并发查询多DNS服务器并汇总的扫描器 |
 | [patchbench](https://github.com/teapotliid/patchbench) | 评估编码智能体数据与权限最小化基准 |
 | [Coupled-or-Independent](https://github.com/nishi-kanta-paul/coupled-or-independent) | 医疗视觉智能体故障耦合研究代码 |

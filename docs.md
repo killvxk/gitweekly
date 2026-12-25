@@ -10,7 +10,6 @@
 | [MRG认证](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026) | Malwarebytes通过六项MRG测试获认证 |
 | [AI智能体运行时安全](https://www.ictsecuritymagazine.com/articoli/sicurezza-degli-agenti-ai-aarm-controllo-runtime/) | AI智能体运行时权限控制与数据风险 |
 | [EFF网络恐吓](https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation) | EFF谈如何应对网络恐吓与骚扰 |
-| [假Muse下架](https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking) | 假Muse应用因劫持Facebook账号被下架 |
 | [恶意活动周报](https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-19-24-dicembre/) | 12月19至24日恶意活动周度汇总 |
 | [Apple账户数据](https://luca-mercatanti.com/dati-account-apple/) | Apple账户保留哪些数据及期限 |
 | [magpie接入第三方模型](https://blog.einverne.info/post/2026/12/magpie-third-party-llm-api.html) | magpie让Claude Code接入第三方模型 |

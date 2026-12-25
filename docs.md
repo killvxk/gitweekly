@@ -2,6 +2,86 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Proxmox控制台漏洞](https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/) | Proxmox控制台漏洞可逃逸至宿主机root |
+| [Node.js JSON.parse](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/) | 微软的Node.js JSON.parse防护建议 |
+| [Storm-3429](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) | Storm-3429滥用Ivanti凭据访问邮箱 |
+| [开放金融同意网关](https://paper.seebug.org/3552) | 开放金融中与AI智能体共享数据的同意网关 |
+| [盲命令注入时间延迟](https://infosecwriteups.com/blind-os-command-injection-with-time-delays-35c0775044a0) | 用时间延迟检测盲OS命令注入的方法 |
+| [密码重置检查清单](https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54) | 从密码重置到账户接管的赏金检查清单 |
+| [Secrets API根密钥](https://hackerone.com/reports/4195623) | Secrets API本地化安装根密钥派生缺陷 |
+| [URL Scheme授权](https://hackerone.com/reports/3604109) | 自定义URL Scheme处理程序授权不当 |
+| [邮件委托越权](https://hackerone.com/reports/4029778) | 邮件委托未校验aliasId可越权发信 |
+| [Nextcloud DAV令牌](https://hackerone.com/reports/4124927) | Nextcloud DAV分页令牌跨用户重放属性 |
+| [MariaDB escape注入](https://hackerone.com/reports/4084798) | MariaDB连接器escape方法SQL注入 |
+| [插件权限审计清单](https://openorigin.link/msg?id=2530) | 安装agent插件前的权限审计与卸载清单 |
+| [PaperCut预警](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) | PaperCut紧急预警AI辅助0day攻击链 |
+| [PaperCut pwn.watch](https://pwn.watch/i/papercut-ng-mf-ai-assisted-zero-days-dec-2026) | PaperCut NG/MF遭AI辅助零日攻击 |
+| [Trellix HX零日](https://pwn.watch/i/trellix-hx-zero-day-cves-2026-13403-107105-107101) | Trellix HX三个认证前零日被在野利用 |
+| [SMB签名绕过](https://pwn.watch/i/microsoft-windows-samba-smb-signing-bypass-cve-2026-126983) | SMB签名绕过Windows未修Samba已修 |
+| [Argo CD漏洞](https://pwn.watch/i/argocd-3-4-19-critical-rce-cves-dec-2026) | Argo CD多个严重漏洞含RCE与路径逃逸 |
+| [Dell更新漏洞](https://pwn.watch/i/dell-system-update-dsu-dsa-2026-553-dec-2026) | Dell更新工具修复九个漏洞含RCE |
+| [Forgejo凭据窃取](https://pwn.watch/i/forgejo-pull-request-target-workflow-cve-2026-159194) | Forgejo工作流凭据窃取漏洞 |
+| [Open WebUI路径遍历](https://pwn.watch/i/open-webui-terminal-preview-path-traversal-cve-2026-154786) | Open WebUI终端预览路径遍历漏洞 |
+| [MongoDB重置密码](https://pwn.watch/i/mongodb-ops-manager-password-reset-cve-2026-155101) | MongoDB Ops Manager重置密码漏洞 |
+| [MongoDB令牌泄露](https://pwn.watch/i/mongodb-ops-manager-reset-token-leak-cve-2026-159120) | MongoDB Ops Manager令牌泄露漏洞 |
+| [ServiceNow沙箱逃逸](https://pwn.watch/i/servicenow-ai-platform-sandbox-escape-cve-2026-138442) | ServiceNow AI平台沙箱逃逸在野利用 |
+| [Milvus配置篡改](https://pwn.watch/i/milvus-missing-auth-config-alter-cve-2026-158813) | Milvus缺失认证可篡改配置并已有PoC |
+| [Quarkus MCP劫持](https://pwn.watch/i/quarkus-mcp-server-predictable-id-hijacking-cve-2026-157950) | Quarkus MCP服务器可预测ID劫持漏洞 |
+| [Grafana竞态RCE](https://pwn.watch/i/grafana-sql-expressions-rce-cve-2026-142621) | Grafana SQL表达式竞态条件致RCE |
+| [SQLite FTS5溢出](https://pwn.watch/i/sqlite-fts5-heap-buffer-overflow-cve-2026-159452) | SQLite FTS5堆缓冲区溢出漏洞 |
+| [Proxmox SDN注入](https://pwn.watch/i/proxmox-ve-sdn-command-injection-cve-2026-158251) | Proxmox VE SDN命令注入提权至root |
+| [facileManager注入](https://pwn.watch/i/facilemanager-unauth-sqli-cve-2026-159443) | facileManager未认证SQL注入满分漏洞 |
+| [facileManager密钥](https://pwn.watch/i/facilemanager-ssh-key-disclosure-cve-2026-159152) | facileManager泄露root SSH私钥 |
+| [IBM身份访问RCE](https://pwn.watch/i/ibm-verify-identity-access-critical-rce-cves-dec-2026) | IBM身份访问平台修复严重RCE漏洞 |
+| [Movable Type入KEV](https://pwn.watch/i/six-apart-movable-type-cve-2026-125615-144980) | Movable Type两漏洞入KEV且在野利用 |
+| [Quantum CatDV入KEV](https://pwn.watch/i/quantum-catdv-server-zero-days-cve-2026-156441-156442) | Quantum CatDV两漏洞入KEV且在野利用 |
+| [Argo CD公告](https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw) | Argo CD多个严重漏洞的GitHub公告 |
+| [Forgejo公告](https://github.com/advisories/GHSA-vvr4-4jjm-86rw) | Forgejo工作流凭据窃取安全公告 |
+| [Open WebUI公告](https://github.com/open-webui/open-webui/security/advisories/GHSA-p369-m483-pcw7) | Open WebUI终端预览路径遍历公告 |
+| [Grafana公告](https://grafana.com/security/security-advisories/cve-2026-142621) | Grafana SQL表达式竞态漏洞官方公告 |
+| [零后端AI工作台](https://openorigin.link/msg?id=2593) | 把AI Agent工作台塞进浏览器的零后端架构 |
+| [BoringSSL演示](https://openorigin.link/msg?id=2613) | Apple BoringSSL漏洞的演示与升级提醒 |
+| [Ring3反Hook](https://xz.aliyun.com/news/95804) | Ring3反Hook检测与ScyllaHide实抓 |
+| [Linux应急平台](https://xz.aliyun.com/news/93844) | AI编排与封闭动作目录的Linux应急平台 |
+| [SQLSnoop](https://xz.aliyun.com/news/95558) | SQLSnoop数据库活动监测与审计原理 |
+| [自动驾驶提示注入](https://paper.seebug.org/3553) | 自动驾驶中间接提示注入引发的工具劫持 |
+| [DuckDuckGo接管](https://hackerone.com/reports/4130845) | DuckDuckGo安卓版一键账户接管漏洞 |
+| [注册流绕过OTP](https://hackerone.com/reports/3682095) | 注册流直调API绕过OTP校验漏洞 |
+| [红队多态引擎](https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc) | Python实现的红队多态引擎解析 |
+| [APK供应链调查](https://infosecwriteups.com/investigating-the-apk-supply-chain-behind-fake-e-challan-portals-ab7def41e8dd) | 假电子罚单门户背后的APK供应链调查 |
+| [索尼认证绕过](https://infosecwriteups.com/i-found-an-authentication-bypass-in-sony-pictures-entertainment-got-swags-d141b0ef43d0) | 索尼影业娱乐认证绕过漏洞挖掘经历 |
+| [iOS 27.3零日](https://infosecwriteups.com/unpatched-zero-day-in-ios-27-3-e7c706edf1a5) | iOS 27.3未修补零日漏洞分析 |
+| [MCP OAuth窃取](https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238) | 窃取30天MCP OAuth令牌横向攻击AI设施 |
+| [HackerOne提权](https://infosecwriteups.com/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09) | HackerOne项目提权至管理员进后台 |
+| [微软ARTEX防御](https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/) | 微软介绍针对ARTEX的agentic防御体系 |
+| [People on Loop](https://www.guidepointsecurity.com/blog/people-on-the-loop-offensive-ai/) | 进攻性AI时代的人类在环防御策略 |
+| [果蝇检测钓鱼](https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/) | 用果蝇连接组模型检测语音钓鱼邮件 |
+| [网站入侵指标](https://blog.sucuri.net/2026/12/what-are-indicators-of-compromise-iocs-how-to-find-them-on-a-website.html) | 网站入侵指标IoCs的含义与排查方法 |
+| [XSS代码高尔夫](https://portswigger.net/research/xss-golfing-with-ai) | 用AI进行XSS载荷代码高尔夫研究 |
+| [Lean沙箱逃逸](https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/) | 逃出Lean网页编辑器沙箱的研究 |
+| [12月应用安全汇总](https://shostack.org/blog/appsec-roundup-dec-2026/) | 2026年12月应用安全月度汇总 |
+| [未认证ZTP服务器](https://trustedsec.com/blog/an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm) | 未认证ZTP服务器哈希破解与LLM分析 |
+| [1.1.1.1离开比利时](https://isc.sans.edu/diary/rss/33648) | 1.1.1.1离开比利时后的IoT DNS准备 |
+| [CheckerCCV泄露](https://cyble.com/blog/checkerccv-card-service-exposes-payment-cards/) | CheckerCCV卡服务平台泄露770万持卡人 |
+| [AI网络运营协同](https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations) | AI在网络运营中的人机协同现状 |
+| [Google API网关漏洞](https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway) | Google Cloud API网关漏洞链分析 |
+| [攻击者提示词](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/) | 微软从agentic攻击者对话记录看攻击手法 |
+| [Verus跨链事件](https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/) | Verus与以太坊跨链事件的DFIR复盘 |
+| [夜间检查加密](https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/) | 夜间检查加密实现是否被篡改的方法 |
+| [Apple修复iPhone](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update) | Apple修复在野利用的iPhone漏洞 |
+| [n0n勒索软件](https://www.intel471.com/blog/emerging-threat-n0n-ransomware) | Intel471分析新兴n0n勒索软件 |
+| [BTMob RAT](https://cert-agid.gov.it/news/btmob-rat-diffuso-via-sms-attraverso-un-falso-sito-della-regione-toscana/) | 假托斯卡纳大区网站经短信传播BTMob RAT |
+| [Debian修复不全](https://secjuice.com/debians-bookworm-ruby-got-half-the-fix-for-the-gitlab-bug/) | Debian Bookworm Ruby修复不全 |
+| [Linux入侵链](https://www.group-ib.com/blog/linux-kill-chain-phantom-dropper-rootkit/) | Linux入侵链中的幽灵投递器与Rootkit |
+| [Team Websocket钓鱼](https://www.d3lab.net/team-websocket-il-phishing-in-tempo-reale-si-nasconde-dietro-false-consegne-hr-parcel-fedex-e-gls/) | 假快递通知实时钓鱼投递Team Websocket |
+| [欧洲物流劫持](https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/) | 针对欧洲物流的三管齐下货物劫持攻击 |
+| [Wireshark进程元数据](https://isc.sans.edu/diary/rss/33650) | Wireshark捕获进程元数据的技巧 |
+| [Anthropic资助生物](https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html) | Schneier评Anthropic资助生物学研究 |
+| [币安求职劫案](https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist) | 求职面试导致币安63亿美元加密劫案 |
+| [Checkmarx回顾](https://checkmarx.com/blog/checkmarx-2026-year-in-review/) | Checkmarx 2026年度安全回顾 |
+| [2026威胁态势](https://flashpoint.io/blog/2026-in-review-the-global-threat-landscape-and-what-to-expect-in-2027/) | 2026全球威胁态势回顾与2027展望 |
+| [ANY.RUN回顾](https://any.run/cybersecurity-blog/anyrun-2026-year-in-review/) | ANY.RUN 2026年度SOC工作流回顾 |
+| [Shodan攻防](https://markitzeroday.com/2026/12/23/leveraging-shodan-for-pentesting-and-monitoring.html) | 用Shodan开展渗透测试与持续监控 |
 | [Tailscale接入WSL2](https://openorigin.link/msg?id=2409) | Tailscale私网让云端AI接入本地WSL2 |
 | [itch.io事件](https://itch.io/docs/general/security-incident-2026) | itch.io旧服务器入侵与数据库副本被盗说明 |
 | [Samba svcctl漏洞](https://www.samba.org/samba/security/CVE-2026-125632.html) | Samba svcctl匿名堆信息泄露公告 |

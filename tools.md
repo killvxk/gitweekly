@@ -2,6 +2,17 @@
 
 | 文章 | 简介 |
 |------|------|
+| [caarea](https://github.com/jupyterj0nes/caarea) | 把磁盘镜像与日志整理成UTC时间线的狩猎工具 |
+| [PANIX](https://github.com/Aegrah/PANIX) | 可定制的Linux持久化与检测框架 |
+| [awesome-blood](https://github.com/hashgraph-online/awesome-blood) | Blood编程语言资源与工具清单 |
+| [LocalAgent-UI](https://github.com/real-rain/LocalAgent-UI) | 基于WebGPU与Ollama的浏览器AI工作台 |
+| [cerebro](https://github.com/stvemillertime/cerebro) | 为常见字符串变异生成YARA-X规则 |
+| [antifox](https://github.com/Zeerg/antifox) | AI驱动的多智能体自主渗透测试平台 |
+| [HAR-CTF-01](https://github.com/adityabhatt3010/har-ctf-01) | 通过HAR文件分析还原浏览器活动 |
+| [aibeat](https://github.com/tophant-ai/aibeat) | 覆盖提示词与Agent沙箱的AI红队评测工具 |
+| [Sentinela](https://gitlab.com/hsclashr/sentinela) | Rust编写的网络入侵检测与主动欺骗传感器 |
+| [cryptogrep](https://github.com/trailofbits/cryptogrep) | 无需构建即可审计代码加密API调用 |
+| [vizbin](https://github.com/scottvr/vizbin) | 把任意字节流渲染成图像以发现隐藏结构 |
 | [liteca-comfyui](https://github.com/WASasquatch/liteca-comfyui) | 为ComfyUI提供LiteCa特征缓存加速采样 |
 | [skyphone](https://github.com/qybaihe/skyphone) | Skydive语音控制Android手机CLI |
 | [AgentPhone skills](https://github.com/AgentPhone-AI/skills) | 给Claude Code代理加电话短信语音能力 |

@@ -2,6 +2,17 @@
 
 | 文章 | 简介 |
 |------|------|
+| [GTA 6泄露案](https://www.darknet.org.uk/2026/12/gta-6-leak-arion-kurtaj-fire-stickler/) | GTA 6泄露案与Fire Stick的幕后故事 |
+| [Woolworths泄露](https://www.anquanke.com/post/id/316701) | 澳洲最大超市1400万客户泄露致业务停摆 |
+| [香港券商IIS](https://www.anquanke.com/post/id/316695) | 香港13家券商被黑证监会点名微软IIS |
+| [SSH横向利用](https://www.cnblogs.com/backlion/p/24070552) | Linux跨平台横向SSH渗透利用笔记 |
+| [圣诞新手机安全](https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas) | 圣诞季新手机的安全设置与防护指南 |
+| [MRG认证](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026) | Malwarebytes通过六项MRG测试获认证 |
+| [AI智能体运行时安全](https://www.ictsecuritymagazine.com/articoli/sicurezza-degli-agenti-ai-aarm-controllo-runtime/) | AI智能体运行时权限控制与数据风险 |
+| [EFF网络恐吓](https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation) | EFF谈如何应对网络恐吓与骚扰 |
+| [假Muse下架](https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking) | 假Muse应用因劫持Facebook账号被下架 |
+| [恶意活动周报](https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-19-24-dicembre/) | 12月19至24日恶意活动周度汇总 |
+| [Apple账户数据](https://luca-mercatanti.com/dati-account-apple/) | Apple账户保留哪些数据及期限 |
 | [magpie接入第三方模型](https://blog.einverne.info/post/2026/12/magpie-third-party-llm-api.html) | magpie让Claude Code接入第三方模型 |
 | [密码学研究挽歌](https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/) | 一篇关于密码学研究现状的挽歌式反思 |
 | [AI供应链流水线](https://www.anquanke.com/post/id/316704) | AI两小时迭代七版把供应链攻击流水线化 |

@@ -6474,5 +6474,6 @@
   "https://checkmarx.com/blog/checkmarx-2026-year-in-review/": "Checkmarx 2026年度安全回顾",
   "https://flashpoint.io/blog/2026-in-review-the-global-threat-landscape-and-what-to-expect-in-2027/": "2026全球威胁态势回顾与2027展望",
   "https://any.run/cybersecurity-blog/anyrun-2026-year-in-review/": "ANY.RUN 2026年度SOC工作流回顾",
-  "https://markitzeroday.com/2026/12/23/leveraging-shodan-for-pentesting-and-monitoring.html": "用Shodan开展渗透测试与持续监控"
+  "https://markitzeroday.com/2026/12/23/leveraging-shodan-for-pentesting-and-monitoring.html": "用Shodan开展渗透测试与持续监控",
+  "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU": "CVE-2026-43499内核提权适配"
 }

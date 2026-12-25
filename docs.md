@@ -13,7 +13,6 @@
 | [邮件委托越权](https://hackerone.com/reports/4029778) | 邮件委托未校验aliasId可越权发信 |
 | [Nextcloud DAV令牌](https://hackerone.com/reports/4124927) | Nextcloud DAV分页令牌跨用户重放属性 |
 | [MariaDB escape注入](https://hackerone.com/reports/4084798) | MariaDB连接器escape方法SQL注入 |
-| [插件权限审计清单](https://openorigin.link/msg?id=2530) | 安装agent插件前的权限审计与卸载清单 |
 | [PaperCut预警](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) | PaperCut紧急预警AI辅助0day攻击链 |
 | [PaperCut pwn.watch](https://pwn.watch/i/papercut-ng-mf-ai-assisted-zero-days-dec-2026) | PaperCut NG/MF遭AI辅助零日攻击 |
 | [Trellix HX零日](https://pwn.watch/i/trellix-hx-zero-day-cves-2026-13403-107105-107101) | Trellix HX三个认证前零日被在野利用 |

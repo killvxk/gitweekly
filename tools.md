@@ -2,6 +2,11 @@
 
 | 文章 | 简介 |
 |------|------|
+| [ruyijs](https://github.com/cutetailbud/ruyijs) | ruyijs面向AI智能体的无头浏览器工具 |
+| [BunkerWeb](https://github.com/bunkerity/bunkerweb) | BunkerWeb开源Web应用防火墙 |
+| [Stalwart](https://github.com/stalwartlabs/mail-server) | Stalwart开源邮件服务器套件 |
+| [SolScope](https://github.com/newgodev/solscope) | SolScope Solana签前防火墙与交易检测 |
+| [ent8工具](https://github.com/x86byte/ent8) | ent8 Windows PE混淆反虚拟化工具 |
 | [tgtoys](https://github.com/osintcommunity/tgtoys) | Telegram OSINT工具集tgtoys |
 | [拒绝引导删除](https://github.com/1752124/harmfulness-refusal-guided-token-deletion) | 基于拒绝引导Token删除的越狱研究 |
 | [分层防御测量](https://github.com/learner202649/measuring-llm-agent-defenses-by-layer) | 分层测量LLM智能体防御能力的框架 |

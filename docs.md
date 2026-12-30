@@ -2,6 +2,34 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Dots OCR RCE](https://pwn.watch/i/dots-ocr-gradio-batch-demo-rce-cve-2026-160205) | Dots OCR Gradio批处理演示RCE漏洞 |
+| [Dozzle CSRF](https://pwn.watch/i/dozzle-dns-rebinding-csrf-cve-2026-160332-160333) | Dozzle DNS重绑定CSRF漏洞 |
+| [Engine.IO DoS](https://pwn.watch/i/engine-io-websocket-upgrade-dos-cve-2026-160211) | Engine.IO WebSocket升级DoS |
+| [Halo路径穿越](https://pwn.watch/i/halo-spec-template-path-traversal-cve-2026-160330) | Halo规范模板路径穿越漏洞分析 |
+| [Kotori RCE](https://pwn.watch/i/kotori-http-export-eval-rce-cve-2026-160222) | Kotori HTTP导出eval远程代码执行 |
+| [MuseHub提权](https://pwn.watch/i/musehub-windows-updater-pipe-lpe-cve-2026-160204) | MuseHub更新器管道本地提权漏洞 |
+| [MySqlConnector](https://pwn.watch/i/mysqlconnector-tls-cert-validation-bypass-cve-2026-160212) | MySqlConnector TLS校验绕过 |
+| [Apinizer绕过](https://pwn.watch/i/pruvasoft-apinizer-api-gw-auth-bypass-cve-2026-160189-160191) | Apinizer API网关三个认证绕过漏洞 |
+| [Ycode绕过](https://pwn.watch/i/ycode-builder-api-auth-bypass-cve-2026-160235) | Ycode Builder API认证绕过漏洞 |
+| [TLS隐藏Shellcode](https://morph3.blog/posts/Exotic-ways-of-hiding-shellcode-Part-2-TLS/) | 利用TLS隐藏Shellcode的检测规避研究 |
+| [Mathocalypse](https://defensesindepth.bio/mathocalypse-tracker/) | Mathocalypse密码学研究危机追踪 |
+| [Orchestrator绕过](https://pwn.watch/i/agent-orchestrator-terminal-mux-auth-bypass-cve-2026-160196) | Agent Orchestrator认证绕过漏洞 |
+| [ActiveMQ修复](https://pwn.watch/i/apache-activemq-classic-6-4-1-5-19-13-security-release-dec-2026) | ActiveMQ Classic修复十四个CVE |
+| [MINA SSHD](https://pwn.watch/i/apache-mina-sshd-2-21-0-auth-bypass-dos-dec-2026) | Apache MINA SSHD认证绕过漏洞 |
+| [Easypanel漏洞](https://pwn.watch/i/easypanel-containershell-trpc-missing-auth-cve-2026-160307-160308) | Easypanel容器终端未授权访问漏洞 |
+| [ECC MCP注入](https://pwn.watch/i/ecc-mcp-health-check-command-injection-cve-2026-160584) | ECC MCP健康检查命令注入漏洞 |
+| [HestiaCP RCE](https://pwn.watch/i/hestiacp-v-change-web-domain-ftp-path-rce-cve-2026-160185) | HestiaCP两处root命令注入漏洞 |
+| [Keycloak接管](https://pwn.watch/i/keycloak-broker-post-login-takeover-cve-2026-127227) | Keycloak身份代理登录后账户接管漏洞 |
+| [Lektor穿越](https://pwn.watch/i/lektor-admin-api-path-traversal-rce-cve-2026-160577) | Lektor管理API路径穿越远程代码执行 |
+| [CryptoLib漏洞](https://pwn.watch/i/nasa-cryptolib-nonce-reuse-oob-read-cve-2026-160579) | NASA CryptoLib随机数复用越界读漏洞 |
+| [OpenProject绕过](https://pwn.watch/i/openproject-git-smart-http-auth-bypass-cve-2026-160568) | OpenProject Git HTTP认证绕过 |
+| [Portabase密钥](https://pwn.watch/i/portabase-legacy-backup-master-key-cve-2026-160449) | Portabase旧版备份主密钥漏洞 |
+| [思源XSS](https://pwn.watch/i/siyuan-database-rollup-stored-xss-cve-2026-160562) | 思源笔记数据库汇总存储型XSS漏洞 |
+| [Solon反序列化](https://pwn.watch/i/solon-redis-javabin-deserialization-cve-2026-160573) | Solon Redis Java反序列化漏洞 |
+| [ent8分析](https://x86byte.github.io/articles/ent8-deobfuscation/) | ent8 Windows PE混淆分析与反虚拟化 |
+| [oh-my-pi复盘](https://threat.exposed/pushing-to-main-from-an-unmerged-pr-in-oh-my-pi) | oh-my-pi AI评审机器人供应链安全复盘 |
+| [Mistral沙箱](https://ministryofcyberaffairs.com/news/france-mistral-ai-says-unidentified-third-party-accessed-limited-number-of-vibe-sandboxes-created-on-3-and-4-november-2285977b-744f-41f2-a538-bf510d3a444a) | Mistral AI Vibe沙箱遭未授权访问 |
+| [Orlando ARTEX](https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework) | 奥兰多健康遭ARTEX相关网络攻击 |
 | [PaperCut FAQ](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities) | PaperCut NG/MF零日漏洞常见问题解答 |
 | [2026安全回顾](https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/) | 2026年网络安全最佳最差与最丑回顾 |
 | [O(AI)随笔](https://parsiya.net/blog/oai/) | O(AI)完整AI工作即缺陷随笔 |

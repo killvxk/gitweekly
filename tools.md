@@ -2,6 +2,42 @@
 
 | 文章 | 简介 |
 |------|------|
+| [streambert](https://github.com/truelockmc/streambert) | 跨平台Electron影视流媒体下载桌面应用 |
+| [x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) | 通过MCP协议远程控制x64dbg调试器的插件 |
+| [artemis](https://github.com/puffyCid/artemis) | Rust编写的跨平台数字取证解析工具 |
+| [kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | 单CPU运行Kimi K3的纯C99推理实现 |
+| [mmview](https://github.com/yandex-research/mmview) | 多视图集成多模态表格数据建模工具 |
+| [deepseek-jailbreak-proxy](https://github.com/wellmade-play/deepseek-jailbreak-proxy) | DeepSeek V4.1破限检测重试代理 |
+| [Shenghao-breaker-v2](https://github.com/Xieshenhao-god/Shenghao-breaker-v2) | 生蚝破甲v2.3.0多目标AI破甲工具 |
+| [muse-talk](https://github.com/nyosegawa/muse-talk) | 借助Muse创建自定义角色语音对话空间 |
+| [Skypro](https://github.com/tu95/Skypro) | macOS内核虚拟HID隐藏AI点击的工具 |
+| [trustedinstaller-tools](https://github.com/Hzyden/trustedinstaller-tools) | TrustedInstaller权限启动工具 |
+| [llm-watercheck](https://github.com/ranxi2001/llm-watercheck) | 检测LLM API中转渠道降智掺水的工具 |
+| [Root-My-Pixel-Payloads](https://github.com/alex193a/Root-My-Pixel-Payloads) | Root My Pixel设备的提权利用载荷集合 |
+| [LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 带反检测插件的Claude Code桌面框架 |
+| [dualcoll](https://github.com/kpdyer/dualcoll) | 首个MD5加SHA-1与MD5加SHA-0碰撞构造 |
+| [ida-falcon](https://github.com/19h/ida-falcon) | IDA Pro的NVIDIA Falcon固件模块 |
+| [tinyasr](https://github.com/dkaraush/tinyasr) | 多语言轻量INT4量化语音识别库 |
+| [UEFITool](https://github.com/LongSoft/UEFITool) | UEFI固件镜像查看与编辑工具 |
+| [ios-exploit-delivery-tracker](https://github.com/netsec-it/ios-exploit-delivery-tracker) | 追踪iOS网页漏洞投递基础设施与IoC |
+| [iphone18promax5ga](https://github.com/biglod/iphone18promax5ga) | iPhone 5G与5GA参数配置工具 |
+| [xdec](https://github.com/zhuzhu-Top/xdec) | 多级中间语言反编译与去虚拟化框架 |
+| [gln](https://github.com/constantterm/gln) | 数论与Langlands纲领的Lean形式化 |
+| [marlin](https://github.com/simeronAI/marlin) | 面向循环语言模型的无参数KV记忆模块 |
+| [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 面向AI智能体的开源反检测指纹浏览器 |
+| [tinydroid](https://github.com/zhinea/tinydroid) | 仅50MB内存的单进程Android 11模拟器 |
+| [iFile](https://github.com/Arlia-Etoile/iFile) | 越狱iOS文件App全系统浏览增强插件 |
+| [FreeCode2API](https://github.com/nyoungo/FreeCode2API) | OpenAI与Anthropic双协议Go网关 |
+| [passportcerts](https://github.com/hannob/passportcerts) | 中国与朝鲜护照签发证书弱RSA密钥数据 |
+| [mobile-runner](https://github.com/nassim-arifette/mobile-runner) | 并排运行Android与iPhone供AI测试 |
+| [MuProbe-Agent](https://github.com/muyang520/MuProbe-Agent) | AI驱动移动与Web逆向工程工作台 |
+| [AetherHub](https://github.com/mingzi206-gh/AetherHub) | 多引擎模型部署与统一API网关编排器 |
+| [Gemini-gguf-backdoor-finder](https://github.com/xerj-team/Gemini-gguf-backdoor-finder) | 检测GGUF模型权重后门的扫描工具 |
+| [cursor-plugins](https://github.com/cursor/plugins) | Cursor插件规范与官方插件集合 |
+| [OffsetFinder2](https://github.com/c22dev/OffsetFinder2) | Terminus目标配置与ANE模型偏移查找工具 |
+| [HKV](https://github.com/ashhart/HKV) | HorizonKV分级KV缓存卸载与压缩系统 |
+| [open-iov-rs](https://github.com/luke/open-iov-rs) | 面向NVIDIA显卡的Rust VRAM虚拟GPU |
+| [pstack](https://github.com/backnotprop/pstack) | 面向AI辅助工程的技能与原则集合 |
 | [fast-prompt-guard](https://github.com/anthod0/fast-prompt-guard) | 亚毫秒级纯TypeScript提示注入检测器 |
 | [libsentra-cli](https://github.com/xshuden/libsentra-cli) | LibSentra包威胁分析与风险评分命令行 |
 | [weightprobe](https://github.com/owasp/weightprobe) | OWASP的AI模型权重与MCP供应链检测工具 |

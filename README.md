@@ -2,6 +2,13 @@
 
 | 链接 | 描述 |
 |------|------|
+| [vllm-rce](https://github.com/acheong08/vllm-rce) | vLLM v0.35.0远程代码执行漏洞PoC |
+| [CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284) | Keras任意代码执行漏洞PoC复现 |
+| [NtSocket](https://github.com/Acebond/NtSocket) | NtSocket系统调用套接字PoC测试实现 |
+| [glibc-cve-2026-136270](https://github.com/ul0gic/glibc-cve-2026-136270) | glibc提权CVE-2026-136270检测 |
+| [airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015) | AirDrop证书校验漏洞PoC验证工程 |
+| [Terminus](https://github.com/Revealer-team/Terminus) | 利用Apple ANE实现iOS内核读写的项目 |
+| [ios27-sptm-agx-uat-race](https://github.com/dunkeyyfong/ios27-sptm-agx-uat-race) | iOS 27 SPTM与AGX跨域竞争漏洞研究 |
 | [CVE-2026-114015抓包](https://github.com/taisuii/cve-2026-114015-capture) | CVE-2026-114015抓包复现工具 |
 | [CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) | CVE-2026-43499内核提权适配 |
 | [V14.00-14.23研究](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | PS5 14.00至14.23内核读写越狱研究 |

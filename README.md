@@ -2,6 +2,8 @@
 
 | 链接 | 描述 |
 |------|------|
+| [Foxit类型混淆](https://github.com/spiralbl0ck/foxit_reader_type_confusion_vulnerability_exploita.txt) | Foxit Reader类型混淆漏洞利用PoC |
+| [AASA替换PoC](https://github.com/spiralbl0ck/-comprehensive-poc-for-replacing-aasa-rules-with-malicious-content) | 替换AASA规则为恶意内容的PoC |
 | [vllm-rce](https://github.com/acheong08/vllm-rce) | vLLM v0.35.0远程代码执行漏洞PoC |
 | [CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284) | Keras任意代码执行漏洞PoC复现 |
 | [NtSocket](https://github.com/Acebond/NtSocket) | NtSocket系统调用套接字PoC测试实现 |

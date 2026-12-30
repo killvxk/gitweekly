@@ -2,6 +2,13 @@
 
 | 文章 | 简介 |
 |------|------|
+| [PaperCut FAQ](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities) | PaperCut NG/MF零日漏洞常见问题解答 |
+| [2026安全回顾](https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/) | 2026年网络安全最佳最差与最丑回顾 |
+| [O(AI)随笔](https://parsiya.net/blog/oai/) | O(AI)完整AI工作即缺陷随笔 |
+| [Anacron拆解](https://blog.upx8.com/root-Anacron-CVE-2026-159651) | Anacron后门CVE-2026-159651 |
+| [Kali 2026.4](https://www.kali.org/blog/kali-linux-2026.4-release/) | Kali Linux 2026.4发布与更新 |
+| [WhatsApp后量子](https://luca-mercatanti.com/whatsapp-crittografia-post-quantistica/) | WhatsApp后量子加密迁移分析 |
+| [EFF数据掌控](https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy) | EFF谈如何重新掌控自己的数据 |
 | [Debian anacron FAQ](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor) | Debian anacron供应链后门常见问题解答 |
 | [Proxmox控制台漏洞](https://pwn.watch/i/proxmox-ve-spiceterm-vncterm-console-rce-cves-dec-2026) | Proxmox控制台组件宿主机root漏洞 |
 | [Proxmox root分析](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) | Proxmox控制台root漏洞成因分析 |

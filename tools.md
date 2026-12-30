@@ -2,6 +2,12 @@
 
 | 文章 | 简介 |
 |------|------|
+| [tgtoys](https://github.com/osintcommunity/tgtoys) | Telegram OSINT工具集tgtoys |
+| [拒绝引导删除](https://github.com/1752124/harmfulness-refusal-guided-token-deletion) | 基于拒绝引导Token删除的越狱研究 |
+| [分层防御测量](https://github.com/learner202649/measuring-llm-agent-defenses-by-layer) | 分层测量LLM智能体防御能力的框架 |
+| [CMACS](https://github.com/ssysarch/cmacs) | CMACS具体缓存侧信道分析器 |
+| [HardenAudit](https://github.com/karim852/hardenaudit-linux) | Linux安全加固审计工具HardenAudit |
+| [KAMSTRIKE](https://github.com/karim852/kamstrike) | KAMSTRIKE设备识别与漏洞利用工具 |
 | [streambert](https://github.com/truelockmc/streambert) | 跨平台Electron影视流媒体下载桌面应用 |
 | [x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) | 通过MCP协议远程控制x64dbg调试器的插件 |
 | [artemis](https://github.com/puffyCid/artemis) | Rust编写的跨平台数字取证解析工具 |

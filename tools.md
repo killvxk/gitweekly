@@ -2,6 +2,12 @@
 
 | 文章 | 简介 |
 |------|------|
+| [NoctisTrace](https://github.com/Kr4k0w/NoctisTrace) | NoctisTrace恶意软件分析威胁狩猎工具 |
+| [MCP扫描器](https://github.com/cisco-ai-defense/mcp-scanner) | Cisco AI Defense MCP安全扫描器 |
+| [技能扫描器](https://github.com/cisco-ai-defense/skill-scanner) | Cisco AI Defense技能安全扫描器 |
+| [OSINTHound](https://github.com/Whispergate/OSINTHound) | OSINTHound保留来源的OSINT收集工具 |
+| [ARVO](https://github.com/n132/ARVO) | ARVO漏洞复现与利用数据库项目 |
+| [ARVO-Meta](https://github.com/n132/ARVO-Meta) | ARVO-Meta漏洞元数据仓库 |
 | [ruyijs](https://github.com/cutetailbud/ruyijs) | ruyijs面向AI智能体的无头浏览器工具 |
 | [BunkerWeb](https://github.com/bunkerity/bunkerweb) | BunkerWeb开源Web应用防火墙 |
 | [Stalwart](https://github.com/stalwartlabs/mail-server) | Stalwart开源邮件服务器套件 |

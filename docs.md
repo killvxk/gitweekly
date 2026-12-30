@@ -2,6 +2,40 @@
 
 | 文章 | 简介 |
 |------|------|
+| [Arkeep注入](https://pwn.watch/i/arkeep-restic-backup-policy-arg-injection-cve-2026-161178) | Arkeep Restic备份策略参数注入漏洞 |
+| [Borg注入](https://pwn.watch/i/borg-backup-server-arg-injection-root-rce-cve-2026-161180) | Borg备份服务器参数注入root代码执行 |
+| [Evidian绕过](https://pwn.watch/i/evidian-wam-webauthn-api-auth-bypass-cve-2026-146670) | Evidian WAM WebAuthn认证绕过 |
+| [Halo2Shell](https://pwn.watch/i/halopsa-halo2shell-unauth-rce-zero-day-dec-2026) | HaloPSA Halo2Shell未授权RCE |
+| [Hitachi RCE](https://pwn.watch/i/hitachi-content-platform-mqe-search-rce-cve-2026-160357) | Hitachi内容平台未授权远程代码执行 |
+| [node-forge修复](https://pwn.watch/i/node-forge-1-4-6-1-5-0-tls-x509-security-fixes-dec-2026) | node-forge修复TLS与X.509安全问题 |
+| [OpenSSH 10.7](https://pwn.watch/i/openssh-10-7-security-release-cve-2026-161184) | OpenSSH 10.7修复五十个CVE漏洞 |
+| [Rocket代理漏洞](https://pwn.watch/i/rocket-terminal-emulator-web-websocket-proxy-cve-2026-155261) | Rocket终端仿真器Web代理漏洞 |
+| [SonicWall绕过](https://pwn.watch/i/sonicwall-sma1000-rest-api-auth-bypass-cve-2026-152654) | SonicWall SMA1000认证绕过漏洞 |
+| [Systancia利用链](https://pwn.watch/i/systancia-cyberelements-gate-cleanroom-rce-chain-cve-2026-145722) | Systancia产品未授权RCE利用链 |
+| [XWiki OIDC](https://pwn.watch/i/xwiki-oidc-auth-bypass-rce-cve-2026-160938-160920) | XWiki OIDC认证绕过与RCE漏洞 |
+| [XWiki平台漏洞](https://pwn.watch/i/xwiki-platform-rce-ssrf-xxe-cve-2026-160819-160766) | XWiki平台RCE、SSRF与XXE漏洞 |
+| [Ansible Galaxy](https://lava.security/blog/ansible-galaxy-zero-day-breach) | Ansible Galaxy零日入侵与公共仓库下线 |
+| [UI-TARS MCP](https://pluto.security/blog/cvss-10-in-bytedance/) | UI-TARS桌面MCP服务未授权RCE漏洞 |
+| [Halo2Shell解析](https://www.huntress.com/blog/halo2shell-halopsa) | Huntress解析Halo2Shell零日利用链 |
+| [Ivanti密钥](https://powerstacks.com/blog/ivanti-itsm-breach-intune-credential-architecture-powerstacks-app-store/) | Ivanti ITSM云Entra密钥被盗分析 |
+| [Cinnabar活动](https://www.acronis.com/en/tru/posts/cinnabar-starling-part-2-inside-an-ai-assisted-vulnerability-exploitation-pipeline/) | Cinnabar Starling辅助漏洞利用链 |
+| [槟城入侵](https://www.nst.com.my/news/regional/2026/12/1607887/penang-confirms-testing-server-breach-after-100000-mykad-data-leak) | 马来西亚槟城测试服务器遭入侵事件 |
+| [ArangoDB漏洞](https://pwn.watch/i/arangodb-3-12-critical-auth-rce-cves-dec-2026) | ArangoDB 3.12多个认证RCE漏洞 |
+| [Citrix XenMobile](https://pwn.watch/i/citrix-xenmobile-server-axis-rce-cve-2026-90436) | Citrix XenMobile Axis RCE |
+| [Livewire RCE](https://pwn.watch/i/laravel-livewire-withpagination-unauth-rce-ghsa-cj62-77f8-5j8p) | Laravel Livewire未授权远程代码执行 |
+| [BunkerBuster](https://pwn.watch/i/linux-kernel-bunkerbuster-ipv6-firewall-bypass-cve-2026-157642) | BunkerBuster IPv6防火墙绕过漏洞 |
+| [mailcow SOGo](https://pwn.watch/i/mailcow-sogo-sope-unauth-file-read-dec-2026) | mailcow SOGo未授权文件读取漏洞 |
+| [MikoPBX穿越](https://pwn.watch/i/mikopbx-cdr-v2-playback-path-traversal-cve-2026-160790) | MikoPBX路径穿越漏洞遭在野利用 |
+| [Perl修复](https://pwn.watch/i/perl-template-toolkit-3-107-security-release-dec-2026) | Perl Template Toolkit安全修复 |
+| [Pulumi MCP](https://pwn.watch/i/pulumi-mcp-server-unauth-http-rce-cve-2026-82515) | Pulumi MCP服务器未授权HTTP RCE |
+| [UI-TARS漏洞](https://pwn.watch/i/ui-tars-desktop-mcp-http-server-unauth-rce-cve-2026-81735) | UI-TARS MCP服务未授权RCE漏洞 |
+| [Velociraptor XSS](https://pwn.watch/i/velociraptor-debug-log-xss-multi-tenant-cves-dec-2026) | Velociraptor调试日志多租户XSS漏洞 |
+| [XWiki令牌RCE](https://pwn.watch/i/xwiki-oidc-access-token-superadmin-rce-cve-2026-161494) | XWiki OIDC访问令牌超级管理员RCE |
+| [PaperCut更新](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/) | PaperCut NG/MF发布安全更新 |
+| [OpenMage Widget](https://hackerone.com/reports/4162087) | OpenMage Widget实例type参数漏洞 |
+| [OpenMage API](https://hackerone.com/reports/4180229) | OpenMage客户API泄露密码重置信息 |
+| [IBM XSS](https://hackerone.com/reports/4223573) | IBM网站反射型XSS跨站脚本漏洞 |
+| [Claude说明](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | Claude移除防欺诈测试说明 |
 | [Dots OCR RCE](https://pwn.watch/i/dots-ocr-gradio-batch-demo-rce-cve-2026-160205) | Dots OCR Gradio批处理演示RCE漏洞 |
 | [Dozzle CSRF](https://pwn.watch/i/dozzle-dns-rebinding-csrf-cve-2026-160332-160333) | Dozzle DNS重绑定CSRF漏洞 |
 | [Engine.IO DoS](https://pwn.watch/i/engine-io-websocket-upgrade-dos-cve-2026-160211) | Engine.IO WebSocket升级DoS |

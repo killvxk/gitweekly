@@ -9,6 +9,35 @@
 | [Kali 2026.4](https://www.kali.org/blog/kali-linux-2026.4-release/) | Kali Linux 2026.4发布与更新 |
 | [WhatsApp后量子](https://luca-mercatanti.com/whatsapp-crittografia-post-quantistica/) | WhatsApp后量子加密迁移分析 |
 | [EFF数据掌控](https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy) | EFF谈如何重新掌控自己的数据 |
+| [AI绘图横评](https://blog.upx8.com/5-AI-Z-Image-Turbo-Qwen-Image-2-1-FLUX-3-Klein-MOSS-Image-MiniMax-H3-Image) | 五款本地开源AI绘图模型横向评测 |
+| [下载站汇总](https://blog.upx8.com/APK-iOS-GitHub) | 三个宝藏软件下载站与侧载渠道推荐 |
+| [WorkBuddy对比](https://blog.upx8.com/WorkBuddy-WorkBuddy-Shift-vs-WorkDaddy) | WorkBuddy多账号神器对比评测 |
+| [Umber Finch](https://objective-see.org/blog/blog_0x8B.html) | Umber Finch恶意软件分析 |
+| [C2通信方式](https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/) | 常见C2通信方式与感染后活动分析 |
+| [AI劳动力趋势](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce) | 2026年网络犯罪AI劳动力趋势回顾 |
+| [护照弱密钥](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html) | 中国护照签发证书弱RSA密钥分析 |
+| [REA接入AI](https://blog.upx8.com/REA-Hopper-Ghidra-IDA-AI) | REA把IDA与Ghidra接入AI智能体 |
+| [Netlab AI周报](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261225/) | 360 Netlab AI安全专题周报 |
+| [GatedRelay入侵](https://flare.io/learn/resources/blog/gatedrelay-relay-servers-intrusion) | GatedRelay中继服务器入侵分析 |
+| [Numa手册](https://andpalmier.com/posts/numa-manual-behind-iocs/) | Numa恶意软件IoC手册解读 |
+| [iPhone利用工具包](https://intel.askharis.com/global/ah-gl-2026-005/) | iPhone漏洞利用工具包站点分析 |
+| [Coruna投递链](https://urlyze.io/blog/before-the-exploit-coruna-darksword-iphone/) | Coruna与DarkSword投递链分析 |
+| [CaravanCrawler](https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/) | CaravanCrawler智能体入侵乌兹别克 |
+| [银企AI攻击](https://www.anquanke.com/post/id/316734) | 银企直联账户遭AI驱动攻击防护 |
+| [HTTP/2降级](https://blog.zeddyu.info/2026/12/29/http2-downgrade-parsing-differential-cloud-load-balancers/) | HTTP/2降级解析差异攻击云负载均衡 |
+| [RL后训练演进](https://www.cnpanda.net/talksafe/rl-post-training-2022-2026.html) | 大模型强化学习后训练五年演进综述 |
+| [AI密码学危机](https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html) | Schneier谈AI密码学危机 |
+| [iPhone窃密软件](https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos) | iPhone窃密软件用Nike图标藏服务器 |
+| [pois0nSword](https://varik.dev/blog/jsc/pois0nsword-native-calls) | pois0nSword从渲染器读写到原生调用 |
+| [Troomi安全](https://pentester.ca/blog/troomi) | Troomi儿童设备零级安全实践分析 |
+| [假冒SPID](https://cert-agid.gov.it/news/falsa-attivazione-spid-un-kit-multi-banca-con-operatore-ruba-le-credenziali-di-home-banking/) | 假冒SPID激活多银行木马窃取凭据 |
+| [GhostWaves](https://zimperium.com/blog/ghostwaves-and-ghostblade-how-coruna-and-darksword-evolved-into-multi-chain-ios-delivery-hubs) | GhostWaves与GHOSTBLADE投递枢纽 |
+| [勒索团伙盘点](https://cyble.com/blog/most-active-ransomware-groups/) | 2026年最活跃勒索软件团伙盘点 |
+| [any.run摘要](https://any.run/cybersecurity-blog/december-threat-coverage-2026/) | any.run十二月威胁检测规则摘要 |
+| [蜜标对比](https://bfore.ai/uncategorized/deception-traps-explained-honeytoken-vs-honeypot-vs-canary-token/) | 蜜标蜜罐与金丝雀令牌的对比解析 |
+| [红队供应商](https://www.group-ib.com/blog/red-team-vendor-checklist/) | 红队供应商审查清单与评估要点解析 |
+| [Elcomsoft分类](https://blog.elcomsoft.com/2026/12/elcomsoft-quick-triage-gets-ai-image-classifier/) | Elcomsoft取证工具加入AI图像分类 |
+| [手机丢失处置](https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first) | 手机丢失或被盗后的五步处置指南 |
 | [Debian anacron FAQ](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor) | Debian anacron供应链后门常见问题解答 |
 | [Proxmox控制台漏洞](https://pwn.watch/i/proxmox-ve-spiceterm-vncterm-console-rce-cves-dec-2026) | Proxmox控制台组件宿主机root漏洞 |
 | [Proxmox root分析](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) | Proxmox控制台root漏洞成因分析 |

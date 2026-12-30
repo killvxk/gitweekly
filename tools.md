@@ -8,6 +8,23 @@
 | [CMACS](https://github.com/ssysarch/cmacs) | CMACS具体缓存侧信道分析器 |
 | [HardenAudit](https://github.com/karim852/hardenaudit-linux) | Linux安全加固审计工具HardenAudit |
 | [KAMSTRIKE](https://github.com/karim852/kamstrike) | KAMSTRIKE设备识别与漏洞利用工具 |
+| [BYOVD指南](https://github.com/gmh5225/byovd-ai-guide) | BYOVD自带易受攻击驱动AI指南 |
+| [socminttoys](https://github.com/osintcommunity/socminttoys) | SOCMINT社交媒体情报工具集 |
+| [signaltoys](https://github.com/osintcommunity/signaltoys) | Signal Toys无线电与设备地图情报工具 |
+| [phoneinto](https://github.com/osintcommunity/phoneinto) | 电话号码OSINT调查工具phoneinto |
+| [WPSplinter](https://github.com/ionavel/wpsplinter-askey) | Askey路由器WPS未认证远程代码执行 |
+| [MFTDigger](https://github.com/burakdurukan/mftdigger) | MFTDigger NTFS主文件表解析工具 |
+| [roguelm](https://github.com/italianconcerto/roguelm) | Rogue通过MLP神经元旋转去除模型拒绝 |
+| [编码代理防火墙](https://github.com/gh-account77783/coding-agent-firewall) | 面向编码AI智能体的防火墙工具 |
+| [httpspsan](https://github.com/flesh91/httpsapsan) | 手机端Android应用流量捕获工具 |
+| [PentestOrbit](https://github.com/2chil/pentestorbit) | PentestOrbit浏览器渗透报告生成器 |
+| [breacher](https://github.com/iamphasm/breacher) | Breacher泄露凭据查询命令行工具 |
+| [AI网关十大风险](https://github.com/owasp/ai-gateway-security-top-10) | OWASP AI网关安全十大风险 |
+| [X-IT](https://github.com/piratesshield/x-it) | X-IT全自动化红队控制台工具 |
+| [fsend](https://github.com/polius/fsend) | fsend端到端文件安全传输工具 |
+| [a-better-antivirus](https://github.com/vulnix0x4/a-better-antivirus) | ABA跨平台信息窃取木马检测工具 |
+| [boruta](https://github.com/pbsec/boruta) | Cardputer Adv攻击固件boruta |
+| [PowerGuard](https://github.com/tenroot/powerguard) | Entra ID PowerShell云端审计工具 |
 | [streambert](https://github.com/truelockmc/streambert) | 跨平台Electron影视流媒体下载桌面应用 |
 | [x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) | 通过MCP协议远程控制x64dbg调试器的插件 |
 | [artemis](https://github.com/puffyCid/artemis) | Rust编写的跨平台数字取证解析工具 |
